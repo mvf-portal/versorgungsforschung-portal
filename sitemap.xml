@@ -1,13 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://wissen.m-vf.de/</loc><lastmod>2026-11-30</lastmod></url>
-<url><loc>https://wissen.m-vf.de/studie/</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://wissen.m-vf.de/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://wissen.m-vf.de/studie/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://wissen.m-vf.de/ausschreibungen.html</loc></url>
 <url><loc>https://wissen.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://wissen.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://wissen.m-vf.de/themen-quellen.html</loc></url>
 <url><loc>https://wissen.m-vf.de/zulassungen.html</loc></url>
+<url><loc>https://wissen.m-vf.de/studie/43110967/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://wissen.m-vf.de/studie/43110587/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://wissen.m-vf.de/studie/43110585/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://wissen.m-vf.de/studie/43107991/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://wissen.m-vf.de/studie/43104488/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://wissen.m-vf.de/studie/43104470/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://wissen.m-vf.de/studie/43107028/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://wissen.m-vf.de/studie/43106093/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://wissen.m-vf.de/studie/43105569/</loc><lastmod>2026-11-30</lastmod></url>
