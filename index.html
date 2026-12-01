@@ -1927,8 +1927,8 @@
               <span class="schritt-erkl"><b>Gezielt recherchieren:</b> Begriff in alle Datenbank-Kacheln eintragen, dann einzeln öffnen</span>
             </span>
             <span class="schritt" data-nr="2">
-              <button class="btn-meta" id="goMeta" type="button" title="Fragt sieben Datenbanken unmittelbar ab und zeigt die Treffer hier auf der Seite">Treffer direkt anzeigen</button>
-              <span class="schritt-erkl"><b>Schnellüberblick:</b> Treffer aus sieben Datenbanken hier auf der Seite, mit Download</span>
+              <button class="btn-meta" id="goMeta" type="button" title="Fragt alle Metasuche-Datenbanken unmittelbar ab und zeigt die Treffer hier auf der Seite">Treffer direkt anzeigen</button>
+              <span class="schritt-erkl"><b>Schnellüberblick:</b> Treffer aus <span id="cntMetaB">7</span> Datenbanken hier auf der Seite, mit Download</span>
             </span>
           </div>
           <!-- Datenschutzhinweis direkt am Knopf (Canvas 2 von Mariann, Post-it
@@ -2093,99 +2093,7 @@
 
         </div>
       </div>
-<!-- __DACH_BAND_ANFANG__  erzeugt von vf-landkarte/dachband.py  nicht von Hand aendern -->
-<!-- Das Dach-Band fuer wissen.m-vf.de.
-
-     ⚠ NICHT VON HAND AENDERN. Erzeugt von vf-landkarte/dachband.py und
-     von dort in versorgungsforschung-portal/index.html eingesetzt,
-     zwischen die beiden Marken, die diesen Block oben und unten
-     einrahmen.
-
-     ⚠ DIE MARKENNAMEN STEHEN HIER ABSICHTLICH NICHT AUSGESCHRIEBEN.
-     Taeten sie es, kaemen sie zweimal in index.html vor, und eine
-     Pruefung, die sie zaehlt, haette am 02.11.2026 beinahe Alarm
-     geschlagen. Jeder Name genau einmal.
-
-     Hier steht der feste Text. Die Zahlen setzt fach.py aus
-     daten/fachbestand.json ein, keine steht in dieser Datei.
-
-     Farben kommen aus den Tokens der Seite (--brand, --card, --line),
-     damit heller und dunkler Modus ohne eigenes Zutun stimmen. -->
-
-<style>
-.mvf-dach{background:var(--card-2);border-top:1px solid var(--line-soft);
-  border-bottom:1px solid var(--line-soft);padding:38px 0 42px;margin:0}
-.mvf-dach .mvf-dach-kopf{max-width:60ch}
-.mvf-dach .mvf-dach-auge{font-size:.78rem;font-weight:900;
-  text-transform:uppercase;letter-spacing:.09em;color:var(--accent);
-  margin:0 0 6px}
-.mvf-dach h2{font-size:1.5rem;line-height:1.25;color:var(--brand-deep);
-  margin:0 0 10px}
-.mvf-dach .mvf-dach-lede{color:var(--ink-soft);line-height:1.6;margin:0}
-/* ⚠ KEIN auto-fit HIER. Bei vier Karten ergibt es je nach Breite 3 + 1,
-   und die vierte steht allein in einer leeren Reihe. Feste Stufen:
-   vier nebeneinander, sonst zwei, auf dem Telefon eine. */
-.mvf-dach-karten{display:grid;gap:16px;margin:24px 0 0;
-  grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (min-width:1080px){
-  .mvf-dach-karten{grid-template-columns:repeat(4,minmax(0,1fr))}
-}
-a.mvf-dach-karte{display:block;text-decoration:none;color:inherit;
-  background:var(--card);border:1px solid var(--line);border-radius:14px;
-  padding:18px 20px 20px;box-shadow:var(--shadow);
-  transition:border-color .12s,transform .12s}
-a.mvf-dach-karte:hover{border-color:var(--brand);transform:translateY(-2px);
-  box-shadow:var(--shadow-hover)}
-.mvf-dach-karte h3{margin:0 0 4px;font-size:1.1rem;color:var(--brand-deep)}
-.mvf-dach-karte .mvf-dach-was{margin:0 0 12px;font-size:.88rem;
-  color:var(--ink-faint);line-height:1.45}
-.mvf-dach-karte ul{list-style:none;margin:0;padding:0}
-.mvf-dach-karte li{display:flex;gap:8px;align-items:baseline;
-  padding:5px 0;border-top:1px solid var(--line-soft);font-size:.92rem}
-.mvf-dach-karte li:first-child{border-top:0}
-.mvf-dach-karte b{color:var(--brand);font-weight:900;
-  font-variant-numeric:tabular-nums;white-space:nowrap}
-.mvf-dach-karte span{color:var(--ink-soft)}
-.mvf-dach-fuss{margin:20px 0 0;font-size:.85rem;color:var(--ink-faint)}
-.mvf-dach-fuss a{color:var(--brand)}
-@media (max-width:720px){
-  .mvf-dach{padding:28px 0 30px}
-  .mvf-dach h2{font-size:1.3rem}
-  .mvf-dach-karten{grid-template-columns:1fr}
-}
-</style>
-
-<section class="mvf-dach" aria-labelledby="mvf-dach-titel">
-  <div class="wrap">
-    <div class="mvf-dach-kopf">
-      <p class="mvf-dach-auge">Nicht ein Thema, sondern das Fach</p>
-      <h2 id="mvf-dach-titel">Versorgungsforschung ist die Klammer um die
-        anderen vierzehn Hubs</h2>
-      <p class="mvf-dach-lede">Adipositas, Diabetes oder Kardiologie etc.
-        sind Themenfelder und Aufgabengebiete <i>in</i> der
-        Versorgungsforschung. Dieser Hub steht deshalb eine Ebene höher:
-        Er führt zusammen, was das Fach ausmacht, und sagt bei jeder Zahl,
-        woher sie kommt.</p>
-    </div>
-
-    <div class="mvf-dach-karten">
-    <a class="mvf-dach-karte" href="https://studien.m-vf.de/rekrutierend.html"><h3>Was gerade läuft</h3><p class="mvf-dach-was">Vorhaben, die noch nicht zu Ende sind.</p><ul><li><b>265</b><span>Studien suchen Teilnehmende</span></li><li><b>710</b><span>registrierte Studien</span></li><li><b>861</b><span>Innovationsfonds-Projekte</span></li></ul></a>
-    <a class="mvf-dach-karte" href="neue-studien.html"><h3>Was veröffentlicht ist</h3><p class="mvf-dach-was">Von der Arbeit von heute Morgen bis zum Jahrgang 2008.</p><ul><li><b>649</b><span>neue Arbeiten, täglich</span></li><li><b>936</b><span>Beiträge in MVF</span></li><li><b>6.877</b><span>Studien der 20 Hubs</span></li><li><b>600</b><span>Abstracts des DKVF</span></li></ul></a>
-    <a class="mvf-dach-karte" href="https://studien.m-vf.de/forschende.html"><h3>Wer es macht</h3><p class="mvf-dach-was">Menschen, Häuser und Geldgeber, und wie sie zusammenhängen.</p><ul><li><b>5.373</b><span>Forschende</span></li><li><b>2.430</b><span>Institutionen</span></li><li><b>484</b><span>Förderer</span></li></ul></a>
-    <a class="mvf-dach-karte" href="ausschreibungen.html"><h3>Was als Nächstes kommt</h3><p class="mvf-dach-was">Geld, Zulassungen und der Nachwuchs.</p><ul><li><b>27</b><span>offene Ausschreibungen</span></li><li><b>147</b><span>Zulassungsverfahren</span></li><li><b>13</b><span>Abschlussarbeiten</span></li></ul></a>
-    </div>
-
-    <p class="mvf-dach-fuss">Literatur, Ausschreibungen und
-      Zulassungsverfahren führt der tägliche Lauf dieses Hubs selbst nach.
-      Die übrigen zehn Zahlen stehen fest, Stand 2. November 2026, damit keine
-      davon still veraltet. Zusammen
-      <b class="mvf-dach-summe">19.372</b> Einträge aus 13
-      Beständen.</p>
-  </div>
-</section>
-<!-- __DACH_BAND_ENDE__ -->
-
-            <!-- Band „Aktuell im Hub" (Entwurf Mariann Stegmaier, Hub-Seiten S. 3).
+      <!-- Band „Aktuell im Hub" (Entwurf Mariann Stegmaier, Hub-Seiten S. 3).
            Bis Oktober 2026 eine schmale Spalte rechts neben der Suche - auf dem
            Handy rutschte sie hinter die Suche, und Seitenspalten werden als
            Werbung ueberlesen. Jetzt ein Band unter der Suche, jede Rubrik eine
@@ -3914,6 +3822,27 @@ function mtJson(url, zweiterVersuch){
     .finally(function(){ clearTimeout(uhr); });
 }
 
+// Dieselbe Abfrage als POST mit JSON-Koerper. Gebraucht fuer den Health Study
+// Hub, dessen Suche keine Adresse mit Parametern annimmt, sondern einen
+// Koerper verlangt. Zeitgrenze und Nachfassen sind bewusst dieselben wie oben,
+// damit sich keine Quelle anders verhaelt als die anderen.
+function mtJsonPost(url, koerper, zweiterVersuch){
+  const ctrl = new AbortController();
+  const uhr = setTimeout(function(){ ctrl.abort(); }, MT_ZEIT * 1000);
+  return fetch(url, {method: 'POST', signal: ctrl.signal, referrerPolicy: 'no-referrer',
+                     headers: {'Content-Type': 'application/json'},
+                     body: JSON.stringify(koerper)})
+    .then(function(r){
+      if((r.status === 429 || r.status === 503) && !zweiterVersuch){
+        return new Promise(function(fertig){ setTimeout(fertig, 1500); })
+          .then(function(){ return mtJsonPost(url, koerper, true); });
+      }
+      if(!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .finally(function(){ clearTimeout(uhr); });
+}
+
 // Zusammenfassungen kommen je nach Quelle mit Auszeichnung (Crossref liefert
 // JATS-XML). Fuer Anzeige und Download wird reiner Text gebraucht.
 function mtText(v){
@@ -3961,6 +3890,25 @@ const MT_CT_STATUS = {
   'NO_LONGER_AVAILABLE':     'nicht mehr verfügbar',
   'APPROVED_FOR_MARKETING':  'zugelassen',
   'WITHHELD':                'zurückgehalten'
+};
+
+// Der Health Study Hub fuehrt nicht nur Studien, sondern auch deren Material.
+// Diese Art steht in der Trefferliste an der Stelle der Zeitschrift, denn sie
+// ist die Auskunft, die hier zaehlt: Ein Fragebogen ist etwas anderes als eine
+// Studie. Die Bezeichnungen sind am 01.12.2026 von der Startseite des Hubs
+// abgelesen. Unbekannte Werte werden unveraendert durchgereicht, lieber
+// englisch als leer.
+const MT_HSH_ART = {
+  'Study':                            'Studie',
+  'Substudy':                         'Teilstudie',
+  'Dataset':                          'Datensatz',
+  'Registry':                         'Register',
+  'Questionnaire':                    'Fragebogen',
+  'Data dictionary':                  'Datenwörterbuch',
+  'Code book':                        'Codebuch',
+  'Manual of operations (SOPs)':      'Verfahrensanweisung',
+  'Other data collection instrument': 'weiteres Erhebungsinstrument',
+  'Other study document':             'weiteres Studiendokument'
 };
 
 // Jede Quelle liefert {gesamt, liste}. Ein Treffer traegt immer dieselben
@@ -4207,6 +4155,58 @@ const MT_QUELLEN = [
                        ? d.hits.total.value : d.hits.total)) || liste.length;
       return {gesamt: +gesamt || liste.length, liste: liste};
     }
+  },
+  {
+    id: 'hsh', n: 'Health Study Hub', art: 'Studienregister',
+    u: 'https://health-study-hub.de/',
+    hole: async function(term, seite){
+      // Die einzige Quelle dieser Liste, die einen POST verlangt. Die
+      // Parameternamen sind am 01.12.2026 gemessen, nicht geraten: perPage
+      // ist die Seitengroesse, start der Versatz. page, limit, size und
+      // offset werden stillschweigend ignoriert und liefern immer dieselbe
+      // erste Seite - ein Blaetterfehler, den man nie bemerkt haette.
+      const d = await mtJsonPost('https://health-study-hub.de/api/resources/', {
+        q: term,
+        perPage: MT_PRO_SEITE,
+        start: (seite - 1) * MT_PRO_SEITE
+      });
+      const liste = (d.content || []).map(function(e){
+        const r = e.resource || {};
+        const t = r.titles || [];
+        const kennung = r.identifier || '';
+        // Der Hub fuehrt deutsche und englische Fassungen nebeneinander, und
+        // die Sprachangabe stimmt nicht immer. Genommen wird deshalb die
+        // erste Fassung, nicht die mit dem schoensten Etikett.
+        const bes = (r.descriptions || []);
+        const deutsch = bes.filter(function(b){ return /^DE/.test(b.language || ''); })[0];
+        const erster = (r.contributors || [])[0] || {};
+        const person = erster.personal
+          ? [erster.personal.givenName, erster.personal.familyName].filter(Boolean).join(' ')
+          : '';
+        const haus = ((erster.affiliations || [])[0] || {}).name || erster.name || '';
+        return {
+          titel: mtText(t[0] && t[0].text),
+          // Eine Studie hat keine Autoren, sondern Beteiligte. Person vor
+          // Einrichtung, weil die Person die genauere Angabe ist.
+          autoren: (person || haus) ? [person || haus] : [],
+          // An der Stelle der Zeitschrift steht die Art des Datensatzes. Der
+          // Hub fuehrt nicht nur Studien, sondern auch Fragebogen,
+          // Datenwoerterbucher und Verfahrensanweisungen, und das ist die
+          // Auskunft, die hier zaehlt.
+          journal: MT_HSH_ART[(r.classification || {}).type] || (r.classification || {}).type || '',
+          // Ein Erscheinungsjahr gibt die Trefferliste nicht her. Lieber leer
+          // als ein Jahr, das aus einem anderen Feld gedeutet wurde.
+          jahr: '',
+          doi: '',
+          pmid: '',
+          url: kennung ? 'https://health-study-hub.de/resource/' + encodeURIComponent(kennung) : '',
+          abstract: mtText((deutsch || bes[0] || {}).text),
+          oaUrl: r.webpage || '',
+          kennung: kennung
+        };
+      }).filter(function(t){ return t.titel; });
+      return {gesamt: +d.totalElements || liste.length, liste: liste};
+    }
   }
 ];
 
@@ -4233,6 +4233,9 @@ const metaArtBox  = document.getElementById('metaArt');
 const metaBlaetterEl = document.getElementById('metaBlaetter');
 
 setzeZahl('cntMeta', MT_QUELLEN.length);
+// Dieselbe Zahl am Knopf. Sie stand bis zum 01.12.2026 als Wort "sieben"
+// im Markup und waere beim achten Quelle still falsch geworden.
+setzeZahl('cntMetaB', MT_QUELLEN.length);
 
 // Ein Treffer kann in allen vier Quellen stehen. Zusammengelegt wird ueber
 // die DOI, ersatzweise ueber die PubMed-Nummer, zuletzt ueber den auf
