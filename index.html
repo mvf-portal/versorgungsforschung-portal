@@ -2404,15 +2404,17 @@ const CATS = [
   {id:"deutsch", h:28, num:"01", name:"Deutschsprachige Datenbanken & Institutionen"},
   {id:"biblio", h:190, num:"02", name:"Bibliografische Datenbanken (international)"},
   {id:"evidenz", h:262, num:"03", name:"Systematische Reviews & Evidenzsynthesen"},
-  {id:"primaer", h:196, num:"04", name:"Primärversorgung & Hausarztmedizin",
+  {id:"methoden", h:72, num:"04", name:"Methoden & Berichtsstandards",
+   hinweis:"Wie Versorgungsforschung gemacht und berichtet wird. Die Memoranden des DNVF setzen den deutschen Rahmen, die Berichtsstandards des EQUATOR-Netzwerks den internationalen. Wer eine Arbeit plant, findet hier den Standard, nach dem sie zu berichten ist."},
+  {id:"primaer", h:196, num:"05", name:"Primärversorgung & Hausarztmedizin",
    hinweis:"Primärversorgung ist in Deutschland keine eigene Säule, sondern verteilt sich auf hausärztliche Praxen, die Bedarfsplanung und einzelne Modelle wie die PORT-Zentren. Gemessen am 13.11.2026 ist das Thema zu 33 Prozent von den übrigen Hubs abgedeckt und trägt deshalb keinen eigenen Hub. Diese Quellen führen zu den Zahlen, den Verträgen und den Gutachten."},
-  {id:"resilienz", h:24, num:"05", name:"Krisenfestigkeit der Versorgung",
+  {id:"resilienz", h:24, num:"06", name:"Krisenfestigkeit der Versorgung",
    hinweis:"Wie hält ein Gesundheitssystem einer Krise stand und arbeitet danach weiter? Gemessen am 13.11.2026 bringt das Thema 5,5 Arbeiten am Tag hervor und überschneidet sich zu 30 Prozent mit den laufenden Hubs - zu wenig und zu verflochten für einen eigenen Hub. Diese Quellen führen zu den Rahmenwerken, den Länderberichten und der Vorsorgeplanung."},
-  {id:"openaccess", h:150, num:"06", name:"Open Access & Discovery"},
-  {id:"volltext", h:100, num:"07", name:"Volltext-Datenbanken"},
-  {id:"register", h:212, num:"08", name:"Studien- & Reviewregister"},
-  {id:"policy", h:338, num:"09", name:"Health Services Research & Gesundheitspolitik"},
-  {id:"preprint", h:46, num:"10", name:"Preprints & Graue Literatur"},
+  {id:"openaccess", h:150, num:"07", name:"Open Access & Discovery"},
+  {id:"volltext", h:100, num:"08", name:"Volltext-Datenbanken"},
+  {id:"register", h:212, num:"09", name:"Studien- & Reviewregister"},
+  {id:"policy", h:338, num:"10", name:"Health Services Research & Gesundheitspolitik"},
+  {id:"preprint", h:46, num:"11", name:"Preprints & Graue Literatur"},
 ];
 // === CATS-BLOCK-ENDE ===
 
@@ -2508,6 +2510,25 @@ const DB = [
   {c:"resilienz", n:"Robert Koch-Institut", de:1, d:"Pandemievorsorge, Lageberichte, Surveillance und die Auswertungen zur Belastbarkeit der Versorgung in Krisenlagen.", t:"live", u:"https://www.rki.de/SiteGlobals/Forms/Suche/Expertensuche/Servicesuche_Formular.html?templateQueryString=%s"},
   {c:"resilienz", n:"Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK)", de:1, d:"Krankenhausalarmplanung, Katastrophenmedizin, kritische Infrastrukturen im Gesundheitswesen.", t:"live", u:"https://www.bbk.bund.de/SiteGlobals/Forms/Suche/Servicesuche_Formular.html?templateQueryString=%s"},
   {c:"resilienz", n:"OECD – Health at a Glance", d:"Der Vergleichsband mit dem Kapitel zur Krisenfestigkeit: Personalreserven, Bettenkapazität, Vorsorge im Ländervergleich.", t:"portal", u:"https://www.oecd.org/en/publications/health-at-a-glance-europe_1f276171-en.html"},
+  // Methoden & Berichtsstandards
+  {c:"methoden", n:"DNVF-Memoranden", de:1, d:"Die Methodenschriften des Deutschen Netzwerks Versorgungsforschung. Memorandum III behandelt epidemiologische Methoden, organisationsbezogene Versorgungsforschung, Lebensqualität, Register und gesundheitsökonomische Evaluation.", t:"portal", u:"https://www.dnvf.de/publications-318/memoranda.html"},
+  {c:"methoden", n:"IQWiG Methodenpapier", de:1, d:"Die Allgemeinen Methoden des Instituts für Qualität und Wirtschaftlichkeit im Gesundheitswesen. Maßstab jeder Nutzenbewertung in Deutschland.", t:"portal", u:"https://www.iqwig.de/methoden/methodenpapier/"},
+  {c:"methoden", n:"G-BA Methodenbewertung", de:1, d:"Wie der Gemeinsame Bundesausschuss Methoden bewertet, erprobt und in die Versorgung aufnimmt.", t:"portal", u:"https://www.g-ba.de/themen/methodenbewertung/"},
+  {c:"methoden", n:"AWMF-Regelwerk", de:1, d:"Das Regelwerk für die Erstellung medizinischer Leitlinien, mit den Stufen S1 bis S3 und den Anforderungen je Stufe.", t:"portal", u:"https://www.awmf.org/regelwerk/"},
+  {c:"methoden", n:"EQUATOR Network", d:"Das Dachverzeichnis aller Berichtsstandards. Über 600 Leitlinien, nach Studienart durchsuchbar. Die erste Adresse, wenn man wissen will, wie eine Arbeit zu berichten ist.", t:"portal", u:"https://www.equator-network.org/"},
+  {c:"methoden", n:"CONSORT", d:"Berichtsstandard für randomisierte kontrollierte Studien, zusammen mit SPIRIT für Studienprotokolle.", t:"portal", u:"https://www.consort-spirit.org/"},
+  {c:"methoden", n:"STROBE", d:"Berichtsstandard für Beobachtungsstudien: Kohorten, Fall-Kontroll- und Querschnittstudien.", t:"portal", u:"https://www.strobe-statement.org/"},
+  {c:"methoden", n:"PRISMA", d:"Berichtsstandard für systematische Übersichtsarbeiten und Metaanalysen.", t:"portal", u:"https://www.prisma-statement.org/"},
+  {c:"methoden", n:"RECORD", d:"Berichtsstandard für Studien auf Routinedaten. Für die Versorgungsforschung die wichtigste Ergänzung zu STROBE.", t:"portal", u:"https://www.record-statement.org/"},
+  {c:"methoden", n:"TRIPOD", d:"Berichtsstandard für Vorhersagemodelle, einschließlich der Fassung für maschinelles Lernen.", t:"portal", u:"https://www.tripod-statement.org/"},
+  {c:"methoden", n:"CHEERS", d:"Berichtsstandard für gesundheitsökonomische Evaluationen, geführt von ISPOR.", t:"portal", u:"https://www.ispor.org/heor-resources/good-practices/cheers"},
+  {c:"methoden", n:"SQUIRE", d:"Berichtsstandard für Projekte der Qualitätsverbesserung. Über das EQUATOR-Verzeichnis erreichbar.", t:"portal", u:"https://www.equator-network.org/reporting-guidelines/squire/"},
+  {c:"methoden", n:"GRIPP2", d:"Berichtsstandard für Patienten- und Öffentlichkeitsbeteiligung in der Forschung.", t:"portal", u:"https://www.equator-network.org/reporting-guidelines/gripp2/"},
+  {c:"methoden", n:"Cochrane Handbook", d:"Das Standardwerk zur Methodik systematischer Übersichtsarbeiten, in der jeweils aktuellen Fassung frei lesbar.", t:"portal", u:"https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current"},
+  {c:"methoden", n:"Cochrane Methods", d:"Die Methodengruppen von Cochrane, von Bias-Bewertung über Netzwerk-Metaanalysen bis zu qualitativer Evidenzsynthese.", t:"portal", u:"https://www.cochrane.org/authors/methods-cochrane"},
+  {c:"methoden", n:"GRADE Working Group", d:"Das Verfahren zur Bewertung der Vertrauenswürdigkeit von Evidenz und der Stärke von Empfehlungen.", t:"portal", u:"https://www.gradeworkinggroup.org/"},
+  {c:"methoden", n:"JBI Manual", d:"Das Handbuch des Joanna Briggs Institute zur Evidenzsynthese, mit eigenen Kapiteln zu Scoping Reviews und gemischten Methoden.", t:"portal", u:"https://jbi-global-wiki.refined.site/space/MANUAL"},
+  {c:"methoden", n:"PROMIS / HealthMeasures", d:"Validierte Instrumente für patientenberichtete Ergebnisse, vom US-NIH entwickelt und frei nutzbar.", t:"portal", u:"https://healthmeasures.net/promis-basics/"},
 ];
 // === DB-BLOCK-ENDE ===
 
@@ -2625,6 +2646,7 @@ const CHIPS = [
   "integrierte Versorgung",
   "sektorenübergreifende Versorgung",
   "Resilienz",
+  "Methodik",
 ];
 // === CHIPS-BLOCK-ENDE ===
 
