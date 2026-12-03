@@ -2170,16 +2170,16 @@ a.mvf-dach-karte:hover{border-color:var(--brand);transform:translateY(-2px);
 
     <div class="mvf-dach-karten">
     <a class="mvf-dach-karte" href="https://studien.m-vf.de/rekrutierend.html"><h3>Was gerade läuft</h3><p class="mvf-dach-was">Vorhaben, die noch nicht zu Ende sind.</p><ul><li><b>265</b><span>Studien suchen Teilnehmende</span></li><li><b>710</b><span>registrierte Studien</span></li><li><b>861</b><span>Innovationsfonds-Projekte</span></li></ul></a>
-    <a class="mvf-dach-karte" href="neue-studien.html"><h3>Was veröffentlicht ist</h3><p class="mvf-dach-was">Von der Arbeit von heute Morgen bis zum Jahrgang 2008.</p><ul><li><b>649</b><span>neue Arbeiten, täglich</span></li><li><b>936</b><span>Beiträge in MVF</span></li><li><b>6.877</b><span>Studien der 20 Hubs</span></li><li><b>600</b><span>Abstracts des DKVF</span></li></ul></a>
+    <a class="mvf-dach-karte" href="neue-studien.html"><h3>Was veröffentlicht ist</h3><p class="mvf-dach-was">Von der Arbeit von heute Morgen bis zum Jahrgang 2008.</p><ul><li><b>662</b><span>neue Arbeiten, täglich</span></li><li><b>936</b><span>Beiträge in MVF</span></li><li><b>6.877</b><span>Studien der 20 Hubs</span></li><li><b>600</b><span>Abstracts des DKVF</span></li></ul></a>
     <a class="mvf-dach-karte" href="https://studien.m-vf.de/forschende.html"><h3>Wer es macht</h3><p class="mvf-dach-was">Menschen, Häuser und Geldgeber, und wie sie zusammenhängen.</p><ul><li><b>5.373</b><span>Forschende</span></li><li><b>2.430</b><span>Institutionen</span></li><li><b>484</b><span>Förderer</span></li></ul></a>
-    <a class="mvf-dach-karte" href="ausschreibungen.html"><h3>Was als Nächstes kommt</h3><p class="mvf-dach-was">Geld, Zulassungen und der Nachwuchs.</p><ul><li><b>27</b><span>offene Ausschreibungen</span></li><li><b>147</b><span>Zulassungsverfahren</span></li><li><b>13</b><span>Abschlussarbeiten</span></li></ul></a>
+    <a class="mvf-dach-karte" href="ausschreibungen.html"><h3>Was als Nächstes kommt</h3><p class="mvf-dach-was">Geld, Zulassungen und der Nachwuchs.</p><ul><li><b>34</b><span>offene Ausschreibungen</span></li><li><b>147</b><span>Zulassungsverfahren</span></li><li><b>13</b><span>Abschlussarbeiten</span></li></ul></a>
     </div>
 
     <p class="mvf-dach-fuss">Literatur, Ausschreibungen und
       Zulassungsverfahren führt der tägliche Lauf dieses Hubs selbst nach.
       Die übrigen zehn Zahlen stehen fest, Stand 2. November 2026, damit keine
       davon still veraltet. Zusammen
-      <b class="mvf-dach-summe">19.372</b> Einträge aus 13
+      <b class="mvf-dach-summe">19.392</b> Einträge aus 13
       Beständen.</p>
   </div>
 </section>
@@ -2534,77 +2534,86 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "2. Dez. 2026, 03:16 Uhr";
+const SNAP_DATE = "3. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Dermatolog Treat", year:"2026", pmid:"43118305",
-    author:"Azizian Z et al.", pubdate:"01.12.2026",
+    journal:"Environ Res", year:"2026", pmid:"43119197",
+    author:"Rackow B et al.", pubdate:"01.12.2026",
     added:"01.12.2026",
-    title:"Deutsches Dermregister.com: Struktur und Real-World-Evidence-Potenzial",
-    sum:"Deskriptive Übersicht des deutschen Dermregister.com als koordinierte Plattform indikationsspezifischer dermatologischer Register mit Patient-Reported Outcomes.",
-    result:"40.052 Patienten insgesamt (35.157 in aktiven Behandlungsregistern), 1.450 teilnehmende Zentren/Praxen, neun Indikationen, bis zu 10 Jahre Follow-up, 31 Publikationen generiert. PsoBest-Register (seit 2007) als methodische Grundlage.",
-    transfer:"Deutsche Routinedaten, etablierte nationale Infrastruktur für Versorgungsforschung"
+    title:"Extreme Temperaturen erhöhen Notaufnahmen um 6–8% in Deutschland",
+    sum:"Zeitreihenanalyse mit 26,6 Millionen Notaufnahmen 2013–2022 in Deutschland untersuchte die Auswirkungen extremer Kälte und Hitze auf Krankenhauseinweisungen und Risikofaktoren auf Kreisebene.",
+    result:"Kälterisiko (RR 1,08, 95% KI 1,07–1,08) überstieg Hitzrisiko (1,06, 95% KI 1,06–1,07). Kälterisiko höher in ländlichen (1,10) vs. städtischen Landkreisen (1,05); Hitzrisiko höher in wärmeren (1,09) vs. kühleren Regionen (1,04). Bessere Gesundheits- und Grünflächenressourcen reduzierten Hitzrisiken.",
+    transfer:"Deutsche Routinedaten, gesetzlich Versicherte, AOK und WIdO; direkt anwendbar auf deutsches Versorgungssystem"
   },
   {
-    journal:"Pharmacoeconomics", year:"2026", pmid:"43117498",
-    author:"Dams J et al.", pubdate:"01.12.2026",
+    journal:"Med Care", year:"2026", pmid:"43116833",
+    author:"Akter J et al.", pubdate:"01.12.2026",
     added:"01.12.2026",
-    title:"Deutsche Präferenzgewichte für ReQoL-Messinstrument",
-    sum:"Ableitung deutscher Nutzenwerte für das ReQoL-Messinstrument zur Erfassung von Lebensqualität bei psychischen Erkrankungen mittels Composite-Time-Trade-Off-Methode.",
-    result:"805 Personen der deutschen Allgemeinbevölkerung befragt, 64 Gesundheitszustände bewertet. Finale Mixed-Model mit quintischer mentaler Gesundheitskomponente, ordinaler physischer Komponente und Interaktionstermen. Nutzenwerte nun für deutsche Gesundheitsökonomische Evaluationen verfügbar.",
-    transfer:"Deutsche Allgemeinbevölkerung, direkt anwendbar im deutschen Versorgungssystem"
+    title:"Ländliche Regionen zeigen höhere Notaufnahmeraten bei Demenz",
+    sum:"Pooled Cross-Sectional-Studie mit 4,4 Millionen Notaufnahmebesuchen 2016–2022 bei Patienten ≥65 Jahren mit Alzheimer und verwandten Demenzen verglich ländliche und urbane Unterschiede in Inanspruchnahme.",
+    result:"Nach Anpassung für Patienten- und Krankenhausmerkmale war ländliches Wohngebiet mit niedrigerer Prävalenz primärer Demenz-Notaufnahmen assoziiert (aRR 0,89, 95% KI 0,82–0,95) und vermeidbarer Besuche (aRR 0,93, 95% KI 0,90–0,95). Keine signifikanten zeitlichen Trends 2016–2022.",
+    transfer:"USA, Nationwide Emergency Department Sample; Fragestellung systemunabhängig für Versorgungsforschung"
   },
   {
-    journal:"Aging Ment Health", year:"2026", pmid:"43113585",
-    author:"Hajek A et al.", pubdate:"30.11.2026",
-    added:"30.11.2026",
-    title:"Freiwilliges Engagement und psychosoziale Gesundheit bei über 80-Jährigen",
-    sum:"Länderrepräsentative Analyse der Assoziation zwischen freiwilligem Engagement und psychosozialen Outcomes (Lebenszufriedenheit, Depression, Einsamkeit) in der Studie 'Alter in Deutschland (D80+)'.",
-    result:"1 von 7 Personen ab 80 Jahren engagiert sich freiwillig, meist monatlich. Freiwilliges Engagement assoziiert mit höherer Lebenszufriedenheit (β = 0,42, p &lt; 0,01) und weniger depressiven Symptomen (β = -0,15, p &lt; 0,05). Aktivitäten für Gemeinwohl stärker assoziiert (Zufriedenheit β = 0,47, Depression β = -0,18, beide p &lt; 0,05).",
-    transfer:"Deutschland, nationale Bevölkerungsstichprobe D80+, direkt übertragbar"
+    journal:"Subst Abuse Rehabil", year:"2026", pmid:"43121782",
+    author:"Siegal N et al.", pubdate:"26.11.2026",
+    added:"02.12.2026",
+    title:"Fentanyl-bedingte Mortalität 7× höher als selbstberichtete Nutzung",
+    sum:"Querschnittanalyse verglich nationale Mortalitätsdaten (CDC WONDER 2022–2023) mit selbstberichteter illizit hergestellter Fentanyl-Nutzung in NSDUH 2022–2023 (n=115.774 Befragte).",
+    result:"Selbstberichtete Fentanyl-Nutzung: 315 pro 100.000 Bevölkerung (10% der Opioid-Missbrauchsmeldungen). Fentanyl-beteiligte Todesfälle: 91% aller Opioid-Überdosistodesfälle. Impliziertes Mortalitätsverhältnis: 7,0 Todesfälle pro 100 Personen mit berichteter Fentanyl-Nutzung (95% KI 5,8–8,4; höher bei Männern 8,7 vs. Frauen 4,5).",
+    transfer:"USA-Daten; Fragestellung zur Surveillance-Genauigkeit systemunabhängig"
   },
   {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43114339",
-    author:"Georg S et al.", pubdate:"26.11.2026",
+    journal:"Front Health Serv", year:"2026", pmid:"43121664",
+    author:"Son YH", pubdate:"17.11.2026",
+    added:"02.12.2026",
+    title:"Unerfüllte Gesundheitsbedarfe vermitteln Effekt zwischen Health Literacy und Depression",
+    sum:"Querschnittsstudie mit 33.184 Erwachsenen 19–39 Jahre aus der Korea Community Health Survey 2025 untersuchte, ob unerfüllte Gesundheitsbedarfe den Zusammenhang zwischen Health-Literacy-Schwierigkeiten und depressiven Symptomen mediieren.",
+    result:"Health-Literacy-Schwierigkeiten waren mit höheren Odds für unerfüllte Bedarfe assoziiert (OR 1,459, 95% KI 1,293–1,646) und depressive Symptome (Gesamt-OR 1,218, 95% KI 1,080–1,374). Unerfüllte Bedarfe mediierten 13,2% der Gesamtassoziation (OR 2,581, 95% KI 2,205–3,022). Beschäftigungsstatus moderierte den Effekt.",
+    transfer:"Südkorea, Bevölkerungsdaten; begrenzt für deutsches Sozialversicherungssystem"
+  },
+  {
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43120482",
+    author:"Wang J et al.", pubdate:"10.09.2026",
     added:"01.12.2026",
-    title:"Partizipationszentrierte Versorgung für Kinder mit Spezialversorgungsbedarf",
-    sum:"Prozessevaluation der PART-CHILD-Intervention mit RE-AIM-Framework in 15 spezialisierten Ambulanzen Deutschland, umfassend Teamschulung, ICF-CY-Software und Implementierungsunterstützung.",
-    result:"Implementierungsleistung variierte: Modul 1 Reichweite 87 %, Adoption meso-Level 60 %, micro-Level 40 %, Implementation micro-Level nur 13 %. Verbesserung der HCP-Perspektiven, jedoch unvollständige Transformation der Patienteninteraktionen (&gt;9 Monate Implementierung empfohlen).",
-    transfer:"Deutschland, Stepweise-Cluster-RCT, 15 spezialisierte Kliniken"
+    title:"Kontinuität und Regelmäßigkeit der Primärversorgung beeinflussen ambulante Inanspruchnahme",
+    sum:"Retrospektive Kohortenstudie zu elektronischen Patientendaten von 10.122 Patienten mit Hypertonie oder Diabetes in Shanghai untersuchte, wie Kontinuität und Regelmäßigkeit der ärztlichen Versorgung die Inanspruchnahme ambulanter Leistungen beeinflussen.",
+    result:"Für jeden 1%-Anstieg der Regelmäßigkeitsindizes erhöhte sich die Wahrscheinlichkeit von Folgekontakten bei chronischen Erkrankungen um 2,9% (95% KI: 2,5–3,3%), während die Kontinuität mit einem 0,4%-Anstieg der Notaufnahmebesuche pro 1%-Anstieg assoziiert war (95% KI: 0,2–0,7%). Kontinuität und Regelmäßigkeit wirken unterschiedlich auf die Inanspruchnahme.",
+    transfer:"China, Routinedaten aus Gemeinschaftszentren; begrenzt auf nicht-deutsches Primärversorgungssystem"
   },
   {
-    journal:"Prev Med", year:"2026", pmid:"43057338",
-    author:"Hagge A et al.", pubdate:"19.11.2026",
-    added:"19.11.2026",
-    title:"Mediendebatten zu Besteuerung tierischer Lebensmittel in Deutschland",
-    sum:"Qualitative thematische Analyse von 255 Artikeln aus deutschen Medien (2019-2023) zum politischen Diskurs über Steuern und Abgaben auf tierische Lebensmittel.",
-    result:"Häufig diskutierte Steuertypen: Verbrauchssteuern, Umsatzsteuer-Modifikationen, unspezifische Abgaben. Hauptbegründungen: Tierwohl, Nachhaltigkeit, Gesundheit. Schlüsselaspekte: Zielgruppen, Zweckbindung, Kompensationsmaßnahmen. Betonung von Co-Benefits erhöht Akzeptanz.",
-    transfer:"Deutschland, deutsche Medienanalyse, direkt politisch relevant"
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43120535",
+    author:"Wang T et al.", pubdate:"10.09.2026",
+    added:"01.12.2026",
+    title:"Sprachbarrieren reduzieren Inanspruchnahme öffentlicher Gesundheitsleistungen",
+    sum:"Querschnittsstudie mit Daten von 28.245 internen Migranten in China untersuchte die Auswirkungen institutioneller (Distanz zur Standardsprache) und sozialer (Distanz zum lokalen Dialekt) Sprachbarrieren auf die Inanspruchnahme grundlegender öffentlicher Gesundheitsleistungen.",
+    result:"Sowohl institutionelle als auch soziale Sprachbarrieren reduzierten signifikant die Wahrscheinlichkeit der Registeraufnahme. Die soziale Sprachbarriere war dagegen stärker mit reduzierter Teilnahme an Gesundheitserziehung assoziiert. Höhere Bildung pufferte die negativen Effekte beider Barrierentypen ab.",
+    transfer:"China, strukturelle Erkenntnisse zu Migranten; begrenzt übertragbar auf deutsches Versorgungssystem"
   },
   {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43104507",
-    author:"Guo R et al.", pubdate:"05.09.2026",
-    added:"28.11.2026",
-    title:"Faktoren der Partizipation in Smart-Home-Altenpflege: Netzwerkanalyse",
-    sum:"Exploratory Social-Network-Analyse der gegenseitigen Abhängigkeiten von Faktoren für die Teilnahme an Smart-Home-basierten Altenpflege-Plattformen in China.",
-    result:"27 faktoren in vollständig vernetzter Kern-Peripherie-Struktur identifiziert. 12 strukturell prominente Faktoren: Vertrauen in Leistungserbringung, Familienunterstützung, Zahlungsfähigkeit, Plattformqualität, Servicequalität, Servicekosten, Regierungssubventionen, Zahlungsmechanismen, Anreizstrukturen. System-orientierte Perspektive essenziell.",
-    transfer:"Nur bedingt: zentralistisches chinesisches Gesundheitssystem, andere Governance-Strukturen"
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43120534",
+    author:"Tulu BD et al.", pubdate:"10.09.2026",
+    added:"01.12.2026",
+    title:"76% Abbruchquote in Kontinuum der Müttergesundheit weltweit",
+    sum:"Systematische Übersichtsarbeit mit Metaanalyse zu Ausfallraten aus dem Kontinuum der Müttergesundheit (&lt; 4 Vorsorgeuntersuchungen, Geburt ohne geschulte Hebamme, kein Besuch innerhalb 6 Wochen postpartal) basierend auf 92 Studien von 2000–2024.",
+    result:"Gepoolte globale Abbruchquote: 76%. Assoziierte Faktoren: Schulbildung &lt; Sekundarstufe (OR 1,21), begrenzte Medienpräsenz (OR 1,20), ungeplante Schwangerschaft (OR 1,13), Mangel an Partnerunterstützung (OR 1,41), wahrgenommene Entfernung (OR 1,18), ländliches Wohngebiet (OR 1,24).",
+    transfer:"Globale Daten, begrenzt auf LICs; nicht direkt auf deutsches Versorgungssystem übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "30.11.2026";
+const RADAR_STAND = "03.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#versorgungsforschung";
 const RADAR_EIGENES = 0;
 const RADAR_ZUHAUSE = true;
-const RADAR_FRISTEN = [["2026-12-31", "2026-12-11"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-11", "2027-01-07", "2027-01-07", "2027-01-25", "2027-02-11", "2027-01-07", "2027-01-07"], [], [], [], [], ["2026-12-14", "2026-12-02", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-02-26"]];
+const RADAR_FRISTEN = [["2026-12-31", "2027-01-08"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-05-25", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-07", "2027-01-07", "2027-01-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "02.12.2026";
+const ZUL_STAND = "03.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
@@ -2614,7 +2623,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "02.12.2026";
+const NEWS_STAND = "03.12.2026";
 const NEWS = [
   {titel:"Leitlinien: Weitere Kürzungen beim Innovationsfonds gefährden evidenzbasierte Gesundheitsversorgung", datum:"2026-11-20", url:"https://www.monitor-versorgungsforschung.de/news/leitlinien-weitere-kuerzungen-beim-innovationsfonds-gefaehrden-evidenzbasierte-gesundheitsversorgung/"},
   {titel:"Primärversorgung innerhalb planetarer Grenzen: Positionspapier der DEGAM", datum:"2026-11-16", url:"https://www.monitor-versorgungsforschung.de/news/primaerversorgung-innerhalb-planetarer-grenzen-positionspapier-der-degam/"},
@@ -2631,8 +2640,8 @@ const PRESSE = [
 // Meldungen des G-BA — taeglich von scripts/newsfeed.py
 // === SELBST-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const SELBST = [
+  {titel:"Krebsfrüherkennungs-Richtlinie: Erweiterung der unteren Altersgrenze im Mammographie-Screening sowie weitere Änderungen", datum:"2026-12-02", url:"/beschluesse/8061/", quelle:"G-BA"},
   {titel:"Veröffentlichung der Ergebnisse der Jahresrechnung 2025 des Gemeinsamen Bundesausschusses einschließlich des Innovationsausschusses", datum:"2026-12-01", url:"/beschluesse/8029/", quelle:"G-BA"},
-  {titel:"Arzneimittel-Richtlinie/Anlage VIIa: Aktualisierung Juli 2026", datum:"2026-11-30", url:"/beschluesse/8082/", quelle:"G-BA"},
 ];
 // === SELBST-BLOCK-ENDE ===
 

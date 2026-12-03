@@ -1,11 +1,11 @@
 {
- "stand": "02.12.2026",
+ "stand": "03.12.2026",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
-  "zulassung": 34,
+  "zulassung": 35,
   "gutachten": 23,
-  "ohne_hub": 15,
+  "ohne_hub": 16,
   "bekanntmachungen_gelesen": 3,
   "diga_roh": 37,
   "diga_gezeigt": 5,
@@ -21,7 +21,8 @@
   "antrag_schon_usa": 15
  },
  "warnungen": [
-  "LEMBAZ: FDA-Zulassung, aber der Satz behauptet etwas ueber die EU oder die Erstattung - Satz entfernt"
+  "LEMBAZ: FDA-Zulassung, aber der Satz behauptet etwas ueber die EU oder die Erstattung - Satz entfernt",
+  "WILSERDLY: Wirkstoff 'giredestrant' kommt im Satz nicht vor - Satz entfernt"
  ],
  "eintraege": [
   {
@@ -90,10 +91,10 @@
    "stufe": "fda",
    "datum": "2026-11-18",
    "name": "INFILBRAY",
-   "wirkstoff": "VENGLUSTAT",
+   "wirkstoff": "VENGLUSTAT MALATE",
    "gebiet_mesh": "",
    "atc": "",
-   "inhaber": "GENZYME CORP A SANOFI CO",
+   "inhaber": "GENZYME SANOFI",
    "kennzeichen": [
     "NDA",
     "Label Nov 23, 2026"
@@ -111,10 +112,10 @@
    "stufe": "fda",
    "datum": "2026-11-18",
    "name": "LIVSAYIS",
-   "wirkstoff": "CEMDISIRAN",
+   "wirkstoff": "CEMDISIRAN SODIUM",
    "gebiet_mesh": "",
    "atc": "",
-   "inhaber": "REGENERON PHARMACEUTICALS",
+   "inhaber": "REGENERON",
    "kennzeichen": [
     "NDA",
     "Label Nov 23, 2026"
@@ -156,7 +157,7 @@
    "wirkstoff": "ADRABETADEX",
    "gebiet_mesh": "",
    "atc": "",
-   "inhaber": "MANDOS LLC",
+   "inhaber": "MANDOS",
    "kennzeichen": [
     "NDA",
     "Label Nov 23, 2026"
@@ -182,7 +183,7 @@
     "Orphan Drug",
     "beschleunigt"
    ],
-   "gutachten": "Positive",
+   "gutachten": "",
    "nummer": "EMEA/H/C/007122",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rasonque",
    "indikation_en": "Rasonque as monotherapy is indicated for the treatment of adult patients with metastatic pancreatic adenocarcinoma who have received at least one prior systemic therapy.",
@@ -195,7 +196,7 @@
    "stufe": "fda",
    "datum": "2026-11-16",
    "name": "WILSERDLY",
-   "wirkstoff": "GIREDESTRAN",
+   "wirkstoff": "GIREDESTRANT TARTRATE",
    "gebiet_mesh": "",
    "atc": "",
    "inhaber": "GENENTECH INC",
@@ -210,7 +211,7 @@
    "hubs": [
     "onkologie"
    ],
-   "satz": "Die FDA hat Giredestran (Wilserdly) in Kombination mit Everolimus zur Behandlung von Erwachsenen mit ESR1-mutiertem, hormonrezeptorpositivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom zugelassen."
+   "satz": ""
   },
   {
    "stufe": "zulassung",
@@ -221,10 +222,10 @@
    "atc": "L01FD02",
    "inhaber": "Biocon Biologics Ireland Limited",
    "kennzeichen": [],
-   "gutachten": "Positive",
+   "gutachten": "",
    "nummer": "EMEA/H/C/006844",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pebrilzo",
-   "indikation_en": "Early breast cancerPebrilzo is indicated for use in combination with trastuzumab and chemotherapy in: the neoadjuvant treatment of adult patients with HER2-positive, locally advanced, inflammatory, or early stage breast cancer at high risk of recurrence the adjuvant treatment of adult patients with HER2-positive early breast cancer at high risk of recurrence Metastatic breast cancerPebrilzo is indicated for use in combination with trastuzumab and docetaxel in adult patients with HER2-positive metastatic or locally recurrent unresectable breast cancer, who have not received previous anti-HER2 therapy or chemotherapy for their metastatic disease.",
+   "indikation_en": "Early breast cancer Pebrilzo is indicated for use in combination with trastuzumab and chemotherapy in: the neoadjuvant treatment of adult patients with HER2-positive, locally advanced, inflammatory, or early stage breast cancer at high risk of recurrence the adjuvant treatment of adult patients with HER2-positive early breast cancer at high risk of recurrence Metastatic breast cancer Pebrilzo is indicated for use in combination with trastuzumab and docetaxel in adult patients with HER2-positive metastatic or locally recurrent unresectable breast cancer, who have not received previous anti-HER2 therapy or chemotherapy for their metastatic disease.",
    "hubs": [
     "onkologie"
    ],
@@ -260,7 +261,7 @@
    "atc": "J07BG01",
    "inhaber": "Sanofi Winthrop Industrie",
    "kennzeichen": [],
-   "gutachten": "Positive",
+   "gutachten": "",
    "nummer": "EMEA/H/C/006602",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vaxrabeo",
    "indikation_en": "VaxRabeo is indicated for pre-exposure and post-exposure prophylaxis against rabies in individuals of all age groups.VaxRabeo should be used in accordance with official recommendations.",
@@ -278,7 +279,7 @@
    "atc": "L01XK07",
    "inhaber": "",
    "kennzeichen": [],
-   "gutachten": "Positive",
+   "gutachten": "",
    "nummer": "EMEA/H/C/006708",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sepalna",
    "indikation_en": "Sepalna is indicated as monotherapy for the maintenance treatment of adult patients with advanced (FIGO Stages III and IV) epithelial high-grade ovarian, fallopian tube or primary peritoneal cancer who are in response (complete or partial) following completion of first-line platinum-based chemotherapy.",
@@ -296,7 +297,7 @@
    "atc": "L04AF01",
    "inhaber": "Gedeon Richter Plc.",
    "kennzeichen": [],
-   "gutachten": "Positive",
+   "gutachten": "",
    "nummer": "EMEA/H/C/006698",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/inijaq",
    "indikation_en": "Rheumatoid arthritis&nbsp; Tofacitinib in combination with methotrexate (MTX) is indicated for the treatment of moderate to severe active rheumatoid arthritis (RA) in adult patients who have responded inadequately to, or who are intolerant to one or more disease-modifying antirheumatic drugs (DMARDs).&nbsp; Tofacitinib can be given as monotherapy in case of intolerance to MTX or when treatment with MTX is inappropriate.&nbsp;&nbsp; Psoriatic arthritis&nbsp; Tofacitinib in combination with MTX is indicated for the treatment of active psoriatic arthritis (PsA) in adult patients who have had an inadequate response or who have been intolerant to a prior disease-modifying antirheumatic drug (DMARD) therapy.&nbsp;&nbsp; Ankylosing spondylitis&nbsp; Tofacitinib is indicated for the treatment of adult patients with active ankylosing spondylitis (AS) who have responded inadequately to conventional therapy.&nbsp;&nbsp; Ulcerative colitis&nbsp; Tofacitinib is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis (UC) who have had an inadequate response, lost response, or were intolerant to either conventional therapy or a biologic agent.&nbsp;&nbs",
@@ -314,7 +315,7 @@
    "atc": "L01EJ01",
    "inhaber": "Zentiva k.s.",
    "kennzeichen": [],
-   "gutachten": "Positive",
+   "gutachten": "",
    "nummer": "EMEA/H/C/006791",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ruxolitinib-zentiva",
    "indikation_en": "Myelofibrosis (MF) Ruxolitinib Zentiva is indicated for the treatment of disease-related splenomegaly or symptoms in adult patients with primary myelofibrosis (also known as chronic idiopathic myelofibrosis), post polycythaemia vera myelofibrosis or post essential thrombocythaemia myelofibrosis. Polycythaemia vera (PV) Ruxolitinib Zentiva is indicated for the treatment of adult patients with polycythaemia vera who are resistant to or intolerant of hydroxyurea. Graft versus host disease (GvHD) &nbsp;Acute GvHD Ruxolitinib Zentiva is indicated for the treatment of adults and paediatric patients aged 28 days and older with acute graft versus host disease who have inadequate response to corticosteroids or other systemic therapies (see section 5.1). Chronic GvHD Ruxolitinib Zentiva is indicated for the treatment of adults and paediatric patients aged 6 months and older with chronic graft versus host disease who have inadequate response to corticosteroids or other systemic therapies (see section 5.1).",
@@ -453,10 +454,10 @@
    "stufe": "fda",
    "datum": "2026-11-10",
    "name": "PIMJETMI",
-   "wirkstoff": "PIMICOTINIB",
+   "wirkstoff": "PIMICOTINIB HYDROCHLORIDE",
    "gebiet_mesh": "",
    "atc": "",
-   "inhaber": "EMD SERONO",
+   "inhaber": "EMD SERONO INC",
    "kennzeichen": [
     "NDA",
     "Label Nov 27, 2026"
@@ -502,7 +503,7 @@
    "kennzeichen": [
     "Orphan Drug"
    ],
-   "gutachten": "Positive",
+   "gutachten": "",
    "nummer": "EMEA/H/C/006241",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lynavoy",
    "indikation_en": "Lynavoy is indicated for the treatment of cholestatic pruritus in adult patients with primary biliary cholangitis (PBC).",
@@ -1206,27 +1207,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-25",
-   "name": "JUVMO",
-   "wirkstoff": "TAVAPADON",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "ABBVIE",
-   "kennzeichen": [
-    "NDA",
-    "Label Oct 28, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220415",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ae6df6e-6ca0-420f-bec9-effa7acdd085",
-   "indikation_en": "JUVMO is indicated for the treatment of Parkinson’s disease (PD) in adults. JUVMO is a non-ergot dopamine agonist indicated for the treatment of Parkinson’s disease in adults. ( 1 ) 2",
-   "hubs": [
-    "longevity"
-   ],
-   "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-25",
    "name": "ATEBRIOZ",
    "wirkstoff": "ZILURGISERTIB FUMARATE",
    "gebiet_mesh": "",
@@ -1244,6 +1224,27 @@
     "ohne-hub"
    ],
    "satz": "Die FDA hat Zilurgisertib-Fumarat (Atebrioz) zur Reduktion neuer heterotoper Ossifikationen bei Fibrodysplasia ossificans progressiva zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-25",
+   "name": "JUVMO",
+   "wirkstoff": "TAVAPADON",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "ABBVIE",
+   "kennzeichen": [
+    "NDA",
+    "Label Oct 28, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220415",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ae6df6e-6ca0-420f-bec9-effa7acdd085",
+   "indikation_en": "JUVMO is indicated for the treatment of Parkinson’s disease (PD) in adults. JUVMO is a non-ergot dopamine agonist indicated for the treatment of Parkinson’s disease in adults. ( 1 ) 2",
+   "hubs": [
+    "longevity"
+   ],
+   "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen."
   },
   {
    "stufe": "diga",
@@ -1267,26 +1268,6 @@
    "satz": "Pia-App bei Regelschmerzen ist vorläufig zur Erprobung in das Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen aufgenommen worden und damit auf Rezept erstattungsfähig."
   },
   {
-   "stufe": "fda-wartet",
-   "datum": "2026-09-23",
-   "name": "LYRFIGTU",
-   "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "ELEVAR",
-   "kennzeichen": [
-    "NDA"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220425",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220425",
-   "indikation_en": "",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": ""
-  },
-  {
    "stufe": "fda",
    "datum": "2026-09-23",
    "name": "ONSWIK",
@@ -1308,6 +1289,26 @@
    "satz": "Die FDA hat Insulin Efsitora alfa-gobe (Onswik) zur Verbesserung der Glykämiekontrolle bei Typ-2-Diabetes zugelassen."
   },
   {
+   "stufe": "fda-wartet",
+   "datum": "2026-09-23",
+   "name": "LYRFIGTU",
+   "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "ELEVAR",
+   "kennzeichen": [
+    "NDA"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220425",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220425",
+   "indikation_en": "",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": ""
+  },
+  {
    "stufe": "zulassung",
    "datum": "2026-09-18",
    "name": "Lyrokaul",
@@ -1316,7 +1317,7 @@
    "atc": "C10AX19",
    "inhaber": "LIB Therapeutics B.V.",
    "kennzeichen": [],
-   "gutachten": "Positive",
+   "gutachten": "",
    "nummer": "EMEA/H/C/006694",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrokaul",
    "indikation_en": "Lyrokaul is indicated in adults with primary hypercholesterolaemia (heterozygous familial (HeFH) and non-familial) or mixed dyslipidaemia as an adjunct to diet: in combination with a statin or statin with other lipid-lowering therapies in patients unable to reach low-density lipoprotein cholesterol (LDL-C) goals with the maximum tolerated dose of a statin, or alone or in combination with other lipid-lowering therapies in patients who are statin intolerant or for whom a statin is contraindicated.",
@@ -1352,7 +1353,7 @@
    "atc": "L01EJ01",
    "inhaber": "Viatris Limited",
    "kennzeichen": [],
-   "gutachten": "Positive",
+   "gutachten": "",
    "nummer": "EMEA/H/C/006618",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ruxolitinib-viatris",
    "indikation_en": "Myelofibrosis (MF)&nbsp; Ruxolitinib Viatris is indicated for the treatment of disease-related splenomegaly or symptoms in adult patients with primary myelofibrosis (also known as chronic idiopathic myelofibrosis), post polycythaemia vera myelofibrosis or post essential thrombocythaemia myelofibrosis.&nbsp; Polycythaemia vera (PV)&nbsp; Ruxolitinib Viatris is indicated for the treatment of adult patients with polycythaemia vera who are resistant to or intolerant of hydroxyurea.&nbsp; Graft versus host disease (GvHD)&nbsp;&nbsp; Acute GvHD&nbsp;Ruxolitinib Viatris is indicated for the treatment of adults and paediatric patients aged 28 days and older with acute graft versus host disease who have inadequate response to corticosteroids or other systemic therapies (see section 5.1). Chronic GvHD&nbsp;Ruxolitinib Viatris is indicated for the treatment of adults and paediatric patients aged 6 months and older with chronic graft versus host disease who have inadequate response to corticosteroids or other systemic therapies (see section 5.1).",
@@ -1370,7 +1371,7 @@
    "atc": "S01LA04",
    "inhaber": "Roche Registration GmbH",
    "kennzeichen": [],
-   "gutachten": "Positive",
+   "gutachten": "",
    "nummer": "EMEA/H/C/006527",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/susvimo",
    "indikation_en": "Susvimo is indicated in adult patients for the treatment of neovascular (wet) age-related macular degeneration (nAMD) who have achieved stable disease after previously responding to intravitreal treatment with a vascular endothelial growth factor (VEGF) inhibitor medicinal product.",
@@ -2260,7 +2261,7 @@
    "atc": "L02BA05",
    "inhaber": "AstraZeneca AB",
    "kennzeichen": [],
-   "gutachten": "Positive",
+   "gutachten": "",
    "nummer": "EMEA/H/C/006494",
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/etcamah",
    "indikation_en": "Etcamah&nbsp;in combination with a CDK4/6 inhibitor (palbociclib, ribociclib, or abemaciclib) is indicated for the treatment of&nbsp;adult&nbsp;patients with ER-positive,&nbsp;HER2-negative,&nbsp;locally advanced or metastatic breast&nbsp;cancer upon detection of ESR1‑mutation and without disease progression during first-line endocrine therapy in combination with a CDK4/6 inhibitor (for biomarker based patient-selection, see section 4.2 and 5.1).",
