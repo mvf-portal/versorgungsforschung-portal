@@ -21,8 +21,7 @@
   "antrag_schon_usa": 15
  },
  "warnungen": [
-  "LEMBAZ: FDA-Zulassung, aber der Satz behauptet etwas ueber die EU oder die Erstattung - Satz entfernt",
-  "WILSERDLY: Wirkstoff 'giredestrant' kommt im Satz nicht vor - Satz entfernt"
+  "LEMBAZ: FDA-Zulassung, aber der Satz behauptet etwas ueber die EU oder die Erstattung - Satz entfernt"
  ],
  "eintraege": [
   {
@@ -211,7 +210,7 @@
    "hubs": [
     "onkologie"
    ],
-   "satz": ""
+   "satz": "Die FDA hat Giredestrant (WILSERDLY) in Kombination mit Everolimus zur Behandlung von Erwachsenen mit Östrogen-Rezeptor-positivem, HER2-negativem, ESR1-mutiertem lokal fortgeschrittenem oder metastasiertem Brustkrebs zugelassen."
   },
   {
    "stufe": "zulassung",
