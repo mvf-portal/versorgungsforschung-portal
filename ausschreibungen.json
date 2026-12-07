@@ -1,10 +1,10 @@
 {
- "stand": "03.12.2026",
+ "stand": "07.12.2026",
  "quellen": {
   "Innovationsfonds": 1,
-  "Bund": 51,
-  "grants.gov": 341,
-  "DFG": 7
+  "Bund": 55,
+  "grants.gov": 352,
+  "DFG": 6
  },
  "warnungen": [],
  "themen": [
@@ -46,7 +46,7 @@
    "slug": "ki-gesundheit",
    "name": "Digitalisierung, KI & Gesundheit",
    "domain": "ki.m-vf.de",
-   "anzahl": 1,
+   "anzahl": 2,
    "ausschreibungen": [
     {
      "titel": "Personal Health Informatics for Delivering Actionable Insights to Individuals (R01 Clinical Trial Optional)",
@@ -56,6 +56,15 @@
      "land": "US",
      "beschreibung": "",
      "beleg": "Personal Health Informatics for Delivering Actionable Insights to Individuals"
+    },
+    {
+     "titel": "NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI (T15 Independent Clinical Trial Not Allowed)",
+     "frist": "2027-02-11",
+     "url": "https://www.grants.gov/search-results-detail/361318",
+     "quelle": "grants.gov (HHS-NIH11)",
+     "land": "US",
+     "beschreibung": "",
+     "beleg": "NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI"
     }
    ]
   },
@@ -122,14 +131,24 @@
    "slug": "safety",
    "name": "Patientensicherheit",
    "domain": "safety.m-vf.de",
-   "anzahl": 0,
-   "ausschreibungen": []
+   "anzahl": 1,
+   "ausschreibungen": [
+    {
+     "titel": "Förderbekanntmachung neue Versorgungsformen zum themenoffenen Bereich – einstufig kurz (Einreichung laufend im Jahr möglich)",
+     "frist": "2026-12-31",
+     "url": "https://innovationsfonds.g-ba.de/foerderbekanntmachungen/foerderbekanntmachung-neue-versorgungsformen-zum-themenoffenen-bereich-einstufig-kurz-einreichung-laufend-im-jahr-moeglich.66",
+     "quelle": "Innovationsfonds (G-BA)",
+     "land": "DE",
+     "beschreibung": " Förderbekanntmachung neue Versorgungsformen zum themenoffenen Bereich – einstufig kurz (Einreichung laufend im Jahr möglich) Veröffentlicht am 23.01.2026 | Einreichungsfrist 31.12.2026 23:59 In Bewertung Auf die hier gelisteten Förderbekanntmachungen ist eine Bewerbung nicht mehr möglich. Die eingegangenen Anträge befinden sich in der Bewertung. ",
+     "beleg": "Förderbekanntmachung neue Versorgungsformen zum themenoffenen Bereich – einstufig kurz"
+    }
+   ]
   },
   {
    "slug": "mental",
    "name": "Psychische Gesundheit",
    "domain": "mental.m-vf.de",
-   "anzahl": 5,
+   "anzahl": 4,
    "ausschreibungen": [
     {
      "titel": "Accelerating Solutions to Improve Access and Quality of Empirically-Supported Practices for Youth Mental Health (R01 Clinical Trial Optional)",
@@ -138,7 +157,7 @@
      "quelle": "grants.gov (HHS-NIH11)",
      "land": "US",
      "beschreibung": "",
-     "beleg": "Access and Quality of Empirically-Supported Practices for Youth Mental Health"
+     "beleg": "Improve Access and Quality of Empirically-Supported Practices for Youth Mental Health"
     },
     {
      "titel": "HEAL Initiative: Integrative Management of chronic Pain and OUD for Whole Recovery (IMPOWR) - Building Engagement, Assistance, Capacity, Outreach, and Networks (BEACON) Center (U2C Clinical Trial Not Allowed)",
@@ -147,7 +166,7 @@
      "quelle": "grants.gov (HHS-NIH11)",
      "land": "US",
      "beschreibung": "",
-     "beleg": "Integrative Management of chronic Pain and OUD for Whole Recovery (IMPOWR)"
+     "beleg": "Integrative Management of chronic Pain and OUD for Whole Recovery"
     },
     {
      "titel": "HEAL Initiative: Integrative Management of Chronic Pain and OUD for Whole Recovery (IMPOWR): Research Centers (RM1 Clinical Trial Required)",
@@ -165,16 +184,7 @@
      "quelle": "grants.gov (HHS-NIH11)",
      "land": "US",
      "beschreibung": "",
-     "beleg": "Screening, Brief Intervention and Referral to Treatment or Prevention (SBIRT/P) for alcohol, tobacco, and other drugs (ATOD) use and misuse"
-    },
-    {
-     "titel": "Specialized Alcohol Research Centers (P50 Clinical trial Optional)",
-     "frist": "2027-01-27",
-     "url": "https://www.grants.gov/search-results-detail/361216",
-     "quelle": "grants.gov (HHS-NIH11)",
-     "land": "US",
-     "beschreibung": "",
-     "beleg": "Specialized Alcohol Research Centers"
+     "beleg": "Screening, Brief Intervention and Referral to Treatment or Prevention (SBIRT/P) for alcohol, tobacco, and other drugs"
     }
    ]
   },
@@ -191,7 +201,7 @@
      "quelle": "grants.gov (HHS-NIH11)",
      "land": "US",
      "beschreibung": "",
-     "beleg": "Cancer Treatment and Diagnosis"
+     "beleg": "Early Phase Clinical Trials for Cancer Treatment and Diagnosis"
     },
     {
      "titel": "Cancer Prevention and Control Clinical Trials Grant Program (R01 Clinical Trial Required)",
@@ -203,6 +213,33 @@
      "beleg": "Cancer Prevention and Control Clinical Trials Grant Program"
     },
     {
+     "titel": "Cancer Advancement through Partnerships in Research and Infrastructure (CAPRI) (U54 Clinical Trial Optional)",
+     "frist": "2027-01-25",
+     "url": "https://www.grants.gov/search-results-detail/360393",
+     "quelle": "grants.gov (HHS-NIH11)",
+     "land": "US",
+     "beschreibung": "",
+     "beleg": "Cancer Advancement through Partnerships in Research and Infrastructure (CAPRI)"
+    },
+    {
+     "titel": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
+     "frist": "2027-01-25",
+     "url": "https://www.grants.gov/search-results-detail/361606",
+     "quelle": "grants.gov (HHS-NIH11)",
+     "land": "US",
+     "beschreibung": "",
+     "beleg": "Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium"
+    },
+    {
+     "titel": "Glioblastoma Therapeutics Network (GTN) (U19 Clinical Trial Required)",
+     "frist": "2027-01-11",
+     "url": "https://www.grants.gov/search-results-detail/360606",
+     "quelle": "grants.gov (HHS-NIH11)",
+     "land": "US",
+     "beschreibung": "",
+     "beleg": "Glioblastoma Therapeutics Network (GTN)"
+    },
+    {
      "titel": "Interventions to expand cancer screening and preventive services to ADVANCE health in populations that experience health disparities (R01, Clinical Trial Required)",
      "frist": "2027-01-07",
      "url": "https://www.grants.gov/search-results-detail/356690",
@@ -212,49 +249,22 @@
      "beleg": "expand cancer screening and preventive services"
     },
     {
-     "titel": "Cancer Advancement through Partnerships in Research and Infrastructure (CAPRI) (U54 Clinical Trial Optional)",
-     "frist": "2027-01-25",
-     "url": "https://www.grants.gov/search-results-detail/360393",
-     "quelle": "grants.gov (HHS-NIH11)",
-     "land": "US",
-     "beschreibung": "",
-     "beleg": "Cancer Advancement through Partnerships in Research and Infrastructure"
-    },
-    {
-     "titel": "Pancreatic Cancer Detection Consortium: Management and Data Coordination Unit (U24 Clinical Trial Not Allowed)",
-     "frist": "2027-05-25",
-     "url": "https://www.grants.gov/search-results-detail/361276",
-     "quelle": "grants.gov (HHS-NIH11)",
-     "land": "US",
-     "beschreibung": "",
-     "beleg": "Pancreatic Cancer Detection Consortium"
-    },
-    {
-     "titel": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
-     "frist": "2027-01-25",
-     "url": "https://www.grants.gov/search-results-detail/361606",
-     "quelle": "grants.gov (HHS-NIH11)",
-     "land": "US",
-     "beschreibung": "",
-     "beleg": "Small Cell Lung Cancer (SCLC) Consortium"
-    },
-    {
-     "titel": "Glioblastoma Therapeutics Network (GTN) (U19 Clinical Trial Required)",
+     "titel": "Discovery of the Genetic Basis of Childhood Cancers and of Congenital Anomalies: Gabriella Miller Kids First Pediatric Research Program (X01 Clinical Trial Not Allowed)",
      "frist": "2027-01-11",
-     "url": "https://www.grants.gov/search-results-detail/360606",
+     "url": "https://www.grants.gov/search-results-detail/361164",
      "quelle": "grants.gov (HHS-NIH11)",
      "land": "US",
      "beschreibung": "",
-     "beleg": "Glioblastoma Therapeutics Network"
+     "beleg": "Genetic Basis of Childhood Cancers and of Congenital Anomalies"
     },
     {
-     "titel": "Limited Competition: Biospecimen Banks to support NCI National Clinical Trials Network Biospecimen Banks (NCTN Biobanks) and the NCI Early-Phase and Experimental Clinical Trials Biospecimen Bank (EET Biobank) (U24 Clinical Trial Not Allowed)",
-     "frist": "2027-02-11",
-     "url": "https://www.grants.gov/search-results-detail/361134",
+     "titel": "Population Approaches to Reducing Alcohol-related Cancer Risk (R01 Clinical Trial Optional)",
+     "frist": "2027-01-07",
+     "url": "https://www.grants.gov/search-results-detail/357021",
      "quelle": "grants.gov (HHS-NIH11)",
      "land": "US",
      "beschreibung": "",
-     "beleg": "NCI National Clinical Trials Network Biospecimen Banks"
+     "beleg": "Reducing Alcohol-related Cancer Risk"
     }
    ]
   },
@@ -262,62 +272,15 @@
    "slug": "kardio",
    "name": "Kardiologie",
    "domain": "kardio.m-vf.de",
-   "anzahl": 3,
-   "ausschreibungen": [
-    {
-     "titel": "Continuation of the Cardiovascular Repository for-Type 1 Diabetes (CARE-T1D) Consortium U01 (Open Competition)- Research (U01, Clinical Trial Not Allowed)",
-     "frist": "2027-03-10",
-     "url": "https://www.grants.gov/search-results-detail/360626",
-     "quelle": "grants.gov (HHS-NIH11)",
-     "land": "US",
-     "beschreibung": "",
-     "beleg": "Continuation of the Cardiovascular Repository for-Type 1 Diabetes (CARE-T1D) Consortium"
-    },
-    {
-     "titel": "NHLBI Early Phase Clinical Trials for Therapeutics and/or Diagnostics for HLBS Disorders (R61/R33 Clinical Trial Required)",
-     "frist": "2027-02-03",
-     "url": "https://www.grants.gov/search-results-detail/357543",
-     "quelle": "grants.gov (HHS-NIH11)",
-     "land": "US",
-     "beschreibung": "",
-     "beleg": "Early Phase Clinical Trials for Therapeutics and/or Diagnostics for HLBS Disorders"
-    },
-    {
-     "titel": "NHLBI Early Phase Clinical Trials for Therapeutics and/or Diagnostics for HLBS Disorders (R33 CT Required)",
-     "frist": "2027-02-03",
-     "url": "https://www.grants.gov/search-results-detail/357542",
-     "quelle": "grants.gov (HHS-NIH11)",
-     "land": "US",
-     "beschreibung": "",
-     "beleg": "Early Phase Clinical Trials for Therapeutics and/or Diagnostics for HLBS Disorders"
-    }
-   ]
+   "anzahl": 0,
+   "ausschreibungen": []
   },
   {
    "slug": "diabetes",
    "name": "Diabetes",
    "domain": "diabetes.m-vf.de",
-   "anzahl": 2,
-   "ausschreibungen": [
-    {
-     "titel": "Diabetes Research Centers (P30 Clinical Trial Optional)",
-     "frist": "2027-01-27",
-     "url": "https://www.grants.gov/search-results-detail/359145",
-     "quelle": "grants.gov (HHS-NIH11)",
-     "land": "US",
-     "beschreibung": "",
-     "beleg": "Diabetes Research Centers (P30 Clinical Trial Optional)"
-    },
-    {
-     "titel": "Continuation of the Cardiovascular Repository for-Type 1 Diabetes (CARE-T1D) Consortium U01 (Open Competition)- Research (U01, Clinical Trial Not Allowed)",
-     "frist": "2027-03-10",
-     "url": "https://www.grants.gov/search-results-detail/360626",
-     "quelle": "grants.gov (HHS-NIH11)",
-     "land": "US",
-     "beschreibung": "",
-     "beleg": "Cardiovascular Repository for-Type 1 Diabetes (CARE-T1D) Consortium"
-    }
-   ]
+   "anzahl": 0,
+   "ausschreibungen": []
   },
   {
    "slug": "muskel",
@@ -337,7 +300,7 @@
    "slug": "kinder",
    "name": "Kinder- und Jugendmedizin",
    "domain": "kinder.m-vf.de",
-   "anzahl": 1,
+   "anzahl": 5,
    "ausschreibungen": [
     {
      "titel": "Deutsches Zentrum für Kinder- und Jugendgesundheit – Ausbauphase",
@@ -347,22 +310,7 @@
      "land": "DE",
      "beschreibung": "Richtlinie zur Förderung einer Ausbauphase für das künftige Deutsche Zentrum für Kinder- und Jugendgesundheit (DZKJ). BAnz vom 16.11.2026. Das BMFTR beabsichtigt im Rahmenprogramm Gesundheitsforschung, aufbauend auf der Richtlinie zur Förderung der Konzeptentwicklung zum Aufbau eines Deutschen Zentrums für Kinder- und Jugendgesundheit, die sieben ausgewählten Standorte für eine Ausbauphase des Deutschen Zentrums für Kinder- und Jugendgesundheit weiter zu fördern.",
      "beleg": "Deutsches Zentrum für Kinder- und Jugendgesundheit – Ausbauphase"
-    }
-   ]
-  },
-  {
-   "slug": "neuro",
-   "name": "Neurologie",
-   "domain": "neuro.m-vf.de",
-   "anzahl": 0,
-   "ausschreibungen": []
-  },
-  {
-   "slug": "genom",
-   "name": "Genommedizin & Seltene Erkrankungen",
-   "domain": "genom.m-vf.de",
-   "anzahl": 2,
-   "ausschreibungen": [
+    },
     {
      "titel": "Discovery of the Genetic Basis of Childhood Cancers and of Congenital Anomalies: Gabriella Miller Kids First Pediatric Research Program (X01 Clinical Trial Not Allowed)",
      "frist": "2027-01-11",
@@ -371,6 +319,76 @@
      "land": "US",
      "beschreibung": "",
      "beleg": "Discovery of the Genetic Basis of Childhood Cancers and of Congenital Anomalies: Gabriella Miller Kids First Pediatric Research Program"
+    },
+    {
+     "titel": "Genomic Data Generation Center for the Gabriella Miller Kids First Pediatric Research Program (U24 Clinical Trial Not Allowed)",
+     "frist": "2027-01-08",
+     "url": "https://www.grants.gov/search-results-detail/358954",
+     "quelle": "grants.gov (HHS-NIH11)",
+     "land": "US",
+     "beschreibung": "",
+     "beleg": "Genomic Data Generation Center for the Gabriella Miller Kids First Pediatric Research Program"
+    },
+    {
+     "titel": "Single Source: Continued Development of the Gabriella Miller Kids First Pediatric Data Resource Center (U2C Clinical Trial Not Allowed)",
+     "frist": "2027-01-08",
+     "url": "https://www.grants.gov/search-results-detail/358959",
+     "quelle": "grants.gov (HHS-NIH11)",
+     "land": "US",
+     "beschreibung": "",
+     "beleg": "Continued Development of the Gabriella Miller Kids First Pediatric Data Resource Center"
+    },
+    {
+     "titel": "Gabriella Miller Kids First Training and Outreach Core (U24 Clinical Trial Not Allowed)",
+     "frist": "2027-01-08",
+     "url": "https://www.grants.gov/search-results-detail/358960",
+     "quelle": "grants.gov (HHS-NIH11)",
+     "land": "US",
+     "beschreibung": "",
+     "beleg": "Gabriella Miller Kids First Training and Outreach Core"
+    }
+   ]
+  },
+  {
+   "slug": "neuro",
+   "name": "Neurologie",
+   "domain": "neuro.m-vf.de",
+   "anzahl": 1,
+   "ausschreibungen": [
+    {
+     "titel": "Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research (RM1 Clinical Trial Optional)",
+     "frist": "2027-01-26",
+     "url": "https://www.grants.gov/search-results-detail/356204",
+     "quelle": "grants.gov (HHS-NIH11)",
+     "land": "US",
+     "beschreibung": "",
+     "beleg": "Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research"
+    }
+   ]
+  },
+  {
+   "slug": "genom",
+   "name": "Genommedizin & Seltene Erkrankungen",
+   "domain": "genom.m-vf.de",
+   "anzahl": 3,
+   "ausschreibungen": [
+    {
+     "titel": "Zell- und Gentherapie für die personalisierte Medizin",
+     "frist": "2027-01-20",
+     "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-03-bekanntmachung-personalisierte-medizin.html",
+     "quelle": "Bund (foerderinfo.bund.de)",
+     "land": "DE",
+     "beschreibung": "Richtlinie zur Förderung von Projekten zum Thema \"Zell- und Gentherapie für die personalisierte Medizin\" innerhalb der Europäischen Partnerschaft für Personalisierte Medizin. BAnz vom 03.12.2026. Diese Förderrichtlinie gilt in Verbindung mit dem Rahmenprogramm Gesundheitsforschung, siehe https://www.gesundheitsforschung-BMFTR.de/files/Rahmenprogramm_Gesundheitsforschung_barrierefrei.pdf. Sie unterstützt neben dem Beitrag zu den operativen, spezifischen und globalen Zielen von EP PerMed die Ziele des strategischen Forschungsfeldes \"Gesundheitsforschung\" der Hightech Agenda Deutschland.",
+     "beleg": "Zell- und Gentherapie für die personalisierte Medizin"
+    },
+    {
+     "titel": "Discovery of the Genetic Basis of Childhood Cancers and of Congenital Anomalies: Gabriella Miller Kids First Pediatric Research Program (X01 Clinical Trial Not Allowed)",
+     "frist": "2027-01-11",
+     "url": "https://www.grants.gov/search-results-detail/361164",
+     "quelle": "grants.gov (HHS-NIH11)",
+     "land": "US",
+     "beschreibung": "",
+     "beleg": "Discovery of the Genetic Basis of Childhood Cancers and of Congenital Anomalies"
     },
     {
      "titel": "Genomic Data Generation Center for the Gabriella Miller Kids First Pediatric Research Program (U24 Clinical Trial Not Allowed)",
