@@ -1,10 +1,10 @@
 {
- "stand": "07.12.2026",
+ "stand": "08.12.2026",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
-  "zulassung": 35,
-  "gutachten": 23,
+  "zulassung": 36,
+  "gutachten": 22,
   "ohne_hub": 16,
   "bekanntmachungen_gelesen": 3,
   "diga_roh": 37,
@@ -47,27 +47,6 @@
   {
    "stufe": "fda",
    "datum": "2026-11-23",
-   "name": "WILSERDLY",
-   "wirkstoff": "GIREDESTRANT",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "GENENTECH INC",
-   "kennzeichen": [
-    "NDA",
-    "Label Dec 04, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA221325",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ff7bdd3-dd8b-43e5-b249-15b5483e4658",
-   "indikation_en": "WILSERDLY is an estrogen receptor antagonist indicated: as a single agent for the adjuvant treatment of adults with estrogen receptor-positive (ER+), human epidermal growth factor receptor 2-negative (HER2-), stage I, II, and III breast cancer at intermediate to high risk of recurrence. ( 1.1 ) in combination with everolimus for the treatment of adults with ER+, HER2-, ESR1 -mutated locally advanced or metastatic breast cancer, as detected by an FDA-authorized test, whose disease has recurred during or after completion of endocrine-based adjuvant therapy, or has progressed on at least one endocrine-based regimen in the metastatic setting. ( 1.2 , 2.1 ) 1.1 Early Breast Cancer WILSERDLY, as a single agent, is indicated for the adjuvant treatment of adults with estrogen receptor-positive (ER+), human epidermal growth factor receptor 2-negative (HER2-), stage I, II, and III breast cancer at intermediate to high risk of recurrence. 1.2 Locally Advanced or Metastatic Breast Cancer WILSERDLY, in combination with everolimus, is indicated for the treatment of adults with ER+, HER2-, ESR1 -mutated locally advanced or metastatic breast cancer, as detected by an FDA-authorized test, whose disease has recurred during or after completion of endocrine-based adjuvant therapy, or has progressed on at least one endocrine-based regimen in the metastatic setting. 2",
-   "hubs": [
-    "onkologie"
-   ],
-   "satz": "Die FDA hat Giredestrant (Wilserdly) in Kombination mit Everolimus zur Behandlung von Erwachsenen mit ESR1-mutiertem, hormonrezeptorpositivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-11-23",
    "name": "WELGEMDA",
    "wirkstoff": "RIBITOL",
    "gebiet_mesh": "",
@@ -88,24 +67,24 @@
   },
   {
    "stufe": "fda",
-   "datum": "2026-11-18",
-   "name": "LIVSAYIS",
-   "wirkstoff": "CEMDISIRAN SODIUM",
+   "datum": "2026-11-23",
+   "name": "WILSERDLY",
+   "wirkstoff": "GIREDESTRANT",
    "gebiet_mesh": "",
    "atc": "",
-   "inhaber": "REGENERON",
+   "inhaber": "GENENTECH INC",
    "kennzeichen": [
     "NDA",
-    "Label Nov 23, 2026"
+    "Label Dec 04, 2026"
    ],
    "gutachten": "",
-   "nummer": "FDA-NDA221251",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=122beaf9-5add-45ae-9a2e-457af1a7dddf",
-   "indikation_en": "LIVSAYIS is indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody-positive. LIVSAYIS is a complement C5-directed small interfering RNA indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody positive. ( 1 ) 2",
+   "nummer": "FDA-NDA221325",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ff7bdd3-dd8b-43e5-b249-15b5483e4658",
+   "indikation_en": "WILSERDLY is an estrogen receptor antagonist indicated: as a single agent for the adjuvant treatment of adults with estrogen receptor-positive (ER+), human epidermal growth factor receptor 2-negative (HER2-), stage I, II, and III breast cancer at intermediate to high risk of recurrence. ( 1.1 ) in combination with everolimus for the treatment of adults with ER+, HER2-, ESR1 -mutated locally advanced or metastatic breast cancer, as detected by an FDA-authorized test, whose disease has recurred during or after completion of endocrine-based adjuvant therapy, or has progressed on at least one endocrine-based regimen in the metastatic setting. ( 1.2 , 2.1 ) 1.1 Early Breast Cancer WILSERDLY, as a single agent, is indicated for the adjuvant treatment of adults with estrogen receptor-positive (ER+), human epidermal growth factor receptor 2-negative (HER2-), stage I, II, and III breast cancer at intermediate to high risk of recurrence. 1.2 Locally Advanced or Metastatic Breast Cancer WILSERDLY, in combination with everolimus, is indicated for the treatment of adults with ER+, HER2-, ESR1 -mutated locally advanced or metastatic breast cancer, as detected by an FDA-authorized test, whose disease has recurred during or after completion of endocrine-based adjuvant therapy, or has progressed on at least one endocrine-based regimen in the metastatic setting. 2",
    "hubs": [
-    "ohne-hub"
+    "onkologie"
    ],
-   "satz": "Die FDA hat Cemdisiran (Livsayis) zur Behandlung der generalisierten Myasthenia gravis bei Erwachsenen mit Anti-Acetylcholinrezeptor-Antikörpern zugelassen."
+   "satz": "Die FDA hat Giredestrant (Wilserdly) in Kombination mit Everolimus zur Behandlung von Erwachsenen mit ESR1-mutiertem, hormonrezeptorpositivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom zugelassen."
   },
   {
    "stufe": "fda",
@@ -127,6 +106,27 @@
     "ohne-hub"
    ],
    "satz": "Die FDA hat Venglustat (Infilbray) zur Behandlung neurologischer Manifestationen der Gaucher-Erkrankung Typ 3 zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-11-18",
+   "name": "LIVSAYIS",
+   "wirkstoff": "CEMDISIRAN SODIUM",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "REGENERON",
+   "kennzeichen": [
+    "NDA",
+    "Label Nov 23, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA221251",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=122beaf9-5add-45ae-9a2e-457af1a7dddf",
+   "indikation_en": "LIVSAYIS is indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody-positive. LIVSAYIS is a complement C5-directed small interfering RNA indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody positive. ( 1 ) 2",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Cemdisiran (Livsayis) zur Behandlung der generalisierten Myasthenia gravis bei Erwachsenen mit Anti-Acetylcholinrezeptor-Antikörpern zugelassen."
   },
   {
    "stufe": "fda",
@@ -1206,27 +1206,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-25",
-   "name": "ATEBRIOZ",
-   "wirkstoff": "ZILURGISERTIB FUMARATE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "MIRUM",
-   "kennzeichen": [
-    "NDA",
-    "Label Oct 12, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA221198",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f542e4b0-072a-42c6-80c9-5977054971e0",
-   "indikation_en": "ATEBRIOZ is indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ATEBRIOZ is an activin receptor-like kinase-2 (ALK2) inhibitor indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ( 1 ) 2.",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Die FDA hat Zilurgisertib-Fumarat (Atebrioz) zur Reduktion neuer heterotoper Ossifikationen bei Fibrodysplasia ossificans progressiva zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-25",
    "name": "JUVMO",
    "wirkstoff": "TAVAPADON",
    "gebiet_mesh": "",
@@ -1244,6 +1223,27 @@
     "longevity"
    ],
    "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-25",
+   "name": "ATEBRIOZ",
+   "wirkstoff": "ZILURGISERTIB FUMARATE",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "MIRUM",
+   "kennzeichen": [
+    "NDA",
+    "Label Oct 12, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA221198",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f542e4b0-072a-42c6-80c9-5977054971e0",
+   "indikation_en": "ATEBRIOZ is indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ATEBRIOZ is an activin receptor-like kinase-2 (ALK2) inhibitor indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ( 1 ) 2.",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Zilurgisertib-Fumarat (Atebrioz) zur Reduktion neuer heterotoper Ossifikationen bei Fibrodysplasia ossificans progressiva zugelassen."
   },
   {
    "stufe": "diga",
@@ -1267,6 +1267,26 @@
    "satz": "Pia-App bei Regelschmerzen ist vorläufig zur Erprobung in das Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen aufgenommen worden und damit auf Rezept erstattungsfähig."
   },
   {
+   "stufe": "fda-wartet",
+   "datum": "2026-09-23",
+   "name": "LYRFIGTU",
+   "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "ELEVAR",
+   "kennzeichen": [
+    "NDA"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220425",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220425",
+   "indikation_en": "",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": ""
+  },
+  {
    "stufe": "fda",
    "datum": "2026-09-23",
    "name": "ONSWIK",
@@ -1286,26 +1306,6 @@
     "diabetes"
    ],
    "satz": "Die FDA hat Insulin Efsitora alfa-gobe (Onswik) zur Verbesserung der Glykämiekontrolle bei Typ-2-Diabetes zugelassen."
-  },
-  {
-   "stufe": "fda-wartet",
-   "datum": "2026-09-23",
-   "name": "LYRFIGTU",
-   "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "ELEVAR",
-   "kennzeichen": [
-    "NDA"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220425",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220425",
-   "indikation_en": "",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": ""
   },
   {
    "stufe": "zulassung",
@@ -1541,27 +1541,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-11",
-   "name": "PIXCLARA",
-   "wirkstoff": "FLORETYROSINE F-18",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "TELIX",
-   "kennzeichen": [
-    "NDA",
-    "Label Oct 09, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA218592",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc78b128-3768-4448-b019-61574db05714",
-   "indikation_en": "PIXCLARA is indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. PIXCLARA is a radioactive diagnostic drug indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. ( 1 ) 2",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Die FDA hat Floretyrosin F-18 (Pixclara) zur PET-Bildgebung zur Differenzierung von rezidivierendem oder progredientem Gliom von therapieassoziierten Veränderungen zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-11",
    "name": "ISEMBYLD",
    "wirkstoff": "APITEGROMAB-MSTN",
    "gebiet_mesh": "",
@@ -1579,6 +1558,27 @@
     "ohne-hub"
    ],
    "satz": "Die FDA hat Apitegromab-MSTN (ISEMBYLD) zur Behandlung der spinalen Muskelatrophie bei Patienten ab zwei Jahren unter SMN2-gerichteter Therapie zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-11",
+   "name": "PIXCLARA",
+   "wirkstoff": "FLORETYROSINE F-18",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "TELIX",
+   "kennzeichen": [
+    "NDA",
+    "Label Oct 09, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA218592",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc78b128-3768-4448-b019-61574db05714",
+   "indikation_en": "PIXCLARA is indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. PIXCLARA is a radioactive diagnostic drug indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. ( 1 ) 2",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Floretyrosin F-18 (Pixclara) zur PET-Bildgebung zur Differenzierung von rezidivierendem oder progredientem Gliom von therapieassoziierten Veränderungen zugelassen."
   },
   {
    "stufe": "diga",
@@ -1781,6 +1781,26 @@
    "satz": "Die FDA hat Garetosmab-grts (PASATRU) zur Reduktion neuer heterotoper Ossifikationen und klinisch bewerteter Schübe bei Fibrodysplasia ossificans progressiva zugelassen."
   },
   {
+   "stufe": "fda-wartet",
+   "datum": "2026-08-13",
+   "name": "TAUKLARIFY",
+   "wirkstoff": "FLORQUINITAU F-18",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "CERVEAU LANTHEUS",
+   "kennzeichen": [
+    "NDA"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220496",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220496",
+   "indikation_en": "",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": ""
+  },
+  {
    "stufe": "fda",
    "datum": "2026-08-13",
    "name": "ZENBEXUS",
@@ -1800,26 +1820,6 @@
     "onkologie"
    ],
    "satz": "Die FDA hat Iberdomide (ZENBEXUS) in Kombination mit Daratumumab und Dexamethason zur Behandlung des multiplen Myeloms zugelassen."
-  },
-  {
-   "stufe": "fda-wartet",
-   "datum": "2026-08-13",
-   "name": "TAUKLARIFY",
-   "wirkstoff": "FLORQUINITAU F-18",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "CERVEAU LANTHEUS",
-   "kennzeichen": [
-    "NDA"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220496",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220496",
-   "indikation_en": "",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": ""
   },
   {
    "stufe": "antrag",
