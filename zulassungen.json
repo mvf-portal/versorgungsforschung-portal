@@ -1,5 +1,5 @@
 {
- "stand": "08.12.2026",
+ "stand": "09.12.2026",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
@@ -9,10 +9,10 @@
   "bekanntmachungen_gelesen": 3,
   "diga_roh": 37,
   "diga_gezeigt": 5,
-  "fda_roh": 37,
-  "fda_mit_label": 33,
-  "fda_ohne_label": 4,
-  "fda_mit_hub": 17,
+  "fda_roh": 38,
+  "fda_mit_label": 35,
+  "fda_ohne_label": 3,
+  "fda_mit_hub": 18,
   "antrag_roh": 100,
   "antrag_generisch": 28,
   "antrag_gezeigt": 63,
@@ -24,6 +24,27 @@
   "LEMBAZ: FDA-Zulassung, aber der Satz behauptet etwas ueber die EU oder die Erstattung - Satz entfernt"
  ],
  "eintraege": [
+  {
+   "stufe": "fda",
+   "datum": "2026-12-03",
+   "name": "VELEXBRU",
+   "wirkstoff": "TIRABRUTINIB",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "DECIPHERA PHARMS",
+   "kennzeichen": [
+    "NDA",
+    "Label Dec 07, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA219758",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=619b658a-c202-48d7-9b4c-0c0891e52cca",
+   "indikation_en": "VELEXBRU is a kinase inhibitor indicated for the treatment of adult patients with primary central nervous system lymphoma (PCNSL) who have received at least 1 prior line of therapy, including a high-dose methotrexate-based regimen. This indication is approved under accelerated approval based on response rate and durability of response [see Clinical Studies ( 14.1 )] . Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial. VELEXBRU is a kinase inhibitor indicated for the treatment of adult patients with primary central nervous system lymphoma (PCNSL) who have received at least 1 prior line of therapy, including a high-dose methotrexate-based regimen. ( 1 ) This indication is approved under accelerated approval based on response rate and durability of response. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial. 2",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Die FDA hat Tirabrutinib (Velexbru) zur Behandlung des primären Lymphoms des Zentralnervensystems nach mindestens einer Vortherapie zugelassen."
+  },
   {
    "stufe": "fda-wartet",
    "datum": "2026-11-24",
@@ -47,27 +68,6 @@
   {
    "stufe": "fda",
    "datum": "2026-11-23",
-   "name": "WELGEMDA",
-   "wirkstoff": "RIBITOL",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "ML BIO SOLUTIONS INC",
-   "kennzeichen": [
-    "NDA",
-    "Label Nov 27, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220905",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50260739-5e9d-4a53-b245-6ca348d49fbf",
-   "indikation_en": "WELGEMDA is indicated for the treatment of limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9) in adult and pediatric patients weighing at least 30 kg. WELGEMDA is indicated for the treatment of limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9) in adult and pediatric patients weighing at least 30 kg. ( 1 ) 2",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Die FDA hat Ribitol (Welgemda) zur Behandlung der Muskeldystrophie Typ LGMD2I/R9 (Gliedergürtel-Muskeldystrophie) bei Patienten ab 30 kg Körpergewicht zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-11-23",
    "name": "WILSERDLY",
    "wirkstoff": "GIREDESTRANT",
    "gebiet_mesh": "",
@@ -85,6 +85,27 @@
     "onkologie"
    ],
    "satz": "Die FDA hat Giredestrant (Wilserdly) in Kombination mit Everolimus zur Behandlung von Erwachsenen mit ESR1-mutiertem, hormonrezeptorpositivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-11-23",
+   "name": "WELGEMDA",
+   "wirkstoff": "RIBITOL",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "ML BIO SOLUTIONS INC",
+   "kennzeichen": [
+    "NDA",
+    "Label Nov 27, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220905",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50260739-5e9d-4a53-b245-6ca348d49fbf",
+   "indikation_en": "WELGEMDA is indicated for the treatment of limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9) in adult and pediatric patients weighing at least 30 kg. WELGEMDA is indicated for the treatment of limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9) in adult and pediatric patients weighing at least 30 kg. ( 1 ) 2",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Ribitol (Welgemda) zur Behandlung der Muskeldystrophie Typ LGMD2I/R9 (Gliedergürtel-Muskeldystrophie) bei Patienten ab 30 kg Körpergewicht zugelassen."
   },
   {
    "stufe": "fda",
@@ -591,7 +612,7 @@
    "satz": "Der CHMP empfiehlt die Zulassung von Kizfizo (Temozolomid) zur Behandlung des Glioblastoma multiforme bei Erwachsenen und maligner Gliome bei Kindern."
   },
   {
-   "stufe": "fda-wartet",
+   "stufe": "fda",
    "datum": "2026-10-09",
    "name": "HOVILPRI",
    "wirkstoff": "PRITELIVIR MESYLATE",
@@ -599,16 +620,17 @@
    "atc": "",
    "inhaber": "AICURIS ANTI-INFECT",
    "kennzeichen": [
-    "NDA"
+    "NDA",
+    "Label Dec 08, 2026"
    ],
    "gutachten": "",
    "nummer": "FDA-NDA221154",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221154",
-   "indikation_en": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c1ab798-3544-48b3-a35f-b99f11ac9c9b",
+   "indikation_en": "HOVILPRI is indicated in immunocompromised adults for the treatment of mucocutaneous lesions caused by herpes simplex virus (HSV) infection that is refractory (with or without documented resistance) to treatment with acyclovir, valacyclovir, or famciclovir [see Clinical Studies ( 14.1 )] . HOVILPRI is a herpes simplex virus (HSV) helicase-primase inhibitor indicated in immunocompromised adults for the treatment of mucocutaneous lesions caused by herpes simplex virus (HSV) infection that is refractory (with or without documented resistance) to treatment with acyclovir, valacyclovir, or famciclovir. ( 1 ) 2",
    "hubs": [
     "ohne-hub"
    ],
-   "satz": ""
+   "satz": "Die FDA hat Pritelivir (Hovilpri) zur Behandlung von acyclovir-refraktären mukokutanen Herpes-simplex-Virus-Infektionen bei immungeschwächten Erwachsenen zugelassen."
   },
   {
    "stufe": "antrag",
@@ -1206,27 +1228,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-25",
-   "name": "JUVMO",
-   "wirkstoff": "TAVAPADON",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "ABBVIE",
-   "kennzeichen": [
-    "NDA",
-    "Label Oct 28, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220415",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ae6df6e-6ca0-420f-bec9-effa7acdd085",
-   "indikation_en": "JUVMO is indicated for the treatment of Parkinson’s disease (PD) in adults. JUVMO is a non-ergot dopamine agonist indicated for the treatment of Parkinson’s disease in adults. ( 1 ) 2",
-   "hubs": [
-    "longevity"
-   ],
-   "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-25",
    "name": "ATEBRIOZ",
    "wirkstoff": "ZILURGISERTIB FUMARATE",
    "gebiet_mesh": "",
@@ -1244,6 +1245,27 @@
     "ohne-hub"
    ],
    "satz": "Die FDA hat Zilurgisertib-Fumarat (Atebrioz) zur Reduktion neuer heterotoper Ossifikationen bei Fibrodysplasia ossificans progressiva zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-25",
+   "name": "JUVMO",
+   "wirkstoff": "TAVAPADON",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "ABBVIE",
+   "kennzeichen": [
+    "NDA",
+    "Label Oct 28, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220415",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ae6df6e-6ca0-420f-bec9-effa7acdd085",
+   "indikation_en": "JUVMO is indicated for the treatment of Parkinson’s disease (PD) in adults. JUVMO is a non-ergot dopamine agonist indicated for the treatment of Parkinson’s disease in adults. ( 1 ) 2",
+   "hubs": [
+    "longevity"
+   ],
+   "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen."
   },
   {
    "stufe": "diga",
@@ -1267,26 +1289,6 @@
    "satz": "Pia-App bei Regelschmerzen ist vorläufig zur Erprobung in das Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen aufgenommen worden und damit auf Rezept erstattungsfähig."
   },
   {
-   "stufe": "fda-wartet",
-   "datum": "2026-09-23",
-   "name": "LYRFIGTU",
-   "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "ELEVAR",
-   "kennzeichen": [
-    "NDA"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220425",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220425",
-   "indikation_en": "",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": ""
-  },
-  {
    "stufe": "fda",
    "datum": "2026-09-23",
    "name": "ONSWIK",
@@ -1306,6 +1308,26 @@
     "diabetes"
    ],
    "satz": "Die FDA hat Insulin Efsitora alfa-gobe (Onswik) zur Verbesserung der Glykämiekontrolle bei Typ-2-Diabetes zugelassen."
+  },
+  {
+   "stufe": "fda-wartet",
+   "datum": "2026-09-23",
+   "name": "LYRFIGTU",
+   "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "ELEVAR",
+   "kennzeichen": [
+    "NDA"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220425",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220425",
+   "indikation_en": "",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": ""
   },
   {
    "stufe": "zulassung",
@@ -1541,27 +1563,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-11",
-   "name": "ISEMBYLD",
-   "wirkstoff": "APITEGROMAB-MSTN",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "SCHOLAR ROCK INC",
-   "kennzeichen": [
-    "BLA",
-    "Label Sep 17, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-BLA761463",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1cd8ab8-8a10-48ed-9806-75a44f22b963",
-   "indikation_en": "ISEMBYLD is indicated for the treatment of spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently receiving a survival motor neuron 2 (SMN2)-targeted treatment. ISEMBYLD is a recombinant monoclonal antibody targeting proforms of myostatin, indicated for the treatment of spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently receiving a survival motor neuron 2 (SMN2)-targeted treatment. ( 1 ) 2",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Die FDA hat Apitegromab-MSTN (ISEMBYLD) zur Behandlung der spinalen Muskelatrophie bei Patienten ab zwei Jahren unter SMN2-gerichteter Therapie zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-11",
    "name": "PIXCLARA",
    "wirkstoff": "FLORETYROSINE F-18",
    "gebiet_mesh": "",
@@ -1579,6 +1580,27 @@
     "ohne-hub"
    ],
    "satz": "Die FDA hat Floretyrosin F-18 (Pixclara) zur PET-Bildgebung zur Differenzierung von rezidivierendem oder progredientem Gliom von therapieassoziierten Veränderungen zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-11",
+   "name": "ISEMBYLD",
+   "wirkstoff": "APITEGROMAB-MSTN",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "SCHOLAR ROCK INC",
+   "kennzeichen": [
+    "BLA",
+    "Label Sep 17, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-BLA761463",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1cd8ab8-8a10-48ed-9806-75a44f22b963",
+   "indikation_en": "ISEMBYLD is indicated for the treatment of spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently receiving a survival motor neuron 2 (SMN2)-targeted treatment. ISEMBYLD is a recombinant monoclonal antibody targeting proforms of myostatin, indicated for the treatment of spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently receiving a survival motor neuron 2 (SMN2)-targeted treatment. ( 1 ) 2",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Apitegromab-MSTN (ISEMBYLD) zur Behandlung der spinalen Muskelatrophie bei Patienten ab zwei Jahren unter SMN2-gerichteter Therapie zugelassen."
   },
   {
    "stufe": "diga",
