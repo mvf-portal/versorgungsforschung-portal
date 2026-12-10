@@ -1,16 +1,16 @@
 {
- "stand": "09.12.2026",
+ "stand": "10.12.2026",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
-  "zulassung": 36,
-  "gutachten": 22,
+  "zulassung": 37,
+  "gutachten": 21,
   "ohne_hub": 16,
   "bekanntmachungen_gelesen": 3,
   "diga_roh": 37,
   "diga_gezeigt": 5,
-  "fda_roh": 38,
-  "fda_mit_label": 35,
+  "fda_roh": 37,
+  "fda_mit_label": 34,
   "fda_ohne_label": 3,
   "fda_mit_hub": 18,
   "antrag_roh": 100,
@@ -18,7 +18,7 @@
   "antrag_gezeigt": 63,
   "antrag_ohne_hub": 28,
   "antrag_stand": "november 2026",
-  "antrag_schon_usa": 15
+  "antrag_schon_usa": 14
  },
  "warnungen": [
   "LEMBAZ: FDA-Zulassung, aber der Satz behauptet etwas ueber die EU oder die Erstattung - Satz entfernt"
@@ -110,27 +110,6 @@
   {
    "stufe": "fda",
    "datum": "2026-11-18",
-   "name": "INFILBRAY",
-   "wirkstoff": "VENGLUSTAT MALATE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "GENZYME SANOFI",
-   "kennzeichen": [
-    "NDA",
-    "Label Nov 23, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA221144",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46d0c64b-2eb5-4f3c-b7c2-aaff221b5e8e",
-   "indikation_en": "INFILBRAY is indicated for the treatment of neurological manifestations of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg. INFILBRAY is a glucosylceramide synthase inhibitor indicated for the treatment of neurological manifestations of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg. ( 1 ) 2",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Die FDA hat Venglustat (Infilbray) zur Behandlung neurologischer Manifestationen der Gaucher-Erkrankung Typ 3 zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-11-18",
    "name": "LIVSAYIS",
    "wirkstoff": "CEMDISIRAN SODIUM",
    "gebiet_mesh": "",
@@ -148,6 +127,27 @@
     "ohne-hub"
    ],
    "satz": "Die FDA hat Cemdisiran (Livsayis) zur Behandlung der generalisierten Myasthenia gravis bei Erwachsenen mit Anti-Acetylcholinrezeptor-Antikörpern zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-11-18",
+   "name": "INFILBRAY",
+   "wirkstoff": "VENGLUSTAT MALATE",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "GENZYME SANOFI",
+   "kennzeichen": [
+    "NDA",
+    "Label Nov 23, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA221144",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46d0c64b-2eb5-4f3c-b7c2-aaff221b5e8e",
+   "indikation_en": "INFILBRAY is indicated for the treatment of neurological manifestations of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg. INFILBRAY is a glucosylceramide synthase inhibitor indicated for the treatment of neurological manifestations of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg. ( 1 ) 2",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Venglustat (Infilbray) zur Behandlung neurologischer Manifestationen der Gaucher-Erkrankung Typ 3 zugelassen."
   },
   {
    "stufe": "fda",
@@ -190,6 +190,24 @@
     "ohne-hub"
    ],
    "satz": ""
+  },
+  {
+   "stufe": "zulassung",
+   "datum": "2026-11-16",
+   "name": "Gevalka",
+   "wirkstoff": "ammonia solution, concentrated;ensartinib dihydrochloride",
+   "gebiet_mesh": "Carcinoma, Non-Small-Cell Lung",
+   "atc": "L01ED06",
+   "inhaber": "SFL Pharmaceuticals Deutschland GmbH",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMEA/H/C/006757",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka",
+   "indikation_en": "Gevalka is indicated as monotherapy: for the treatment of adult patients with anaplastic lymphoma kinase (ALK) positive advanced non small cell lung cancer (NSCLC) previously not treated with an ALK inhibitor; for the treatment of adult patients with ALK positive advanced NSCLC previously treated with crizotinib. For biomarker based patient selection, see section 4.2.",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Gevalka (Ensartinib-dihydrochlorid) zur Behandlung von Erwachsenen mit ALK-positivem fortgeschrittenem nicht-kleinzelligem Lungenkarzinom."
   },
   {
    "stufe": "zulassung",
@@ -1474,24 +1492,6 @@
     "onkologie"
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Lifyorli (Relacorilant) zur Behandlung von Erwachsenen mit platinumresistentem epithelialem Ovarialkarzinom, Eileiterkarzinom oder primärem Peritonealkarzinom."
-  },
-  {
-   "stufe": "gutachten",
-   "datum": "2026-09-17",
-   "name": "Gevalka",
-   "wirkstoff": "ensartinib dihydrochloride",
-   "gebiet_mesh": "Carcinoma, Non-Small-Cell Lung",
-   "atc": "",
-   "inhaber": "SFL Pharmaceuticals Deutschland GmbH",
-   "kennzeichen": [],
-   "gutachten": "Positive",
-   "nummer": "EMEA/H/C/006757",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka",
-   "indikation_en": "The treatment of adult patients with anaplastic lymphoma kinase (ALK)-positive advanced non-small cell lung cancer (NSCLC)",
-   "hubs": [
-    "onkologie"
-   ],
-   "satz": "Der CHMP empfiehlt die Zulassung von Gevalka (Ensartinib-dihydrochlorid) zur Behandlung von Erwachsenen mit ALK-positivem fortgeschrittenem nicht-kleinzelligem Lungenkarzinom."
   },
   {
    "stufe": "diga",
@@ -2893,27 +2893,6 @@
    "satz": "Die FDA hat Tebipenem Pivoxil Hydrobromid (UTEBZI) zur oralen Behandlung komplizierter Harnwegsinfektionen einschließlich Pyelonephritis zugelassen."
   },
   {
-   "stufe": "fda",
-   "datum": "2026-06-12",
-   "name": "AMBELVIST",
-   "wirkstoff": "GADOQUATRANE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "BAYER HEALTHCARE",
-   "kennzeichen": [
-    "NDA",
-    "Label Jun 15, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA219627",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fac80f5d-8d37-4237-bb52-0faef0dd46aa",
-   "indikation_en": "AMBELVIST is indicated in adult and pediatric patients, including term neonates, for use with magnetic resonance imaging (MRI) to detect and visualize lesions with abnormal vascularity in: the central nervous system (brain, spine, and associated tissues) the body (head and neck, thorax, abdomen, pelvis, and musculoskeletal system) AMBELVIST is a gadolinium-based contrast agent indicated in adult and pediatric patients, including term neonates, for use with magnetic resonance imaging (MRI) to detect and visualize lesions with abnormal vascularity in: the central nervous system (brain, spine, and associated tissues) the body (head and neck, thorax, abdomen, pelvis, and musculoskeletal system) ( 1 ) 2",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Die FDA hat Gadoquatran (Ambelvist) zur MRT-Kontrastierung von Läsionen mit abnormaler Vaskularisatur im Zentralnervensystem und Körper zugelassen."
-  },
-  {
    "stufe": "antrag",
    "datum": "2026-05-21",
    "name": "Asundexian",
@@ -3945,8 +3924,6 @@
    ],
    "satz": "Für Gadoquatrane ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Kontrastmittelgabe bei der Magnetresonanztomografie gestellt; die EMA prüft.",
    "suchbar": true,
-   "usa": "2026-06-12",
-   "usa_name": "AMBELVIST",
    "studien": [
     {
      "pmid": "40215351",

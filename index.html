@@ -2170,16 +2170,16 @@ a.mvf-dach-karte:hover{border-color:var(--brand);transform:translateY(-2px);
 
     <div class="mvf-dach-karten">
     <a class="mvf-dach-karte" href="https://studien.m-vf.de/rekrutierend.html"><h3>Was gerade läuft</h3><p class="mvf-dach-was">Vorhaben, die noch nicht zu Ende sind.</p><ul><li><b>265</b><span>Studien suchen Teilnehmende</span></li><li><b>710</b><span>registrierte Studien</span></li><li><b>861</b><span>Innovationsfonds-Projekte</span></li></ul></a>
-    <a class="mvf-dach-karte" href="neue-studien.html"><h3>Was veröffentlicht ist</h3><p class="mvf-dach-was">Von der Arbeit von heute Morgen bis zum Jahrgang 2008.</p><ul><li><b>698</b><span>neue Arbeiten, täglich</span></li><li><b>936</b><span>Beiträge in MVF</span></li><li><b>9.954</b><span>Studien der 20 Hubs</span></li><li><b>600</b><span>Abstracts des DKVF</span></li></ul></a>
+    <a class="mvf-dach-karte" href="neue-studien.html"><h3>Was veröffentlicht ist</h3><p class="mvf-dach-was">Von der Arbeit von heute Morgen bis zum Jahrgang 2008.</p><ul><li><b>705</b><span>neue Arbeiten, täglich</span></li><li><b>936</b><span>Beiträge in MVF</span></li><li><b>9.954</b><span>Studien der 20 Hubs</span></li><li><b>600</b><span>Abstracts des DKVF</span></li></ul></a>
     <a class="mvf-dach-karte" href="https://studien.m-vf.de/forschende.html"><h3>Wer es macht</h3><p class="mvf-dach-was">Menschen, Häuser und Geldgeber, und wie sie zusammenhängen.</p><ul><li><b>5.355</b><span>Forschende</span></li><li><b>2.430</b><span>Institutionen</span></li><li><b>484</b><span>Förderer</span></li></ul></a>
-    <a class="mvf-dach-karte" href="ausschreibungen.html"><h3>Was als Nächstes kommt</h3><p class="mvf-dach-was">Geld, Zulassungen und der Nachwuchs.</p><ul><li><b>30</b><span>offene Ausschreibungen</span></li><li><b>148</b><span>Zulassungsverfahren</span></li><li><b>13</b><span>Abschlussarbeiten</span></li></ul></a>
+    <a class="mvf-dach-karte" href="ausschreibungen.html"><h3>Was als Nächstes kommt</h3><p class="mvf-dach-was">Geld, Zulassungen und der Nachwuchs.</p><ul><li><b>35</b><span>offene Ausschreibungen</span></li><li><b>147</b><span>Zulassungsverfahren</span></li><li><b>13</b><span>Abschlussarbeiten</span></li></ul></a>
     </div>
 
     <p class="mvf-dach-fuss">Literatur, Ausschreibungen und
       Zulassungsverfahren führt der tägliche Lauf dieses Hubs selbst nach.
       Die übrigen zehn Zahlen stehen fest, Stand 9. Dezember 2026, damit keine
       davon still veraltet. Zusammen
-      <b class="mvf-dach-summe">22.484</b> Einträge aus 13
+      <b class="mvf-dach-summe">22.495</b> Einträge aus 13
       Beständen.</p>
   </div>
 </section>
@@ -2534,77 +2534,86 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "9. Dez. 2026, 05:00 Uhr";
+const SNAP_DATE = "10. Dez. 2026, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Perspect Public Health", year:"2026", pmid:"43142268",
-    author:"Berner AM et al.", pubdate:"05.12.2026",
-    added:"05.12.2026",
-    title:"Evidenz-Rahmen für Geschlechtsidentitäts-Behandlung bei Jugendlichen",
-    sum:"Ein konzeptionelles Papier diskutiert methodische und ethische Fragen bei der Bewertung von geschlechtsbestätigender Versorgung in der Pädiatrie anhand von Versorgungsforschungs- und Public-Health-Perspektiven.",
-    result:"Das Papier argumentiert für einen differenzierteren Evidenz-Rahmen, der über randomisierte Versuche hinausgeht, qualitative Perspektiven berücksichtigt, Langzeit-Follow-up erfasst und die Komplexität der psychosozialen Ergebnisse anerkennt. Zentrale Erkenntnis: Konventionelle hierarchische Evidenzmodelle sind für komplexe Versorgungsinterventionen unzureichend.",
-    transfer:"Konzeptionell, für deutschsprachige Versorgungssysteme relevant"
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43155746",
+    author:"Vergel J et al.", pubdate:"19.09.2026",
+    added:"09.12.2026",
+    title:"Partizipative Evidenzintegration: Barrieren in Implementierung patientenzentrierter Empfehlungen",
+    sum:"Qualitative Studie zu Nutzung von patientenpriorisieren Empfehlungen durch Kliniker in Routineversorgung nach einjähriger Dissemination über mehrere Kanäle.",
+    result:"Empfehlungen wurden als zugänglich und lehrreich bewertet, verstärkten evidence-informed Practice; patientenrelevante Elemente wurden jedoch primär für Aufklärung statt klinische Entscheidungsfindung genutzt; Konsultationszeit, administrative Hürden und fragmentierte Versorgung limitierten Umsetzung.",
+    transfer:"Kolumbien – Frage zu Implementierungsbarrieren bei Shared Decision Making"
   },
   {
-    journal:"Medicine (Baltimore)", year:"2026", pmid:"43150503",
-    author:"Jang YS et al.", pubdate:"04.12.2026",
-    added:"08.12.2026",
-    title:"Regionale Schlaganfallzentren reduzieren 30-Tage-Mortalität in Korea",
-    sum:"Eine unterbrochene Zeitreihenanalyse untersuchte die Auswirkung der Ernennung von regionalen Schlaganfallzentren auf die 30-Tage-Mortalität nach Notaufnahmebesuch bei Schlaganfallpatienten in Korea.",
-    result:"Die Ernennung regionaler Zentren reduzierte die 30-Tage-Mortalität um 17,3 % (aOR 0,8275; 95%-KI 0,7373-0,9288, p&lt;0,001). Bei ischämischem Schlaganfall und Allgemeinkrankenhaus-Patienten waren die Reduktionen signifikant; die Mortalitätstrends verbesserten sich auch im 90-Tage-Horizont.",
-    transfer:"Südkorea, Nationale Versicherungsdaten, vergleichbare Gesundheitssystemprobleme"
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43155741",
+    author:"Gigengack T et al.", pubdate:"17.09.2026",
+    added:"09.12.2026",
+    title:"Bundled Payment für Hüft- und Knieoperationen in Niederlanden: Effekte auf Kosten und Komplikationen",
+    sum:"Unterschied-in-Unterschiede-Analyse der Auswirkungen eines niederländischen Pauschalvergütungsprogramms für Hüft- und Knieersatzoperationen auf Ausgaben und Versorgungsergebnisse.",
+    result:"Ausgaben pro Fall sanken um durchschnittlich 268 € pro Quartal (3 % Reduktion, p=0,039); Komplikationsrate unverändert (OR 1,01, p=0,951); THKR-Fallzahlen stiegen leicht an (OR 1,09, p=0,013).",
+    transfer:"Niederlande mit Sozialversicherungssystem vergleichbar Deutschland"
   },
   {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43150285",
-    author:"Cernega A et al.", pubdate:"04.12.2026",
-    added:"08.12.2026",
-    title:"Litigation und finanzielle Belastung durch Malpractice-Haftung",
-    sum:"Eine Analyse von Gerichtsfalldaten aus Rumänien untersuchte die systemischen Auswirkungen eines Haftpflicht-basierten (fault-based) Versorgungssystems auf Ärzte, Patienten und die Gesundheitsversorgung.",
-    result:"Die Studie dokumentierte steigende Litigations-, finanzielle und Reputationsdrücke: Zunahme der Gerichtsverfahren, steigende durchschnittliche Kosten pro Malpractice-Fall und emotionale Belastung durch Schadensersatzforderungen. Diese Drücke führen zu defensiver Medizin, längeren Wartezeiten für Patienten vor Kompensation und Ineffizienz der Versorgung.",
-    transfer:"Rumänien als Beispiel für Haftungssysteme; Ergebnisse für Deutschland begrenzt übertragbar"
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43155755",
+    author:"Matahela SR et al.", pubdate:"16.09.2026",
+    added:"09.12.2026",
+    title:"Capacity Building für Implementierung von Qualitätsstandards in südafrikanischen Gesundheitseinrichtungen",
+    sum:"Phänomenologische Studie zu Perspektiven von Gesundheitsmanagern auf Capacity Building als Implementierungsmechanismus für Qualitätsstandards in öffentlichen Einrichtungen.",
+    result:"Capacity Building verstanden als kontinuierliches, mehrstufiges Unterstützungssystem; Kernelemente: strukturiertes Lernen, Integration in Qualitätsverbesserung, Stärkung professioneller Praktiken, Führung; Personalknappheit und Ressourcenmangel limitieren Effektivität.",
+    transfer:"Südafrika – Implementierungsforschung zu Qualitätsmechanismen relevant"
   },
   {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43150080",
-    author:"Sponsel S et al.", pubdate:"04.12.2026",
-    added:"07.12.2026",
-    title:"Steigende Arbeitsbelastung bei Hebammen in Bayern",
-    sum:"Eine retrospektive Querschnittsanalyse der HELPER-Erhebung (Workflow-Monitoring-Studie) untersuchte Veränderungen der subjektiven Arbeitsbelastung bei Hebammen in Bayern zwischen 2017 und 2022 und assoziierte Faktoren.",
-    result:"Von 696 Hebammen berichteten 59,1 % (411) eine Zunahme der Arbeitsbelastung. In der adjustierten Analyse waren höhere Arbeitsstunden, Arbeiten über Preferenz hinaus, höhere Ausbildung, niedrigere Work-Life-Balance-Zufriedenheit und schlechtere Eigengesundheit mit erhöhter Arbeitsbelastung assoziiert (jeweils p&lt;0,05). Alter, Kinder und Pflegeverantwortung zeigten keine signifikante Assoziation; Arbeitsmodell (freiberuflich/angestellt) hatte gemischte Ergebnisse.",
-    transfer:"Deutsche Routinedaten aus Bayern, gesetzlich versicherte Hebammen"
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43155745",
+    author:"Hams A et al.", pubdate:"16.09.2026",
+    added:"09.12.2026",
+    title:"Studentische Physiotherapie in benachteiligten Gemeinden: Outcomes und Effektivität",
+    sum:"Kohortenstudie zur Patientenbewertung und Serviceaktivität einer von Studierenden durchgeführten Physiotherapieklinik für muskuloskelettale Erkrankungen.",
+    result:"56 Teilnehmer einbezogen; Patientenspezifische Funktion verbesserte sich signifikant (+2,0, 95%-KI 1,4–2,5, p&lt;0,001); selbstbewertete Verbesserung 75 %, Selbstmanagement-Vertrauen 95 %; 539 Neuaufnahmen, 2.301 Folgekonsultationen, 861 Gruppensitzungen mit 2 Vollzeitäquivalenten und 60 Studierenden.}",
+    transfer:"Australien – Frage zur Kapazitätssteigerung durch Studierende systemunabhängig"
   },
   {
-    journal:"Health Res Policy Syst", year:"2026", pmid:"43150362",
-    author:"Visser M et al.", pubdate:"16.09.2026",
-    added:"08.12.2026",
-    title:"Action Research für adaptive Versorgungspfade in dynamischen Kontexten",
-    sum:"Eine zweijährige Action-Research-Studie begleitete elf multidisziplinäre Teams durch die parallele Entwicklung von Versorgungspfaden in einem niederländischen Rehabilitationskrankenhaus.",
-    result:"Action Research identifizierte sechs zentrale Implementierungsherausforderungen: Alignment von Teamfortschritt und Programmstruktur, Balance zwischen Innovation und verwaltbarem Change, begrenzte Organisationsbereitschaft für Hybrid-Care, Probleme mit Outcome-Monitoring, verteilte Führung und die hybrid-integrative Natur des Programms. Die Methode ermöglichte Anpassung und Kontext-Sensitivität; Reflexion und Anpassung wurden früh in die Nachhaltigkeitsplanung integriert.",
-    transfer:"Niederlande, spezialisiertes Rehabilitationssystem, Sozialversicherungskontext"
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43155646",
+    author:"Gupta VK et al.", pubdate:"15.09.2026",
+    added:"09.12.2026",
+    title:"Zugangsbarrieren zur Zahnmedizin in ländlichen Gebieten",
+    sum:"Gemischte Methoden-Studie zu Zugangsbarrieren und Nutzungsmustern zahnmedizinischer Versorgung in ländlichen Gemeinden mit Fokus auf strukturelle und finanzielle Faktoren.",
+    result:"Kariesprevalenz 81,8 %, Zahnfleischerkrankung 55,8 %; 60,8 % besuchten nie einen Zahnarzt; Hauptbarrieren: hohe Kosten (40,3 %), keine wahrgenommene Notwendigkeit (19,5 %), Transportprobleme (48 %).",
+    transfer:"Indien – Frage zu Zugangsbarrieren systemunabhängig relevant"
   },
   {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43145460",
-    author:"Shakerian S et al.", pubdate:"14.09.2026",
-    added:"06.12.2026",
-    title:"Leistungsvergütung in der iranischen Primärversorgung",
-    sum:"Eine qualitative Studie mit 25 Beteiligten (Manager, Ärzte, Hebammen, Gemeindeangestellte) in Iran untersuchte Perspektiven auf Performance-based-Payment-Systeme, deren Wahrnehmung und Auswirkungen auf Motivation und Leistung.",
-    result:"Thematische Analyse identifizierte drei übergeordnete Dimensionen: (1) wahrgenommene Gerechtigkeit und Legitimität mit vier Hauptthemen und acht Subthemen; (2) Validität der Leistungsmessung mit vier Hauptthemen und zwölf Subthemen; (3) Dynamik von Aufsicht und Monitoring mit vier Hauptthemen und acht Subthemen. Teilnehmende sahen P4P als vielversprechend und problematisch zugleich, dessen Effektivität von Design, Kontext und Kapazität abhängt.",
-    transfer:"Iran, qualitative Perspektive auf Vergütungssysteme, bedingt übertragbar"
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43155716",
+    author:"Drew S et al.", pubdate:"15.09.2026",
+    added:"09.12.2026",
+    title:"Hüftfrakturversorgung im COVID-19: Resilienzstrategien britischer Krankenhäuser",
+    sum:"Konvergente Mixed-Methods-Studie zur organisatorischen Anpassung der Hüftfrakturversorgung an COVID-19-Anforderungen basierend auf nationalen Erhebungsdaten und Qualitätsinterviews.",
+    result:"17 % der Krankenhäuser leiteten Patienten um, 83 % nahmen alle an; sieben Resilienzstrategien identifiziert: Ressourcenumlagerung, Workarounds, Zielanpassung, Raumrekonfiguration, Upskilling, Führung und Informationstransfer.",
+    transfer:"UK-Daten; Frage zu Organisationsanpassungen und Qualität teilweise übertragbar"
+  },
+  {
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43155739",
+    author:"Mitchell Mununjali F et al.", pubdate:"15.09.2026",
+    added:"09.12.2026",
+    title:"Kulturelle Sicherheit in der frühkindlichen Gesundheitsförderung: Perspektiven von Aboriginal-Fachkräften",
+    sum:"Qualitative Yarning-Studie mit Aboriginal-Fachkräften zu Service-Anforderungen für Ernährung und körperliche Aktivität im Kleinkindalter.",
+    result:"Zentrale Faktoren für erfolgreiche Versorgung: Vertrauensbasis durch Aboriginal-Fachkräfte, kulturelle Anpassung, Kombination von Face-to-Face und digitalen Ressourcen, Normalisierung des Stillens, sichere Räume und Gespräche.",
+    transfer:"Australien – Frage zu kultureller Kompetenz und Vertrauen systemunabhängig"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "07.12.2026";
+const RADAR_STAND = "10.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#versorgungsforschung";
 const RADAR_EIGENES = 0;
 const RADAR_ZUHAUSE = true;
-const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-05-07", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-11", "2027-01-07", "2027-01-07"], [], [], [], [], ["2026-12-14", "2027-01-07"], ["2027-01-26"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], ["2027-02-19"], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-07", "2027-01-07", "2027-01-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14", "2027-01-07", "2027-03-05"], ["2027-02-19"], ["2027-01-11", "2027-01-20", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10", "2027-03-01"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "09.12.2026";
+const ZUL_STAND = "10.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
@@ -2614,7 +2623,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "09.12.2026";
+const NEWS_STAND = "10.12.2026";
 const NEWS = [
   {titel:"Innovationsfonds: Förderung für Versorgungsforschung an der Universitätsmedizin Mainz", datum:"2026-12-03", url:"https://www.monitor-versorgungsforschung.de/news/innovationsfonds-foerderung-fuer-versorgungsforschung-an-der-universitaetsmedizin-mainz/"},
   {titel:"Leitlinien: Weitere Kürzungen beim Innovationsfonds gefährden evidenzbasierte Gesundheitsversorgung", datum:"2026-11-20", url:"https://www.monitor-versorgungsforschung.de/news/leitlinien-weitere-kuerzungen-beim-innovationsfonds-gefaehrden-evidenzbasierte-gesundheitsversorgung/"},
@@ -2631,8 +2640,8 @@ const PRESSE = [
 // Meldungen des G-BA — taeglich von scripts/newsfeed.py
 // === SELBST-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const SELBST = [
-  {titel:"Arzneimittel-Richtlinie/Anlage IX: Lisdexamfetamin, Gruppe 1, in Stufe 1", datum:"2026-12-08", url:"/beschluesse/8062/", quelle:"G-BA"},
-  {titel:"Richtlinie zur datengestützten einrichtungsübergreifenden Qualitätssicherung: Teil 2 – Themenspezifische Bestimmungen für das Verfahren 17 (Lokal begrenztes Prostatakarzinom)", datum:"2026-12-08", url:"/beschluesse/7942/", quelle:"G-BA"},
+  {titel:"Arzneimittel-Richtlinie/Anlage V: Pe-Ha-Visco (2,0 %); polyvisc® 2,0 %", datum:"2026-12-09", url:"/beschluesse/8181/", quelle:"G-BA"},
+  {titel:"Arzneimittel-Richtlinie/Anlage VIIa: Aktualisierung September 2026", datum:"2026-12-09", url:"/beschluesse/8180/", quelle:"G-BA"},
 ];
 // === SELBST-BLOCK-ENDE ===
 
