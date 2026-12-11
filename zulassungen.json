@@ -4,15 +4,15 @@
  "fenster_tage": 180,
  "zahlen": {
   "zulassung": 40,
-  "gutachten": 18,
-  "ohne_hub": 16,
+  "gutachten": 27,
+  "ohne_hub": 17,
   "bekanntmachungen_gelesen": 3,
   "diga_roh": 37,
   "diga_gezeigt": 5,
   "fda_roh": 37,
-  "fda_mit_label": 34,
-  "fda_ohne_label": 3,
-  "fda_mit_hub": 18,
+  "fda_mit_label": 35,
+  "fda_ohne_label": 2,
+  "fda_mit_hub": 19,
   "antrag_roh": 100,
   "antrag_generisch": 28,
   "antrag_gezeigt": 63,
@@ -21,9 +21,162 @@
   "antrag_schon_usa": 14
  },
  "warnungen": [
+  "mFlusiva: Wirkstoff 'subtype/strain' kommt im Satz nicht vor - Satz entfernt",
   "LEMBAZ: FDA-Zulassung, aber der Satz behauptet etwas ueber die EU oder die Erstattung - Satz entfernt"
  ],
  "eintraege": [
+  {
+   "stufe": "gutachten",
+   "datum": "2026-12-10",
+   "name": "Lipfendra",
+   "wirkstoff": "enlicitide decanoate",
+   "gebiet_mesh": "Hypercholesterolemia;Dyslipidemias",
+   "atc": "C10AX",
+   "inhaber": "Merck Sharp & Dohme B.V.",
+   "kennzeichen": [],
+   "gutachten": "Positive",
+   "nummer": "EMEA/H/C/006815",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lipfendra",
+   "indikation_en": "Indicated in adults with primary hypercholesterolaemia or mixed dyslipidaemia",
+   "hubs": [
+    "kardio"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Lipfendra (Enlicitide decanoate) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie bei Erwachsenen."
+  },
+  {
+   "stufe": "gutachten",
+   "datum": "2026-12-10",
+   "name": "mFlusiva",
+   "wirkstoff": "mRNA encoding Influenza A virus, subtype H1N1, strain A/Wisconsin/67/2022, hemagglutinin glycoprotein,mRNA encoding Influenza A virus, subtype H3N2, strain A/Darwin/6/2021, hemagglutinin glycoprotein,mRNA encoding Influenza B virus, strain B/Austria/1359417/2021, hemagglutinin glycoprotein",
+   "gebiet_mesh": "Influenza, Human",
+   "atc": "J07BB05",
+   "inhaber": "Moderna Biotech Spain, S.L.",
+   "kennzeichen": [],
+   "gutachten": "Positive",
+   "nummer": "EMEA/H/C/006204",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mflusiva",
+   "indikation_en": "Immunisation for the prevention of influenza disease in adults",
+   "hubs": [
+    "impfen"
+   ],
+   "satz": ""
+  },
+  {
+   "stufe": "gutachten",
+   "datum": "2026-12-10",
+   "name": "Secorzio",
+   "wirkstoff": "enlicitide decanoate",
+   "gebiet_mesh": "Hypercholesterolemia;Dyslipidemias",
+   "atc": "C10AX",
+   "inhaber": "Merck Sharp & Dohme B.V.",
+   "kennzeichen": [],
+   "gutachten": "Positive",
+   "nummer": "EMEA/H/C/007131",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/secorzio",
+   "indikation_en": "Indicated in adults with primary hypercholesterolaemia or mixed dyslipidaemia",
+   "hubs": [
+    "kardio"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Secorzio (Enlicitide decanoate) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie bei Erwachsenen."
+  },
+  {
+   "stufe": "gutachten",
+   "datum": "2026-12-10",
+   "name": "Talemqi",
+   "wirkstoff": "taletrectinib adipate",
+   "gebiet_mesh": "Carcinoma, Non-Small-Cell Lung",
+   "atc": "L01EX",
+   "inhaber": "Eisai GmbH",
+   "kennzeichen": [],
+   "gutachten": "Positive",
+   "nummer": "EMEA/H/C/006896",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/talemqi",
+   "indikation_en": "Treatment of adults with ROS1 positive advanced non-small cell lung cancer",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Talemqi (Taletrectinib adipat) zur Behandlung von Erwachsenen mit ROS1-positivem fortgeschrittenem nicht-kleinzelligem Lungenkarzinom."
+  },
+  {
+   "stufe": "gutachten",
+   "datum": "2026-12-10",
+   "name": "Yorlivi",
+   "wirkstoff": "norucholic acid",
+   "gebiet_mesh": "Cholangitis, Sclerosing",
+   "atc": "A05AA",
+   "inhaber": "Dr. Falk Pharma GmbH",
+   "kennzeichen": [
+    "Orphan Drug",
+    "bedingte Zulassung"
+   ],
+   "gutachten": "Positive",
+   "nummer": "EMEA/H/C/006515",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+   "indikation_en": "Treatment of primary sclerosing cholangitis (PSC) in adults.",
+   "hubs": [
+    "ncd"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Yorlivi (Norucholic Acid) zur Behandlung der primär sklerosierenden Cholangitis bei Erwachsenen."
+  },
+  {
+   "stufe": "gutachten",
+   "datum": "2026-12-10",
+   "name": "Bevqolva",
+   "wirkstoff": "bevacizumab",
+   "gebiet_mesh": "Colorectal Neoplasms;Breast Neoplasms;Carcinoma, Non-Small-Cell Lung;Carcinoma, Renal Cell;Ovarian Neoplasms;Fallopian Tube Neoplasms;Peritoneal Neoplasms;Uterine Cervical Neoplasms",
+   "atc": "L01FG01",
+   "inhaber": "CuraTeQ Biologics s.r.o",
+   "kennzeichen": [],
+   "gutachten": "Positive",
+   "nummer": "EMEA/H/C/005995",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bevqolva",
+   "indikation_en": "Treatment of adult patients with advanced or metastatic cancers",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Bevqolva (Bevacizumab) zur Behandlung von Patienten mit fortgeschrittenen oder metastasierten Krebserkrankungen."
+  },
+  {
+   "stufe": "gutachten",
+   "datum": "2026-12-10",
+   "name": "Pimjetmi",
+   "wirkstoff": "pimicotinib hydrochloride",
+   "gebiet_mesh": "Giant Cell Tumor of Tendon Sheath",
+   "atc": "L01EX",
+   "inhaber": "Merck Europe B.V.",
+   "kennzeichen": [
+    "Orphan Drug",
+    "PRIME"
+   ],
+   "gutachten": "Negative",
+   "nummer": "EMEA/H/C/006383",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pimjetmi",
+   "indikation_en": "Treatment of tenosynovial giant cell tumour in adults and adolescents from 12 years of age",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Pimjetmi (Pimicotinib-hydrochlorid) zur Behandlung des Tenosynovialen Riesenzelltumors bei Erwachsenen und Jugendlichen ab 12 Jahren."
+  },
+  {
+   "stufe": "gutachten",
+   "datum": "2026-12-10",
+   "name": "Beqalzi",
+   "wirkstoff": "sonrotoclax",
+   "gebiet_mesh": "Lymphoma, Mantle-Cell",
+   "atc": "L01XX",
+   "inhaber": "BeOne Medicines Netherlands B.V.",
+   "kennzeichen": [
+    "bedingte Zulassung"
+   ],
+   "gutachten": "Positive",
+   "nummer": "EMEA/H/C/006770",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+   "indikation_en": "Treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL)",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Beqalzi (Sonrotoclax) zur Behandlung von Erwachsenen mit rezidiviertem oder refraktärem Mantelzelllymphom."
+  },
   {
    "stufe": "zulassung",
    "datum": "2026-12-09",
@@ -87,27 +240,6 @@
   {
    "stufe": "fda",
    "datum": "2026-11-23",
-   "name": "WILSERDLY",
-   "wirkstoff": "GIREDESTRANT",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "GENENTECH INC",
-   "kennzeichen": [
-    "NDA",
-    "Label Dec 04, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA221325",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ff7bdd3-dd8b-43e5-b249-15b5483e4658",
-   "indikation_en": "WILSERDLY is an estrogen receptor antagonist indicated: as a single agent for the adjuvant treatment of adults with estrogen receptor-positive (ER+), human epidermal growth factor receptor 2-negative (HER2-), stage I, II, and III breast cancer at intermediate to high risk of recurrence. ( 1.1 ) in combination with everolimus for the treatment of adults with ER+, HER2-, ESR1 -mutated locally advanced or metastatic breast cancer, as detected by an FDA-authorized test, whose disease has recurred during or after completion of endocrine-based adjuvant therapy, or has progressed on at least one endocrine-based regimen in the metastatic setting. ( 1.2 , 2.1 ) 1.1 Early Breast Cancer WILSERDLY, as a single agent, is indicated for the adjuvant treatment of adults with estrogen receptor-positive (ER+), human epidermal growth factor receptor 2-negative (HER2-), stage I, II, and III breast cancer at intermediate to high risk of recurrence. 1.2 Locally Advanced or Metastatic Breast Cancer WILSERDLY, in combination with everolimus, is indicated for the treatment of adults with ER+, HER2-, ESR1 -mutated locally advanced or metastatic breast cancer, as detected by an FDA-authorized test, whose disease has recurred during or after completion of endocrine-based adjuvant therapy, or has progressed on at least one endocrine-based regimen in the metastatic setting. 2",
-   "hubs": [
-    "onkologie"
-   ],
-   "satz": "Die FDA hat Giredestrant (Wilserdly) in Kombination mit Everolimus zur Behandlung von Erwachsenen mit ESR1-mutiertem, hormonrezeptorpositivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-11-23",
    "name": "WELGEMDA",
    "wirkstoff": "RIBITOL",
    "gebiet_mesh": "",
@@ -128,24 +260,24 @@
   },
   {
    "stufe": "fda",
-   "datum": "2026-11-18",
-   "name": "LIVSAYIS",
-   "wirkstoff": "CEMDISIRAN SODIUM",
+   "datum": "2026-11-23",
+   "name": "WILSERDLY",
+   "wirkstoff": "GIREDESTRANT",
    "gebiet_mesh": "",
    "atc": "",
-   "inhaber": "REGENERON",
+   "inhaber": "GENENTECH INC",
    "kennzeichen": [
     "NDA",
-    "Label Nov 23, 2026"
+    "Label Dec 04, 2026"
    ],
    "gutachten": "",
-   "nummer": "FDA-NDA221251",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=122beaf9-5add-45ae-9a2e-457af1a7dddf",
-   "indikation_en": "LIVSAYIS is indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody-positive. LIVSAYIS is a complement C5-directed small interfering RNA indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody positive. ( 1 ) 2",
+   "nummer": "FDA-NDA221325",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ff7bdd3-dd8b-43e5-b249-15b5483e4658",
+   "indikation_en": "WILSERDLY is an estrogen receptor antagonist indicated: as a single agent for the adjuvant treatment of adults with estrogen receptor-positive (ER+), human epidermal growth factor receptor 2-negative (HER2-), stage I, II, and III breast cancer at intermediate to high risk of recurrence. ( 1.1 ) in combination with everolimus for the treatment of adults with ER+, HER2-, ESR1 -mutated locally advanced or metastatic breast cancer, as detected by an FDA-authorized test, whose disease has recurred during or after completion of endocrine-based adjuvant therapy, or has progressed on at least one endocrine-based regimen in the metastatic setting. ( 1.2 , 2.1 ) 1.1 Early Breast Cancer WILSERDLY, as a single agent, is indicated for the adjuvant treatment of adults with estrogen receptor-positive (ER+), human epidermal growth factor receptor 2-negative (HER2-), stage I, II, and III breast cancer at intermediate to high risk of recurrence. 1.2 Locally Advanced or Metastatic Breast Cancer WILSERDLY, in combination with everolimus, is indicated for the treatment of adults with ER+, HER2-, ESR1 -mutated locally advanced or metastatic breast cancer, as detected by an FDA-authorized test, whose disease has recurred during or after completion of endocrine-based adjuvant therapy, or has progressed on at least one endocrine-based regimen in the metastatic setting. 2",
    "hubs": [
-    "ohne-hub"
+    "onkologie"
    ],
-   "satz": "Die FDA hat Cemdisiran (Livsayis) zur Behandlung der generalisierten Myasthenia gravis bei Erwachsenen mit Anti-Acetylcholinrezeptor-Antikörpern zugelassen."
+   "satz": "Die FDA hat Giredestrant (Wilserdly) in Kombination mit Everolimus zur Behandlung von Erwachsenen mit ESR1-mutiertem, hormonrezeptorpositivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom zugelassen."
   },
   {
    "stufe": "fda",
@@ -167,6 +299,27 @@
     "ohne-hub"
    ],
    "satz": "Die FDA hat Venglustat (Infilbray) zur Behandlung neurologischer Manifestationen der Gaucher-Erkrankung Typ 3 zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-11-18",
+   "name": "LIVSAYIS",
+   "wirkstoff": "CEMDISIRAN SODIUM",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "REGENERON",
+   "kennzeichen": [
+    "NDA",
+    "Label Nov 23, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA221251",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=122beaf9-5add-45ae-9a2e-457af1a7dddf",
+   "indikation_en": "LIVSAYIS is indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody-positive. LIVSAYIS is a complement C5-directed small interfering RNA indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody positive. ( 1 ) 2",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Cemdisiran (Livsayis) zur Behandlung der generalisierten Myasthenia gravis bei Erwachsenen mit Anti-Acetylcholinrezeptor-Antikörpern zugelassen."
   },
   {
    "stufe": "fda",
@@ -237,8 +390,7 @@
    "atc": "L01XX",
    "inhaber": "Revolution Medicines Netherlands B.V.",
    "kennzeichen": [
-    "Orphan Drug",
-    "beschleunigt"
+    "Orphan Drug"
    ],
    "gutachten": "",
    "nummer": "EMEA/H/C/007122",
@@ -1328,7 +1480,7 @@
    "satz": "Die FDA hat Insulin Efsitora alfa-gobe (Onswik) zur Verbesserung der Glykämiekontrolle bei Typ-2-Diabetes zugelassen."
   },
   {
-   "stufe": "fda-wartet",
+   "stufe": "fda",
    "datum": "2026-09-23",
    "name": "LYRFIGTU",
    "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
@@ -1336,16 +1488,17 @@
    "atc": "",
    "inhaber": "ELEVAR",
    "kennzeichen": [
-    "NDA"
+    "NDA",
+    "Label Dec 10, 2026"
    ],
    "gutachten": "",
    "nummer": "FDA-NDA220425",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220425",
-   "indikation_en": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c68ab3d3-c6ef-4a73-8021-d80aa1be22a9",
+   "indikation_en": "LYRFIGTU is indicated for the treatment of adults with previously treated, unresectable, locally advanced or metastatic cholangiocarcinoma harboring a fibroblast growth factor receptor 2 (FGFR2) fusion or other rearrangement [see Dosage and Administration (2.1) ]. LYRFIGTU is a kinase inhibitor indicated for the treatment of adults with previously treated, unresectable, locally advanced or metastatic cholangiocarcinoma harboring a FGFR2 fusion or other rearrangement. ( 1 , 2.1 ) 2",
    "hubs": [
-    "ohne-hub"
+    "onkologie"
    ],
-   "satz": ""
+   "satz": "Die FDA hat Lirafugratinib (LYRFIGTU) zur Behandlung des vorbehandelten, nicht resektablen lokal fortgeschrittenen oder metastasierten Cholangiokarzinoms mit FGFR2-Fusion zugelassen."
   },
   {
    "stufe": "zulassung",
@@ -1839,26 +1992,6 @@
    "satz": "Die FDA hat Garetosmab-grts (PASATRU) zur Reduktion neuer heterotoper Ossifikationen und klinisch bewerteter Schübe bei Fibrodysplasia ossificans progressiva zugelassen."
   },
   {
-   "stufe": "fda-wartet",
-   "datum": "2026-08-13",
-   "name": "TAUKLARIFY",
-   "wirkstoff": "FLORQUINITAU F-18",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "CERVEAU LANTHEUS",
-   "kennzeichen": [
-    "NDA"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220496",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220496",
-   "indikation_en": "",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": ""
-  },
-  {
    "stufe": "fda",
    "datum": "2026-08-13",
    "name": "ZENBEXUS",
@@ -1878,6 +2011,26 @@
     "onkologie"
    ],
    "satz": "Die FDA hat Iberdomide (ZENBEXUS) in Kombination mit Daratumumab und Dexamethason zur Behandlung des multiplen Myeloms zugelassen."
+  },
+  {
+   "stufe": "fda-wartet",
+   "datum": "2026-08-13",
+   "name": "TAUKLARIFY",
+   "wirkstoff": "FLORQUINITAU F-18",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "CERVEAU LANTHEUS",
+   "kennzeichen": [
+    "NDA"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220496",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220496",
+   "indikation_en": "",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": ""
   },
   {
    "stufe": "antrag",
