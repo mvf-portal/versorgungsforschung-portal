@@ -1,32 +1,31 @@
 {
  "hub": "Knowledge-Hub Versorgungsforschung",
  "domain": "wissen.m-vf.de",
- "datum": "2026-12-10",
+ "datum": "2026-12-11",
  "stand": "terminiert",
- "titel": "MVF Studien-Newsletter 10.12.2026",
- "betreff": "Neueste Studien - Versorgungsforschung – 10. Dezember 2026",
- "anzahl": 7,
+ "titel": "MVF Studien-Newsletter 11.12.2026",
+ "betreff": "Neueste Studien - Versorgungsforschung – 11. Dezember 2026",
+ "anzahl": 6,
  "pmids": [
-  "43155755",
-  "43155746",
-  "43155745",
-  "43155741",
-  "43155739",
-  "43155716",
-  "43155646"
+  "43164976",
+  "43164054",
+  "43161295",
+  "43159798",
+  "43159040",
+  "43148590"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100497",
- "termin_utc": "2026-12-10T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100512",
+ "termin_utc": "2026-12-11T09:00:00+00:00",
  "empfaenger": 48,
  "listengroesse": 5841,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 73,
-  "pool": 53,
-  "gewaehlt": 7,
-  "neu": 7
+  "bekannt": 70,
+  "pool": 50,
+  "gewaehlt": 6,
+  "neu": 6
  },
  "rubriken": {
   "radar": "d457e2a2be20e613",

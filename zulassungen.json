@@ -1,10 +1,10 @@
 {
- "stand": "10.12.2026",
+ "stand": "11.12.2026",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
-  "zulassung": 37,
-  "gutachten": 21,
+  "zulassung": 40,
+  "gutachten": 18,
   "ohne_hub": 16,
   "bekanntmachungen_gelesen": 3,
   "diga_roh": 37,
@@ -24,6 +24,25 @@
   "LEMBAZ: FDA-Zulassung, aber der Satz behauptet etwas ueber die EU oder die Erstattung - Satz entfernt"
  ],
  "eintraege": [
+  {
+   "stufe": "zulassung",
+   "datum": "2026-12-09",
+   "name": "Fovlussea",
+   "wirkstoff": "ranibizumab",
+   "gebiet_mesh": "Wet Macular Degeneration;Macular Edema;Diabetes Complications;Choroidal Neovascularization",
+   "atc": "S01LA04",
+   "inhaber": "Accord Healthcare S.L.U.",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMEA/H/C/006940",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fovlussea",
+   "indikation_en": "Fovlussea is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
+   "hubs": [
+    "diabetes",
+    "longevity"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Fovlussea (Ranibizumab) zur Behandlung der neovaskularären altersbezogenen Makuladegeneration und weiterer visueller Beeinträchtigungen bei Erwachsenen."
+  },
   {
    "stufe": "fda",
    "datum": "2026-12-03",
@@ -570,25 +589,6 @@
     "ncd"
    ],
    "satz": "Die FDA hat Bepirovirsen (Hibsago) in Kombination mit Nukleosid(t)id-Analoga zur Behandlung der chronischen Hepatitis-B-Virus-Infektion bei Erwachsenen ohne Zirrhose zugelassen."
-  },
-  {
-   "stufe": "gutachten",
-   "datum": "2026-10-15",
-   "name": "Fovlussea",
-   "wirkstoff": "ranibizumab",
-   "gebiet_mesh": "Wet Macular Degeneration;Macular Edema;Diabetes Complications;Choroidal Neovascularization",
-   "atc": "S01LA04",
-   "inhaber": "Accord Healthcare S.L.U.",
-   "kennzeichen": [],
-   "gutachten": "Positive",
-   "nummer": "EMEA/H/C/006940",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fovlussea",
-   "indikation_en": "Treatment of neovascular (wet) age-related macular degeneration (AMD), and other visual impairments in adults",
-   "hubs": [
-    "diabetes",
-    "longevity"
-   ],
-   "satz": "Der CHMP empfiehlt die Zulassung von Fovlussea (Ranibizumab) zur Behandlung der neovaskularären altersbezogenen Makuladegeneration und weiterer visueller Beeinträchtigungen bei Erwachsenen."
   },
   {
    "stufe": "gutachten",
@@ -1346,6 +1346,42 @@
     "ohne-hub"
    ],
    "satz": ""
+  },
+  {
+   "stufe": "zulassung",
+   "datum": "2026-09-18",
+   "name": "Ubeslo",
+   "wirkstoff": "obicetrapib hemicalcium",
+   "gebiet_mesh": "Hypercholesterolemia;Dyslipidemias",
+   "atc": "C10AX22",
+   "inhaber": "A. Menarini International Licensing S.A.",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMEA/H/C/006516",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ubeslo",
+   "indikation_en": "Ubeslo is indicated in adults with primary hypercholesterolaemia (heterozygous familial and non familial) or mixed dyslipidaemia, as an adjunct to diet: in combination with a statin or statin with other lipid lowering therapies in patients unable to reach low density lipoprotein cholesterol (LDL C) goals with the maximum tolerated dose of a statin or, alone or in combination with other lipid-lowering therapies in patients who are statin intolerant, or for whom a statin is contraindicated.",
+   "hubs": [
+    "kardio"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Ubeslo (Obicetrapib-hemicalcium) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie."
+  },
+  {
+   "stufe": "zulassung",
+   "datum": "2026-09-18",
+   "name": "Evlarco",
+   "wirkstoff": "ezetimibe;obicetrapib hemicalcium",
+   "gebiet_mesh": "Hypercholesterolemia;Dyslipidemias",
+   "atc": "C10BA17",
+   "inhaber": "A. Menarini International Licensing S.A.",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMEA/H/C/006517",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evlarco",
+   "indikation_en": "Evlarco is indicated in adults with primary hypercholesterolaemia (heterozygous familial and non familial) or mixed dyslipidaemia, as an adjunct to diet: in combination with a statin in patients unable to reach low density lipoprotein cholesterol (LDL C) goals with the maximum tolerated dose of a statin in addition to ezetimibe or, alone in patients who are either statin intolerant or for whom a statin is contraindicated and are unable to reach LDL-C goals with ezetimibe alone or, in patients already being treated with the combination of obicetrapib and ezetimibe as separate tablets with or without statin.",
+   "hubs": [
+    "kardio"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Evlarco (Obicetrapib/Ezetimib) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie."
   },
   {
    "stufe": "zulassung",
@@ -2197,42 +2233,6 @@
     "ohne-hub"
    ],
    "satz": "Die FDA hat Centanafadin-Hydrochlorid (SIMTRIYO) zur Behandlung der Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung bei Erwachsenen und Kindern ab 6 Jahren zugelassen."
-  },
-  {
-   "stufe": "gutachten",
-   "datum": "2026-07-23",
-   "name": "Evlarco",
-   "wirkstoff": "ezetimibe;obicetrapib hemicalcium",
-   "gebiet_mesh": "Hypercholesterolemia;Dyslipidemias",
-   "atc": "C10B",
-   "inhaber": "A. Menarini International Licensing S.A.",
-   "kennzeichen": [],
-   "gutachten": "Positive",
-   "nummer": "EMEA/H/C/006517",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evlarco",
-   "indikation_en": "Treatment of primary hypercholesterolaemia or mixed dyslipidaemia.",
-   "hubs": [
-    "kardio"
-   ],
-   "satz": "Der CHMP empfiehlt die Zulassung von Evlarco (Obicetrapib/Ezetimib) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie."
-  },
-  {
-   "stufe": "gutachten",
-   "datum": "2026-07-23",
-   "name": "Ubeslo",
-   "wirkstoff": "obicetrapib hemicalcium",
-   "gebiet_mesh": "Hypercholesterolemia;Dyslipidemias",
-   "atc": "C10A",
-   "inhaber": "A. Menarini International Licensing S.A.",
-   "kennzeichen": [],
-   "gutachten": "Positive",
-   "nummer": "EMEA/H/C/006516",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ubeslo",
-   "indikation_en": "Treatment of primary hypercholesterolaemia or mixed dyslipidaemia.",
-   "hubs": [
-    "kardio"
-   ],
-   "satz": "Der CHMP empfiehlt die Zulassung von Ubeslo (Obicetrapib-hemicalcium) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie."
   },
   {
    "stufe": "gutachten",
