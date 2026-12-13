@@ -2170,7 +2170,7 @@ a.mvf-dach-karte:hover{border-color:var(--brand);transform:translateY(-2px);
 
     <div class="mvf-dach-karten">
     <a class="mvf-dach-karte" href="https://studien.m-vf.de/rekrutierend.html"><h3>Was gerade läuft</h3><p class="mvf-dach-was">Vorhaben, die noch nicht zu Ende sind.</p><ul><li><b>265</b><span>Studien suchen Teilnehmende</span></li><li><b>710</b><span>registrierte Studien</span></li><li><b>861</b><span>Innovationsfonds-Projekte</span></li></ul></a>
-    <a class="mvf-dach-karte" href="neue-studien.html"><h3>Was veröffentlicht ist</h3><p class="mvf-dach-was">Von der Arbeit von heute Morgen bis zum Jahrgang 2008.</p><ul><li><b>722</b><span>neue Arbeiten, täglich</span></li><li><b>936</b><span>Beiträge in MVF</span></li><li><b>10.190</b><span>Studien der 20 Hubs</span></li><li><b>600</b><span>Abstracts des DKVF</span></li></ul></a>
+    <a class="mvf-dach-karte" href="neue-studien.html"><h3>Was veröffentlicht ist</h3><p class="mvf-dach-was">Von der Arbeit von heute Morgen bis zum Jahrgang 2008.</p><ul><li><b>723</b><span>neue Arbeiten, täglich</span></li><li><b>936</b><span>Beiträge in MVF</span></li><li><b>10.190</b><span>Studien der 20 Hubs</span></li><li><b>600</b><span>Abstracts des DKVF</span></li></ul></a>
     <a class="mvf-dach-karte" href="https://studien.m-vf.de/forschende.html"><h3>Wer es macht</h3><p class="mvf-dach-was">Menschen, Häuser und Geldgeber, und wie sie zusammenhängen.</p><ul><li><b>5.355</b><span>Forschende</span></li><li><b>2.430</b><span>Institutionen</span></li><li><b>484</b><span>Förderer</span></li></ul></a>
     <a class="mvf-dach-karte" href="ausschreibungen.html"><h3>Was als Nächstes kommt</h3><p class="mvf-dach-was">Geld, Zulassungen und der Nachwuchs.</p><ul><li><b>34</b><span>offene Ausschreibungen</span></li><li><b>155</b><span>Zulassungsverfahren</span></li><li><b>13</b><span>Abschlussarbeiten</span></li></ul></a>
     </div>
@@ -2179,7 +2179,7 @@ a.mvf-dach-karte:hover{border-color:var(--brand);transform:translateY(-2px);
       Zulassungsverfahren führt der tägliche Lauf dieses Hubs selbst nach.
       Die übrigen zehn Zahlen stehen fest, Stand 11. Dezember 2026, damit keine
       davon still veraltet. Zusammen
-      <b class="mvf-dach-summe">22.755</b> Einträge aus 13
+      <b class="mvf-dach-summe">22.756</b> Einträge aus 13
       Beständen.</p>
   </div>
 </section>
@@ -2534,9 +2534,27 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "13. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "13. Dez. 2026, 05:20 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
+  {
+    journal:"Implement Sci Commun", year:"2026", pmid:"43173470",
+    author:"Zapata JP et al.", pubdate:"09.09.2026",
+    added:"11.12.2026",
+    title:"Sprachlich-funktionale Adaptation statt reiner Übersetzung in bilingualen Versorgungssettings",
+    sum:"Konzeptueller Beitrag zu linguistischer Anpassung von Interventionen in zweisprachigen Kontexten, mit Fokus auf Code-Switching und Translanguaging.",
+    result:"Theoretisches Modell mit drei Ansätzen: Functional Code-Switching, Translanguaging und Plurilingual Design können linguistische Reibung reduzieren, wahrgenommene Passung erhöhen und relationale Sicherheit stärken. Sprache ist nicht nur Kanal, sondern gestaltet aktiv Interpretation und Bedeutungskonstruktion.",
+    transfer:"Systemunabhängig: Implementierungswissenschaft, Adaptationsmethoden universal anwendbar"
+  },
+  {
+    journal:"BMC Prim Care", year:"2026", pmid:"43173379",
+    author:"Vengberg S et al.", pubdate:"09.12.2026",
+    added:"11.12.2026",
+    title:"Räumliche Gerechtigkeit in schwedischer Primärversorgung: Sozioökonomische Unterschiede bei Erreichbarkeit",
+    sum:"Analyse der geografischen Erreichbarkeit von Primärversorgungsanbietern in Schweden nach Sozioökonomie-Status.",
+    result:"Heterogene Assoziationen: Arbeitslose, Geflüchtete und Mieter (niedrige SÖS) sowie Einkommensbezieher und Gebildete (hohe SÖS) zeigten kürzere Fahrtdistanzen. In niedrigen Einkommensbereichen war der Anteil mit sehr langen Fahrtdistanzen erhöht (unadjustiert). Unterschiede variierten nach Siedlungsdichte; in dicht besiedeltsten Gebieten vermindert oder umgekehrt.",
+    transfer:"Vergleichbar: Sozialversicherungssystem, nationale Routinedaten Schweden"
+  },
   {
     journal:"Rheumatol Int", year:"2026", pmid:"43173299",
     author:"Sonmez O et al.", pubdate:"12.12.2026",
@@ -2556,15 +2574,6 @@ const STUDIES = [
     transfer:"Mittel übertragbar: Australien, Versorgungsprozesse und Outcomes, aber steuerfinanziert"
   },
   {
-    journal:"BMC Prim Care", year:"2026", pmid:"43173379",
-    author:"Vengberg S et al.", pubdate:"09.12.2026",
-    added:"11.12.2026",
-    title:"Räumliche Gerechtigkeit in schwedischer Primärversorgung: Sozioökonomische Unterschiede bei Erreichbarkeit",
-    sum:"Analyse der geografischen Erreichbarkeit von Primärversorgungsanbietern in Schweden nach Sozioökonomie-Status.",
-    result:"Heterogene Assoziationen: Arbeitslose, Geflüchtete und Mieter (niedrige SÖS) sowie Einkommensbezieher und Gebildete (hohe SÖS) zeigten kürzere Fahrtdistanzen. In niedrigen Einkommensbereichen war der Anteil mit sehr langen Fahrtdistanzen erhöht (unadjustiert). Unterschiede variierten nach Siedlungsdichte; in dicht besiedeltsten Gebieten vermindert oder umgekehrt.",
-    transfer:"Vergleichbar: Sozialversicherungssystem, nationale Routinedaten Schweden"
-  },
-  {
     journal:"Int J Med Inform", year:"2026", pmid:"43171864",
     author:"May S et al.", pubdate:"09.12.2026",
     added:"11.12.2026",
@@ -2574,13 +2583,13 @@ const STUDIES = [
     transfer:"Höchste Übertragbarkeit: deutsche Routinedaten, ePA-Implementierung im Versorgungssystem"
   },
   {
-    journal:"Implement Sci Commun", year:"2026", pmid:"43173470",
-    author:"Zapata JP et al.", pubdate:"09.09.2026",
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43167733",
+    author:"Yang J et al.", pubdate:"18.09.2026",
     added:"11.12.2026",
-    title:"Sprachlich-funktionale Adaptation statt reiner Übersetzung in bilingualen Versorgungssettings",
-    sum:"Konzeptueller Beitrag zu linguistischer Anpassung von Interventionen in zweisprachigen Kontexten, mit Fokus auf Code-Switching und Translanguaging.",
-    result:"Theoretisches Modell mit drei Ansätzen: Functional Code-Switching, Translanguaging und Plurilingual Design können linguistische Reibung reduzieren, wahrgenommene Passung erhöhen und relationale Sicherheit stärken. Sprache ist nicht nur Kanal, sondern gestaltet aktiv Interpretation und Bedeutungskonstruktion.",
-    transfer:"Systemunabhängig: Implementierungswissenschaft, Adaptationsmethoden universal anwendbar"
+    title:"Vertrauen in Arzneimittelqualität entscheidend für Akzeptanz von Zentralbeschaffung",
+    sum:"Querschnittsstudie zum Wissen, den Einstellungen und dem Arzneimittelkaufverhalten der Bevölkerung zur chinesischen Zentralbeschaffungspolitik.",
+    result:"78,0% der Befragten kannten die Politik, zeigten aber eine Wissenslücke zwischen Einstellung und Verhalten. Vertrauen in Qualität und Sicherheit (β = 0,24, p &lt; 0,01) und wahrgenommene Kostenersparnis waren positive Einflussfaktoren; Sorgen um Generika-Sicherheit (β = -0,28, p &lt; 0,01) und Liefererfahrungen waren negative Faktoren.",
+    transfer:"China; Vertrauensfragen bei Arzneimittelbeschaffung systemübergreifend relevant, aber lokal begrenzte Übertragbarkeit."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
