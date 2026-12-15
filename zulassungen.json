@@ -1,24 +1,24 @@
 {
- "stand": "14.12.2026",
+ "stand": "15.12.2026",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
-  "zulassung": 40,
-  "gutachten": 27,
+  "zulassung": 41,
+  "gutachten": 26,
   "ohne_hub": 17,
   "bekanntmachungen_gelesen": 3,
   "diga_roh": 37,
   "diga_gezeigt": 5,
-  "fda_roh": 37,
-  "fda_mit_label": 35,
+  "fda_roh": 36,
+  "fda_mit_label": 34,
   "fda_ohne_label": 2,
   "fda_mit_hub": 19,
   "antrag_roh": 100,
-  "antrag_generisch": 28,
-  "antrag_gezeigt": 63,
-  "antrag_ohne_hub": 28,
-  "antrag_stand": "november 2026",
-  "antrag_schon_usa": 14
+  "antrag_generisch": 31,
+  "antrag_gezeigt": 69,
+  "antrag_ohne_hub": 31,
+  "antrag_stand": "december 2026",
+  "antrag_schon_usa": 13
  },
  "warnungen": [
   "mFlusiva: Wirkstoff 'subtype/strain' kommt im Satz nicht vor - Satz entfernt",
@@ -197,6 +197,146 @@
    "satz": "Der CHMP empfiehlt die Zulassung von Fovlussea (Ranibizumab) zur Behandlung der neovaskularären altersbezogenen Makuladegeneration und weiterer visueller Beeinträchtigungen bei Erwachsenen."
   },
   {
+   "stufe": "antrag",
+   "datum": "2026-12-04",
+   "name": "Brimonidine tartrate, Carbachol",
+   "wirkstoff": "Brimonidine tartrate, Carbachol",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/007066",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of presbyopia in adults",
+   "hubs": [
+    "longevity"
+   ],
+   "satz": "Für Brimonidine tartrat und Carbachol ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der Presbyopie gestellt; die EMA prüft.",
+   "suchbar": false,
+   "studien": []
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-12-04",
+   "name": "Divarasib",
+   "wirkstoff": "Divarasib",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006843",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of adult patients with KRAS G12C-mutated locally advanced or metastatic non-small cell lung cancer (NSCLC).",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Für Divarasib beantragt die EMA die Zulassung zur Behandlung des KRAS-G12C-mutierten lokal fortgeschrittenen oder metastasierten nicht-kleinzelligen Lungenkarzinoms; die Agentur prüft.",
+   "suchbar": true,
+   "studien": [
+    {
+     "pmid": "40632992",
+     "titel": "Single-Agent Divarasib in Patients With KRAS G12C-Positive Non-Small Cell Lung Cancer: Long-Term Follow-Up of a Phase I Study",
+     "datum": "2025-10",
+     "journal": "J Clin Oncol"
+    },
+    {
+     "pmid": "38995268",
+     "titel": "Circulating Tumor DNA Dynamics Reveal KRAS G12C Mutation Heterogeneity and Response to Treatment with the KRAS G12C Inhibitor Divarasib in Solid Tumors",
+     "datum": "2024-09",
+     "journal": "Clin Cancer Res"
+    },
+    {
+     "pmid": "38052910",
+     "titel": "Divarasib plus cetuximab in KRAS G12C-positive colorectal cancer: a phase 1b trial",
+     "datum": "2024-01",
+     "journal": "Nat Med"
+    },
+    {
+     "pmid": "37611121",
+     "titel": "Single-Agent Divarasib (GDC-6036) in Solid Tumors with a KRAS G12C Mutation",
+     "datum": "2023-08",
+     "journal": "N Engl J Med"
+    }
+   ]
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-12-04",
+   "name": "Etavopivat",
+   "wirkstoff": "Etavopivat",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [
+    "Orphan Drug"
+   ],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006820",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of sickle cell disease (SCD) in adults and paediatric patients aged 12 years and above.",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Für Etavopivat ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der Sichelzellkrankheit bei Erwachsenen und Kindern ab 12 Jahren eingereicht; die EMA prüft.",
+   "suchbar": true,
+   "studien": [
+    {
+     "pmid": "38640200",
+     "titel": "Multicenter, phase 1 study of etavopivat (FT-4202) treatment for up to 12 weeks in patients with sickle cell disease",
+     "datum": "2024-08",
+     "journal": "Blood Adv"
+    },
+    {
+     "pmid": "35019238",
+     "titel": "Safety, Pharmacokinetics, and Pharmacodynamics of Etavopivat (FT-4202), an Allosteric Activator of Pyruvate Kinase-R, in Healthy Adults: A Randomized, Placebo-Controlled, Double-Blind, First-in-Human Phase 1 Trial",
+     "datum": "2022-05",
+     "journal": "Clin Pharmacol Drug Dev"
+    }
+   ]
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-12-04",
+   "name": "Islatravir, Lenacapavir",
+   "wirkstoff": "Islatravir, Lenacapavir",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006909",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of human immunodeficiency virus type 1 (HIV-1) infection in adults",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Für Islatravir und Lenacapavir ist bei der EMA ein Zulassungsantrag zur Behandlung der HIV-1-Infektion bei Erwachsenen eingereicht; die Prüfung läuft.",
+   "suchbar": false,
+   "studien": []
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-12-04",
+   "name": "Sacituzumab tirumotecan",
+   "wirkstoff": "Sacituzumab tirumotecan",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006856",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of adult patients with endometrial carcinoma or carcinosarcoma",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Für Sacituzumab tirumotecan ist die Zulassung zur Behandlung von Endometriumkarzinom oder Karzinosarkom beantragt; die EMA prüft den Antrag.",
+   "suchbar": false,
+   "studien": []
+  },
+  {
    "stufe": "fda",
    "datum": "2026-12-03",
    "name": "VELEXBRU",
@@ -216,6 +356,93 @@
     "onkologie"
    ],
    "satz": "Die FDA hat Tirabrutinib (Velexbru) zur Behandlung des primären Lymphoms des Zentralnervensystems nach mindestens einer Vortherapie zugelassen."
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-12-01",
+   "name": "Anitocabtagene autoleucel",
+   "wirkstoff": "Anitocabtagene autoleucel",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006633",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of adult patients with relapsed or refractory (r/r) multiple myeloma.",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Für Anitocabtagene autoleucel ist ein Zulassungsantrag zur Behandlung des rezidivierten oder refraktären Multiplen Myeloms bei Erwachsenen gestellt; die EMA prüft.",
+   "suchbar": false,
+   "studien": []
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-12-01",
+   "name": "Doruxapapogene ralaplasmid",
+   "wirkstoff": "Doruxapapogene ralaplasmid",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [
+    "Orphan Drug"
+   ],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006572",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of recurrent respiratory papillomatosis in adults",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Für Doruxapapogene ralaplasmid ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der rekurrierenden respiratorischen Papillomatose bei Erwachsenen gestellt.",
+   "suchbar": false,
+   "studien": []
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-11-26",
+   "name": "Zoliflodacin",
+   "wirkstoff": "Zoliflodacin",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/007098",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of uncomplicated urogenital gonorrhoea due to Neisseria gonorrhoeae in adults and paediatric patients 12 years and older.",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Für Zoliflodacin ist bei der EMA ein Zulassungsantrag zur Behandlung der unkomplizierten urogenitalen Gonorrhö gestellt; die Agentur prüft.",
+   "suchbar": true,
+   "studien": [
+    {
+     "pmid": "41757749",
+     "titel": "Evaluation of Drug-Drug Interaction Potential Between the Oral Antibiotic Zoliflodacin and the CYP3A4 Inhibitor Itraconazole: A Phase 1 Study in Healthy Participants",
+     "datum": "2026-03",
+     "journal": "Clin Transl Sci"
+    },
+    {
+     "pmid": "41655579",
+     "titel": "Microbiological analysis and whole-genome sequencing of Neisseria gonorrhoeae from the microbiological failures in the international, zoliflodacin, phase 3, clinical trial for treatment of uncomplicated urogenital gonorrhoea: a retrospective, genomic, observational study",
+     "datum": "2026-02",
+     "journal": "Lancet Microbe"
+    },
+    {
+     "pmid": "41391465",
+     "titel": "Zoliflodacin versus ceftriaxone plus azithromycin for treatment of uncomplicated urogenital gonorrhoea: an international, randomised, controlled, open-label, phase 3, non-inferiority clinical trial",
+     "datum": "2026-01",
+     "journal": "Lancet"
+    },
+    {
+     "pmid": "36824016",
+     "titel": "Effect of food on the pharmacokinetics of zoliflodacin granules for oral suspension: Phase I open-label randomized cross-over study in healthy subjects",
+     "datum": "2023-05",
+     "journal": "Clin Transl Sci"
+    }
+   ]
   },
   {
    "stufe": "fda-wartet",
@@ -702,6 +929,346 @@
    "satz": "Die FDA hat Asundexian (Sunharbo) zur Schlaganfallprophylaxe nach nicht-kardioembolischem ischämischem Schlaganfall oder transitorisch-ischämischer Attacke in Kombination mit Thrombozytenaggregationshemmern zugelassen."
   },
   {
+   "stufe": "antrag",
+   "datum": "2026-10-29",
+   "name": "Apitegromab",
+   "wirkstoff": "Apitegromab",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [
+    "Orphan Drug"
+   ],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/007171",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of muscular atrophy in patients aged 2 years and older, with 5q spinal muscular atrophy (SMA)",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Für Apitegromab ist die Zulassung zur Behandlung von Muskelschwund bei spinaler Muskelatrophie 5q beantragt; die EMA prüft.",
+   "suchbar": true,
+   "usa": "2026-09-11",
+   "usa_name": "ISEMBYLD",
+   "studien": [
+    {
+     "pmid": "42260100",
+     "titel": "Apitegromab for lean mass preservation during tirzepatide-induced weight loss: a randomized, double-blind, placebo-controlled phase 2 trial",
+     "datum": "2026-07",
+     "journal": "Nat Med"
+    },
+    {
+     "pmid": "40818473",
+     "titel": "Safety and efficacy of apitegromab in nonambulatory type 2 or type 3 spinal muscular atrophy (SAPPHIRE): a phase 3, double-blind, randomised, placebo-controlled trial",
+     "datum": "2025-09",
+     "journal": "Lancet Neurol"
+    },
+    {
+     "pmid": "38330285",
+     "titel": "Safety and Efficacy of Apitegromab in Patients With Spinal Muscular Atrophy Types 2 and 3: The Phase 2 TOPAZ Study",
+     "datum": "2024-03",
+     "journal": "Neurology"
+    },
+    {
+     "pmid": "33963971",
+     "titel": "A Randomized Phase 1 Safety, Pharmacokinetic and Pharmacodynamic Study of the Novel Myostatin Inhibitor Apitegromab (SRK-015): A Potential Treatment for Spinal Muscular Atrophy",
+     "datum": "2021-06",
+     "journal": "Adv Ther"
+    }
+   ]
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-10-29",
+   "name": "Atorvastatin",
+   "wirkstoff": "Atorvastatin",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006891",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of adults with hypercholesterolaemia, mixed dyslipidaemia or cardiovascular disease",
+   "hubs": [
+    "kardio"
+   ],
+   "satz": "Für Atorvastatin ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung von Hypercholesterinämie, gemischter Dyslipidämie und kardiovaskulären Erkrankungen gestellt; die EMA prüft.",
+   "suchbar": true,
+   "studien": [
+    {
+     "pmid": "43031616",
+     "titel": "Atorvastatin for the Prevention of Cisplatin-Induced Ototoxicity: A Randomized Controlled Trial",
+     "datum": "2026-01",
+     "journal": "Drug Des Devel Ther"
+    },
+    {
+     "pmid": "42921573",
+     "titel": "Steady-State Pharmacokinetic Drug-Drug Interaction Study of Zastaprazan, a Novel Potassium-Competitive Acid Blocker, and Atorvastatin in Healthy Participants",
+     "datum": "2026-01",
+     "journal": "Drug Des Devel Ther"
+    },
+    {
+     "pmid": "42670961",
+     "titel": "Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults",
+     "datum": "2026-10",
+     "journal": "N Engl J Med"
+    }
+   ]
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-10-29",
+   "name": "Carmustine",
+   "wirkstoff": "Carmustine",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [
+    "Orphan Drug"
+   ],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006762",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of malignant neoplasms in adults",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Für Carmustine ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung maligner Neoplasien gestellt; die EMA prüft.",
+   "suchbar": true,
+   "studien": [
+    {
+     "pmid": "39527165",
+     "titel": "Efficacy and safety of carmustine wafers, followed by radiation, temozolomide, and bevacizumab therapy, for newly diagnosed glioblastoma with maximal resection",
+     "datum": "2025-01",
+     "journal": "Int J Clin Oncol"
+    }
+   ]
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-10-29",
+   "name": "Infigratinib",
+   "wirkstoff": "Infigratinib",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [
+    "Orphan Drug"
+   ],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006897",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of children with achondroplasia in patients 2 years of age and older whose epiphyses are open",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Für Infigratinib ist bei der EMA ein Zulassungsantrag zur Behandlung von Achondroplasie bei Kindern ab 2 Jahren mit offenen Epiphysen eingereicht; die Prüfung läuft.",
+   "suchbar": true,
+   "studien": [
+    {
+     "pmid": "42370681",
+     "titel": "Phase 3 Trial of Oral Infigratinib in Children with Achondroplasia",
+     "datum": "2026-09",
+     "journal": "N Engl J Med"
+    },
+    {
+     "pmid": "42337043",
+     "titel": "Efficacy and safety of infigratinib in patients with refractory advanced gastric or gastroesophageal junction adenocarcinoma harboring FGFR2 gene amplification: a single-arm, multicenter phase 2 trial",
+     "datum": "2026-09",
+     "journal": "Br J Cancer"
+    },
+    {
+     "pmid": "41850040",
+     "titel": "Phase III trial of infigratinib versus gemcitabine/cisplatin in adults with advanced cholangiocarcinoma with FGFR2 gene fusion or rearrangement: results and reflections on early termination of PROOF 301",
+     "datum": "2026-04",
+     "journal": "ESMO Open"
+    },
+    {
+     "pmid": "39610204",
+     "titel": "Pharmacokinetics of infigratinib and its active metabolites in Chinese patients with advanced gastric cancer harboring FGFR2 gene amplification",
+     "datum": "2024-12",
+     "journal": "Clin Transl Sci"
+    }
+   ]
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-10-29",
+   "name": "Obexelimab",
+   "wirkstoff": "Obexelimab",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [
+    "Orphan Drug"
+   ],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006772",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of immunoglobulin G4-related disease (IgG4-RD) in adults",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Für Obexelimab ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der Immunoglobulin-G4-assoziierten Erkrankung bei Erwachsenen eingereicht; die EMA prüft.",
+   "suchbar": true,
+   "studien": [
+    {
+     "pmid": "42233621",
+     "titel": "Obexelimab for the Treatment of IgG4-Related Disease",
+     "datum": "2026-10",
+     "journal": "N Engl J Med"
+    },
+    {
+     "pmid": "40512061",
+     "titel": "Pharmacokinetics, Receptor Occupancy, and Pharmacodynamics of Obexelimab Following Intravenous Administration in Adult Healthy Volunteers and in Patients With Rheumatoid Arthritis",
+     "datum": "2025-09",
+     "journal": "Clin Pharmacol Drug Dev"
+    },
+    {
+     "pmid": "39636565",
+     "titel": "Pharmacokinetics, Pharmacodynamics, Bioavailability, and Immunogenicity of Obexelimab Following Subcutaneous Administration in Healthy Japanese and Non-Japanese Volunteers",
+     "datum": "2025-02",
+     "journal": "Adv Ther"
+    },
+    {
+     "pmid": "38251576",
+     "titel": "Evaluation of the safety, efficacy, and mechanism of action of obexelimab for the treatment of patients with IgG4-related disease: an open-label, single-arm, single centre, phase 2 pilot trial",
+     "datum": "2023-08",
+     "journal": "Lancet Rheumatol"
+    }
+   ]
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-10-29",
+   "name": "Rosuvastatin",
+   "wirkstoff": "Rosuvastatin",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006890",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of adults with primary hypercholesterolaemia or mixed dyslipidaemia",
+   "hubs": [
+    "kardio"
+   ],
+   "satz": "Für Rosuvastatin ist die Zulassung zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie bei Erwachsenen beantragt; die EMA prüft.",
+   "suchbar": true,
+   "studien": [
+    {
+     "pmid": "42863617",
+     "titel": "Food-associated pharmacokinetic differences and variability of a rosuvastatin/ezetimibe fixed-dose combination in replicated bioequivalence studies",
+     "datum": "2026-12",
+     "journal": "Int J Pharm"
+    },
+    {
+     "pmid": "42310888",
+     "titel": "Effect of a Novel GLP-1 Analogue Ecnoglutide on the Pharmacokinetics of Rosuvastatin and Digoxin in Healthy Participants",
+     "datum": "2026-09",
+     "journal": "Diabetes Obes Metab"
+    }
+   ]
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-10-29",
+   "name": "Savolitinib",
+   "wirkstoff": "Savolitinib",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006616",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of adults with locally advanced or metastatic non-small cell lung cancer (NSCLC)",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Für Savolitinib ist ein Zulassungsantrag zur Behandlung des lokal fortgeschrittenen oder metastasierten Nicht-Kleinzell-Lungenkarzinoms bei Erwachsenen gestellt; die EMA prüft.",
+   "suchbar": true,
+   "studien": [
+    {
+     "pmid": "42773719",
+     "titel": "Evaluating the Impact of CYP1A2 Inhibition on the Pharmacokinetics of Savolitinib: A Phase 1 Open-Label Study",
+     "datum": "2026-10",
+     "journal": "Pharmacol Res Perspect"
+    },
+    {
+     "pmid": "42638263",
+     "titel": "Population Pharmacokinetics and Exposure-Response Analyses of Savolitinib Alone or in Combination With Osimertinib in Patients With Locally Advanced or Metastatic Solid Tumors",
+     "datum": "2026-09",
+     "journal": "Clin Transl Sci"
+    },
+    {
+     "pmid": "42225990",
+     "titel": "Savolitinib in MET-amplified gastric or gastroesophageal junction adenocarcinoma: a phase 2 trial",
+     "datum": "2026-08",
+     "journal": "Nat Med"
+    },
+    {
+     "pmid": "41861260",
+     "titel": "CALYPSO: Final Results of Savolitinib and Durvalumab Combination in Metastatic Papillary Renal Cancer",
+     "datum": "2026-04",
+     "journal": "J Clin Oncol"
+    }
+   ]
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-10-29",
+   "name": "Sonesitatug vedotin",
+   "wirkstoff": "Sonesitatug vedotin",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [
+    "Orphan Drug"
+   ],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006881",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of adult patients with locally advanced unresectable or metastatic gastric, gastro-oesophageal junction (GEJ), or oesophageal adenocarcinoma",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Für Sonesitatug vedotin ist die Zulassung zur Behandlung von lokal fortgeschrittenem nicht resezierbarem oder metastasiertem Magen-, Ösophagus-Magen-Übergangs- oder Ösophagusadenokarzinom beantragt; die EMA prüft.",
+   "suchbar": false,
+   "studien": []
+  },
+  {
+   "stufe": "antrag",
+   "datum": "2026-10-29",
+   "name": "Varegacestat",
+   "wirkstoff": "Varegacestat",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "",
+   "kennzeichen": [
+    "Orphan Drug"
+   ],
+   "gutachten": "",
+   "nummer": "EMA-EMEA/H/C/006781",
+   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
+   "indikation_en": "Treatment of desmoid tumours in adults",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Für Varegacestat ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung von Desmoidtumoren bei Erwachsenen eingereicht; die EMA prüft.",
+   "suchbar": true,
+   "studien": [
+    {
+     "pmid": "42848980",
+     "titel": "RINGSIDE Phase II Study of Varegacestat for Treatment of Desmoid Tumors: A Randomized Dose-Finding Clinical Trial",
+     "datum": "2026-11",
+     "journal": "J Clin Oncol"
+    }
+   ]
+  },
+  {
    "stufe": "zulassung",
    "datum": "2026-10-22",
    "name": "Lynavoy",
@@ -804,231 +1371,6 @@
   },
   {
    "stufe": "antrag",
-   "datum": "2026-10-07",
-   "name": "Aumolertinib",
-   "wirkstoff": "Aumolertinib",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMA-EMEA/H/C/007167",
-   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of non-small cell lungcancer in adults",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Für Aumolertinib ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung von kleinzelligem Lungenkarzinom bei Erwachsenen eingereicht; die EMA prüft.",
-   "suchbar": true,
-   "studien": [
-    {
-     "pmid": "42764281",
-     "titel": "Induction and concurrent aumolertinib with radiotherapy for EGFR-mutated stage III NSCLC: results of phase III ADVANCE trial and real-world validation",
-     "datum": "2026-09",
-     "journal": "Signal Transduct Target Ther"
-    },
-    {
-     "pmid": "42341878",
-     "titel": "Brief Report: Aumolertinib as a Switch Therapy in Osimertinib-Intolerant NSCLC-The ACTIVE Trial",
-     "datum": "2026-11",
-     "journal": "J Thorac Oncol"
-    },
-    {
-     "pmid": "42296979",
-     "titel": "Aumolertinib with or without chemotherapy in EGFR-mutated advanced non-small-cell lung cancer (AENEAS2): an open-label, multicentre, randomised, controlled, phase 3 trial",
-     "datum": "2026-07",
-     "journal": "Lancet Oncol"
-    },
-    {
-     "pmid": "41818162",
-     "titel": "Aumolertinib with carboplatin-pemetrexed versus aumolertinib for nonsmall cell lung cancer with EGFR and concomitant tumor suppressor genes (ACROSS2): An open-label, multicenter, randomized phase 3 study",
-     "datum": "2026-03",
-     "journal": "CA Cancer J Clin"
-    }
-   ]
-  },
-  {
-   "stufe": "antrag",
-   "datum": "2026-10-01",
-   "name": "Abatacept",
-   "wirkstoff": "Abatacept",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMA-EMEA/H/C/007032",
-   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of rheumatoid arthritis in adults, psoriatic arthritis in adults and polyarticular juvenile idiopathic arthritis in children from 6 years old.",
-   "hubs": [
-    "ncd"
-   ],
-   "satz": "Für Abatacept ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der rheumatoiden Arthritis und Psoriasis-Arthritis bei Erwachsenen sowie der polyartikulären juvenilen idiopathischen Arthritis bei Kindern ab 6 Jahren eingereicht; die EMA prüft.",
-   "suchbar": true,
-   "studien": [
-    {
-     "pmid": "42504757",
-     "titel": "Characterization of abatacept mediated immunogenicity using domain-specific and neutralizing antibody assays: a biosimilar perspective",
-     "datum": "2026-06",
-     "journal": "Bioanalysis"
-    },
-    {
-     "pmid": "42135532",
-     "titel": "Abatacept versus hydroxychloroquine for prevention of rheumatoid arthritis in individuals with palindromic rheumatism: a randomized open-label trial",
-     "datum": "2026-07",
-     "journal": "Nat Med"
-    },
-    {
-     "pmid": "41881637",
-     "titel": "Certolizumab pegol, abatacept, tocilizumab or active conventional therapy in early rheumatoid arthritis: 48-week patient-reported outcomes from the NORD-STAR trial",
-     "datum": "2026-04",
-     "journal": "Lancet Rheumatol"
-    },
-    {
-     "pmid": "41733109",
-     "titel": "Baseline Interleukin-10 Levels as a Predictive Biomarker for Achieving Clinical Response With Abatacept in Patients Who Were Disease-Modifying Antirheumatic Drug Naive and Anti-Citrullinated Protein Antibody Positive With Early Rheumatoid Arthritis",
-     "datum": "2026-09",
-     "journal": "Arthritis Rheumatol"
-    }
-   ]
-  },
-  {
-   "stufe": "antrag",
-   "datum": "2026-10-01",
-   "name": "Bevacizumab",
-   "wirkstoff": "Bevacizumab",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMA-EMEA/H/C/006958",
-   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of metastatic cancers in adults.",
-   "hubs": [
-    "onkologie"
-   ],
-   "satz": "Für Bevacizumab ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung metastastischer Krebserkrankungen bei Erwachsenen eingereicht; die EMA prüft.",
-   "suchbar": true,
-   "studien": [
-    {
-     "pmid": "43001110",
-     "titel": "Adjunctive Treatment with Subconjunctival and Topical Bevacizumab to Prevent Recurrence after Excision of Primary Pterygium: A Multi-centric Trial",
-     "datum": "2026-07",
-     "journal": "Rom J Ophthalmol"
-    },
-    {
-     "pmid": "42982861",
-     "titel": "FMT combined with atezolizumab-bevacizumab in hepatocellular carcinoma refractory to immunotherapy: an open label, single-arm, phase II pilot study",
-     "datum": "2026-10",
-     "journal": "Nat Commun"
-    },
-    {
-     "pmid": "42967221",
-     "titel": "Liposomal irinotecan and capecitabine plus bevacizumab as second-line therapy in metastatic colorectal cancer: A multicenter, single-arm study",
-     "datum": "2026-11",
-     "journal": "Cancer"
-    },
-    {
-     "pmid": "42736273",
-     "titel": "Sintilimab plus Bevacizumab biosimilar IBI305 and chemotherapy as a first-line treatment in advanced gastric or gastroesophageal junction adenocarcinoma (SBAGA): a single-arm, phase Ib/II study",
-     "datum": "2026-08",
-     "journal": "Nat Commun"
-    }
-   ]
-  },
-  {
-   "stufe": "antrag",
-   "datum": "2026-10-01",
-   "name": "Doxycycline",
-   "wirkstoff": "Doxycycline",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMA-EMEA/H/C/006168",
-   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Prevention of post abdominal surgery incisional infection in adults",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Für Doxycyclin ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Prävention von Wundinfektionen nach abdominalen Operationen bei Erwachsenen eingereicht; die EMA prüft.",
-   "suchbar": true,
-   "studien": [
-    {
-     "pmid": "42669653",
-     "titel": "Impact of patient positioning on the efficacy and safety of doxycycline pleurodesis in malignant pleural effusion: a pilot randomized trial",
-     "datum": "2026-08",
-     "journal": "BMC Pulm Med"
-    },
-    {
-     "pmid": "42618515",
-     "titel": "A double-blind multi-centre randomised placebo-controlled trial of doxycycline in women with recurrent miscarriage and chronic endometritis defined by CD138 positive stromal cells",
-     "datum": "2026-10",
-     "journal": "Hum Reprod"
-    },
-    {
-     "pmid": "42614585",
-     "titel": "Single-dose Ceftriaxone Plus 7-Day Doxycycline Versus Single-dose Benzathine Penicillin G Plus 7-Day Doxycycline in the Treatment of Early Syphilis in People With HIV: a Pilot Randomized Noninferiority Trial",
-     "datum": "2026-08",
-     "journal": "Open Forum Infect Dis"
-    },
-    {
-     "pmid": "42491043",
-     "titel": "Vonoprazan-based dual therapy with amoxicillin or doxycycline versus bismuth-containing quadruple therapy for Helicobacter pylori eradication: a prospective, multicenter, open-label, randomized controlled trial",
-     "datum": "2026-01",
-     "journal": "Front Cell Infect Microbiol"
-    }
-   ]
-  },
-  {
-   "stufe": "antrag",
-   "datum": "2026-10-01",
-   "name": "Furosemide",
-   "wirkstoff": "Furosemide",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMA-EMEA/H/C/007002",
-   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "For the management of fluid retention in adult patients.",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Für Furosemid ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung von Flüssigkeitsretention bei erwachsenen Patienten eingereicht; die EMA prüft.",
-   "suchbar": true,
-   "studien": [
-    {
-     "pmid": "42872757",
-     "titel": "Early Discharge Strategy Including Subcutaneous Furosemide in Hospitalized Heart Failure",
-     "datum": "2026-10",
-     "journal": "J Am Coll Cardiol"
-    },
-    {
-     "pmid": "42825900",
-     "titel": "Clinical and Inflammatory Benefits of Nebulized Furosemide with Salbutamol-Ipratropium in COPD Exacerbations: A Randomized Controlled Trial",
-     "datum": "2026-08",
-     "journal": "Iran J Allergy Asthma Immunol"
-    },
-    {
-     "pmid": "42801339",
-     "titel": "Combination therapy with furosemide and metolazone as compared to furosemide alone for treatment of edema in children with nephrotic syndrome: a randomized controlled trial",
-     "datum": "2026-09",
-     "journal": "Eur J Pediatr"
-    },
-    {
-     "pmid": "42419438",
-     "titel": "Comparative effectiveness of torsemide vs furosemide in the management of heart failure patients: Win-ratio reanalysis of the TRANSFORM-HF trial",
-     "datum": "2026-11",
-     "journal": "Am Heart J"
-    }
-   ]
-  },
-  {
-   "stufe": "antrag",
    "datum": "2026-10-01",
    "name": "Fuzuloparib",
    "wirkstoff": "Fuzuloparib",
@@ -1071,50 +1413,6 @@
      "journal": "Cell Rep Med"
     }
    ]
-  },
-  {
-   "stufe": "antrag",
-   "datum": "2026-10-01",
-   "name": "Insulin glargine",
-   "wirkstoff": "Insulin glargine",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMA-EMEA/H/C/007004",
-   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of diabetes mellitus in adults, adolescents and children aged 2 years and above.",
-   "hubs": [
-    "diabetes"
-   ],
-   "satz": "Für Insulin glargine ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung von Diabetes mellitus bei Erwachsenen, Jugendlichen und Kindern ab 2 Jahren eingereicht; die EMA prüft.",
-   "suchbar": false,
-   "usa": "2026-09-23",
-   "usa_name": "ONSWIK",
-   "studien": []
-  },
-  {
-   "stufe": "antrag",
-   "datum": "2026-10-01",
-   "name": "Insulin glargine",
-   "wirkstoff": "Insulin glargine",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMA-EMEA/H/C/006984",
-   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of diabetes mellitus in adults, adolescents and children aged 2 years and above.",
-   "hubs": [
-    "diabetes"
-   ],
-   "satz": "Für Insulin glargine ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung von Diabetes mellitus gestellt; die Behörde prüft.",
-   "suchbar": false,
-   "usa": "2026-09-23",
-   "usa_name": "ONSWIK",
-   "studien": []
   },
   {
    "stufe": "antrag",
@@ -1189,51 +1487,6 @@
      "titel": "A Phase 2b randomized trial of lorecivivint, a novel intra-articular CLK2/DYRK1A inhibitor and Wnt pathway modulator for knee osteoarthritis",
      "datum": "2021-05",
      "journal": "Osteoarthritis Cartilage"
-    }
-   ]
-  },
-  {
-   "stufe": "antrag",
-   "datum": "2026-10-01",
-   "name": "Omalizumab",
-   "wirkstoff": "Omalizumab",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMA-EMEA/H/C/006456",
-   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of allergic asthma in adults, adolescents and children from 6 years old.",
-   "hubs": [
-    "ncd"
-   ],
-   "satz": "Für Omalizumab ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung von allergischem Asthma bei Erwachsenen, Jugendlichen und Kindern ab 6 Jahren gestellt; die EMA prüft.",
-   "suchbar": true,
-   "studien": [
-    {
-     "pmid": "42687583",
-     "titel": "Pharmacokinetic and Pharmacodynamic Bio-Similarity of ADL-018 to Innovator Omalizumab: A Randomized Study in Healthy Adults",
-     "datum": "2026-09",
-     "journal": "Clin Pharmacol Drug Dev"
-    },
-    {
-     "pmid": "42631594",
-     "titel": "Acupoint Plaster Application Combined with Omalizumab for Severe Allergic Asthma: A Randomized Controlled Trial",
-     "datum": "2026-08",
-     "journal": "J Vis Exp"
-    },
-    {
-     "pmid": "42507431",
-     "titel": "Treatment of Multifood Allergy With Omalizumab or Multiallergen Oral Immunotherapy: A Randomized Clinical Trial",
-     "datum": "2026-10",
-     "journal": "JAMA Pediatr"
-    },
-    {
-     "pmid": "41983924",
-     "titel": "Three years treatment with HDM allergen immunotherapy, omalizumab, or combination therapy in allergic asthma: clinical outcomes and biomarkers",
-     "datum": "2026-10",
-     "journal": "J Asthma"
     }
    ]
   },
@@ -1714,7 +1967,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/007131",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Indicated in adults with primary hypercholesterolaemia or mixed dyslipidaemia",
+   "indikation_en": "indicated in adults with primary hypercholesterolaemia or mixed dyslipidaemia",
    "hubs": [
     "kardio"
    ],
@@ -1992,6 +2245,26 @@
    "satz": "Die FDA hat Garetosmab-grts (PASATRU) zur Reduktion neuer heterotoper Ossifikationen und klinisch bewerteter Schübe bei Fibrodysplasia ossificans progressiva zugelassen."
   },
   {
+   "stufe": "fda-wartet",
+   "datum": "2026-08-13",
+   "name": "TAUKLARIFY",
+   "wirkstoff": "FLORQUINITAU F-18",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "CERVEAU LANTHEUS",
+   "kennzeichen": [
+    "NDA"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220496",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220496",
+   "indikation_en": "",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": ""
+  },
+  {
    "stufe": "fda",
    "datum": "2026-08-13",
    "name": "ZENBEXUS",
@@ -2013,26 +2286,6 @@
    "satz": "Die FDA hat Iberdomide (ZENBEXUS) in Kombination mit Daratumumab und Dexamethason zur Behandlung des multiplen Myeloms zugelassen."
   },
   {
-   "stufe": "fda-wartet",
-   "datum": "2026-08-13",
-   "name": "TAUKLARIFY",
-   "wirkstoff": "FLORQUINITAU F-18",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "CERVEAU LANTHEUS",
-   "kennzeichen": [
-    "NDA"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220496",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220496",
-   "indikation_en": "",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": ""
-  },
-  {
    "stufe": "antrag",
    "datum": "2026-08-13",
    "name": "Bictegravir / Lenacapavir",
@@ -2044,7 +2297,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006763",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of HIV-1 in adults",
+   "indikation_en": "treatment of HIV-1 in adults",
    "hubs": [
     "ohne-hub"
    ],
@@ -2083,7 +2336,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006888",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Neoadjuvant treatment of adult patients with melanoma",
+   "indikation_en": "neoadjuvant treatment of adult patients with melanoma",
    "hubs": [
     "onkologie"
    ],
@@ -2125,7 +2378,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006849",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of ADH1 in patients 16 years and older",
+   "indikation_en": "treatment of ADH1 in patients 16 years and older",
    "hubs": [
     "ohne-hub"
    ],
@@ -2136,8 +2389,8 @@
   {
    "stufe": "antrag",
    "datum": "2026-08-13",
-   "name": "Lyme borreliosis vaccine (6-valent, recombinant, adsorbed)",
-   "wirkstoff": "Lyme borreliosis vaccine (6-valent, recombinant, adsorbed)",
+   "name": "lyme borreliosis vaccine (6-valent, recombinant, adsorbed)",
+   "wirkstoff": "lyme borreliosis vaccine (6-valent, recombinant, adsorbed)",
    "gebiet_mesh": "",
    "atc": "",
    "inhaber": "",
@@ -2145,7 +2398,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006771",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Immunisation for the prevention of Lyme disease in individuals 5 years of age and older",
+   "indikation_en": "immunisation for the prevention of Lyme disease in individuals 5 years of age and older",
    "hubs": [
     "impfen"
    ],
@@ -2167,7 +2420,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006529",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of erythrocytosis in adult patients with polycythaemia vera (PV)",
+   "indikation_en": "treatment of erythrocytosis in adult patients with polycythaemia vera (PV)",
    "hubs": [
     "onkologie"
    ],
@@ -2216,7 +2469,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006780",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of macular oedema (ME) associated with non-infectious uveitis (NIU) in adults",
+   "indikation_en": "treatment of macular oedema (ME) associated with non-infectious uveitis (NIU) in adults",
    "hubs": [
     "ohne-hub"
    ],
@@ -2243,7 +2496,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006796",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of moderate-to-severe plaque psoriasis in adults",
+   "indikation_en": "treatment of moderate-to-severe plaque psoriasis in adults",
    "hubs": [
     "ncd"
    ],
@@ -2278,7 +2531,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006775",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of adults and paediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP)",
+   "indikation_en": "treatment of adults and paediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP)",
    "hubs": [
     "ohne-hub"
    ],
@@ -2458,7 +2711,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006447",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Indicated for the treatment of adults with primary immunoglobulin A nephropathy",
+   "indikation_en": "indicated for the treatment of adults with primary immunoglobulin A nephropathy",
    "hubs": [
     "ncd"
    ],
@@ -2494,8 +2747,8 @@
   {
    "stufe": "antrag",
    "datum": "2026-07-16",
-   "name": "Bilayer engineered skin composed of autologous keratinocytes and allogeneic fibroblasts embedded in an allogeneic plasma matrix",
-   "wirkstoff": "Bilayer engineered skin composed of autologous keratinocytes and allogeneic fibroblasts embedded in an allogeneic plasma matrix",
+   "name": "Bilayer engineered collagen hydrogel containing living autologous keratinocytes and fibroblasts",
+   "wirkstoff": "Bilayer engineered collagen hydrogel containing living autologous keratinocytes and fibroblasts",
    "gebiet_mesh": "",
    "atc": "",
    "inhaber": "",
@@ -2505,7 +2758,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006357",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of adults and children with partial deep dermal and full-thickness burns",
+   "indikation_en": "treatment of adults and children with partial deep dermal and full-thickness burns",
    "hubs": [
     "ohne-hub"
    ],
@@ -2527,7 +2780,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006919",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of acute attacks of hereditary angioedema (HAE) in adult and paediatric patients 12 years of age and older",
+   "indikation_en": "treatment of acute attacks of hereditary angioedema (HAE) in adult and paediatric patients 12 years of age and older",
    "hubs": [
     "ohne-hub"
    ],
@@ -2572,7 +2825,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006906",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of thyroid eye disease (TED) in adults",
+   "indikation_en": "treatment of thyroid eye disease (TED) in adults",
    "hubs": [
     "ohne-hub"
    ],
@@ -2592,7 +2845,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006924",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of adult patients with insomnia",
+   "indikation_en": "treatment of adult patients with insomnia",
    "hubs": [
     "mental"
    ],
@@ -2866,7 +3119,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006877",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of generalised myasthenia gravis in adult patients",
+   "indikation_en": "treatment of generalised myasthenia gravis in adult patients",
    "hubs": [
     "ohne-hub"
    ],
@@ -2907,7 +3160,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006705",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of relapsed or refractory multiple myeloma in adults",
+   "indikation_en": "treatment of relapsed or refractory multiple myeloma in adults",
    "hubs": [
     "onkologie"
    ],
@@ -2946,7 +3199,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006852",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of high-volume metastatic hormone-sensitive prostate cancer (mHSPC) in adults",
+   "indikation_en": "treatment of high-volume metastatic hormone-sensitive prostate cancer (mHSPC) in adults",
    "hubs": [
     "onkologie"
    ],
@@ -2991,7 +3244,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006606",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment for chronic obstructive pulmonary disease (COPD) in adult patients",
+   "indikation_en": "treatment for chronic obstructive pulmonary disease (COPD) in adult patients",
    "hubs": [
     "ncd"
    ],
@@ -3025,27 +3278,6 @@
    ]
   },
   {
-   "stufe": "fda",
-   "datum": "2026-06-17",
-   "name": "UTEBZI",
-   "wirkstoff": "TEBIPENEM PIVOXIL HYDROBROMIDE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "GLAXOSMITHKLINE",
-   "kennzeichen": [
-    "NDA",
-    "Label Nov 05, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA215960",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0511453-5f6f-4e3a-b7d0-a5cfde985656",
-   "indikation_en": "UTEBZI is a penem antibacterial indicated for the treatment of complicated urinary tract infections (cUTI), including pyelonephritis, caused by the following susceptible microorganisms: Escherichia coli, Klebsiella pneumoniae, Enterobacter cloacae species complex, Klebsiella oxytoca , and Enterococcus faecalis in adult patients who have limited or no alternative oral treatment options. ( 1.1 ) Usage to Reduce Development of Drug ‑ Resistant Bacteria To reduce the development of drug‑resistant bacteria and maintain the effectiveness of UTEBZI and other antibacterial drugs, UTEBZI should be used only to treat or prevent infections that are proven or strongly suspected to be caused by bacteria. ( 1.2 ) 1.1 Complicated Urinary Tract Infection (cUTI), Including Pyelonephritis UTEBZI is indicated for the treatment of complicated urinary tract infections (cUTI), including pyelonephritis, caused by the following susceptible microorganisms: Escherichia coli , Klebsiella pneumoniae , Enterobacter cloacae species complex, Klebsiella oxytoca , and Enterococcus faecalis in adult patients who have limited or no alternative oral treatment options. 1.2 Usage to Reduce Development of Drug-Resistant Bacteria To reduce the development of drug‑resistant bacteria and maintain the effectiveness of UTEBZI and other antibacterial drugs, UTEBZI should be used only to treat or prevent infections that are proven or strongly suspected to be caused by susceptible bacteria. When culture and susceptibility information are available, they should be considered in selecting or modifying antibacterial therapy. In the absence of such data, local epidemiology and susceptibility patterns may contribute to the empiric selection of therapy. 2",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Die FDA hat Tebipenem Pivoxil Hydrobromid (UTEBZI) zur oralen Behandlung komplizierter Harnwegsinfektionen einschließlich Pyelonephritis zugelassen."
-  },
-  {
    "stufe": "antrag",
    "datum": "2026-05-21",
    "name": "Asundexian",
@@ -3057,7 +3289,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006640",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Prevention of ischaemic stroke in adults",
+   "indikation_en": "prevention of ischaemic stroke in adults",
    "hubs": [
     "kardio"
    ],
@@ -3104,7 +3336,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006880",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of adult patients with metastatic or locally advanced cutaneous squamous cell carcinoma",
+   "indikation_en": "treatment of adult patients with metastatic or locally advanced cutaneous squamous cell carcinoma",
    "hubs": [
     "onkologie"
    ],
@@ -3131,7 +3363,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006642",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of HIV-1 infection in adults",
+   "indikation_en": "treatment of HIV-1 infection in adults",
    "hubs": [
     "ohne-hub"
    ],
@@ -3167,8 +3399,8 @@
   {
    "stufe": "antrag",
    "datum": "2026-05-21",
-   "name": "Japanese Encephalitis Chimeric Vaccine Substipharm",
-   "wirkstoff": "Japanese Encephalitis Chimeric Vaccine Substipharm",
+   "name": "japanese encephalitis vaccine (inactivated, adsorbed)",
+   "wirkstoff": "japanese encephalitis vaccine (inactivated, adsorbed)",
    "gebiet_mesh": "",
    "atc": "",
    "inhaber": "",
@@ -3176,7 +3408,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006764",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Immunisation against Japanese encephalitis in adults, adolescents, children and infants aged 9 months and older",
+   "indikation_en": "immunisation against Japanese encephalitis in adults, adolescents, children and infants aged 9 months and older",
    "hubs": [
     "impfen"
    ],
@@ -3198,7 +3430,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006802",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of biallelic OTOF variant-associated hearing loss in adults and children",
+   "indikation_en": "treatment of biallelic OTOF variant-associated hearing loss in adults and children",
    "hubs": [
     "ohne-hub"
    ],
@@ -3220,7 +3452,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006778",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of Type 3 Gaucher disease (GD3) in adults and children",
+   "indikation_en": "treatment of Type 3 Gaucher disease (GD3) in adults and children",
    "hubs": [
     "ohne-hub"
    ],
@@ -3267,7 +3499,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006857",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of presbyopia in adults",
+   "indikation_en": "treatment of presbyopia in adults",
    "hubs": [
     "longevity"
    ],
@@ -3300,7 +3532,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006715",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of chronic hepatitis B virus (HBV) infection in adults",
+   "indikation_en": "treatment of chronic hepatitis B virus (HBV) infection in adults",
    "hubs": [
     "ncd"
    ],
@@ -3347,7 +3579,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006815",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Indicated in adults with primary hypercholesterolaemia or mixed dyslipidaemia",
+   "indikation_en": "indicated in adults with primary hypercholesterolaemia or mixed dyslipidaemia",
    "hubs": [
     "kardio"
    ],
@@ -3396,7 +3628,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006495",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of pulmonary alveolar proteinosis in adults",
+   "indikation_en": "treatment of pulmonary alveolar proteinosis in adults",
    "hubs": [
     "ohne-hub"
    ],
@@ -3441,7 +3673,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006896",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of adults with ROS1 positive advanced non-small cell lung cancer",
+   "indikation_en": "treatment of adults with ROS1 positive advanced non-small cell lung cancer",
    "hubs": [
     "onkologie"
    ],
@@ -3489,7 +3721,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/005495",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of adults with large B-cell lymphoma",
+   "indikation_en": "treatment of adults with large B-cell lymphoma",
    "hubs": [
     "onkologie"
    ],
@@ -3509,7 +3741,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006812",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of severe alopecia areata in adults",
+   "indikation_en": "treatment of severe alopecia areata in adults",
    "hubs": [
     "ohne-hub"
    ],
@@ -3542,7 +3774,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006878",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of adult patients with histologically confirmed cervical high-grade squamous intraepithelial lesions (HSIL)",
+   "indikation_en": "treatment of adult patients with histologically confirmed cervical high-grade squamous intraepithelial lesions (HSIL)",
    "hubs": [
     "ohne-hub"
    ],
@@ -3581,7 +3813,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006748",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of Sjögren’s disease in adults",
+   "indikation_en": "treatment of Sjögren’s disease in adults",
    "hubs": [
     "ohne-hub"
    ],
@@ -3626,7 +3858,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006813",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of moderate to severe thyroid eye disease in adults",
+   "indikation_en": "treatment of moderate to severe thyroid eye disease in adults",
    "hubs": [
     "ohne-hub"
    ],
@@ -3655,7 +3887,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006799",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of a number of infections in adults",
+   "indikation_en": "treatment of a number of infections in adults",
    "hubs": [
     "ohne-hub"
    ],
@@ -3685,51 +3917,6 @@
      "titel": "Population Pharmacokinetic Modeling and Target Attainment of Cefepime in Critically Ill Pediatric Patients",
      "datum": "2026-02",
      "journal": "Open Forum Infect Dis"
-    }
-   ]
-  },
-  {
-   "stufe": "antrag",
-   "datum": "2026-01-22",
-   "name": "Baxdrostat",
-   "wirkstoff": "Baxdrostat",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMA-EMEA/H/C/006597",
-   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of hypertension in adults",
-   "hubs": [
-    "kardio"
-   ],
-   "satz": "Für Baxdrostat ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung von Hypertonie bei Erwachsenen gestellt; die EMA prüft.",
-   "suchbar": true,
-   "studien": [
-    {
-     "pmid": "41794437",
-     "titel": "Effect of baxdrostat on ambulatory blood pressure in patients with resistant hypertension (Bax24): a phase 3, randomised, double-blind, placebo-controlled trial",
-     "datum": "2026-03",
-     "journal": "Lancet"
-    },
-    {
-     "pmid": "41084132",
-     "titel": "No Evidence of QTc Interval Prolongation With Baxdrostat Treatment: Concentration-QTc Modeling Assessment",
-     "datum": "2025-10",
-     "journal": "Pharmacol Res Perspect"
-    },
-    {
-     "pmid": "40888730",
-     "titel": "Efficacy and Safety of Baxdrostat in Uncontrolled and Resistant Hypertension",
-     "datum": "2025-10",
-     "journal": "N Engl J Med"
-    },
-    {
-     "pmid": "38311833",
-     "titel": "Results from a Phase 1 Study Assessing the Pharmacokinetics of the Aldosterone Synthase Inhibitor Baxdrostat in Participants with Varying Degrees of Renal Function",
-     "datum": "2024-04",
-     "journal": "Clin Pharmacol Drug Dev"
     }
    ]
   },
@@ -3782,7 +3969,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/005750",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of adult patients with fibrodysplasia ossificans progressiva (FOP)",
+   "indikation_en": "treatment of adult patients with fibrodysplasia ossificans progressiva (FOP)",
    "hubs": [
     "ohne-hub"
    ],
@@ -3829,7 +4016,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006204",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Immunisation for the prevention of influenza disease in adults",
+   "indikation_en": "immunisation for the prevention of influenza disease in adults",
    "hubs": [
     "impfen"
    ],
@@ -3849,7 +4036,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006770",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL)",
+   "indikation_en": "treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL)",
    "hubs": [
     "onkologie"
    ],
@@ -3878,87 +4065,13 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006782",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of Guillain-Barré syndrome in adults and children",
+   "indikation_en": "treatment of Guillain-Barré syndrome in adults and children",
    "hubs": [
     "ohne-hub"
    ],
    "satz": "Für Tanruprubart ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung des Guillain-Barré-Syndroms beantragt; die EMA prüft.",
    "suchbar": true,
    "studien": []
-  },
-  {
-   "stufe": "antrag",
-   "datum": "2025-12-25",
-   "name": "Anselamimab",
-   "wirkstoff": "Anselamimab",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "",
-   "kennzeichen": [
-    "Orphan Drug"
-   ],
-   "gutachten": "",
-   "nummer": "EMA-EMEA/H/C/006422",
-   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of adult patients with kappa light chain amyloidosis",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Für Anselamimab ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der Kappa-Leichtketten-Amyloidose bei erwachsenen Patienten eingereicht; die EMA prüft.",
-   "suchbar": true,
-   "studien": [
-    {
-     "pmid": "42212672",
-     "titel": "Efficacy and Safety of Anselamimab in Immunoglobulin Light Chain Amyloidosis: Results From the Randomized CARES Trials",
-     "datum": "2026-07",
-     "journal": "J Clin Oncol"
-    }
-   ]
-  },
-  {
-   "stufe": "antrag",
-   "datum": "2025-12-25",
-   "name": "Sintilimab",
-   "wirkstoff": "Sintilimab",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMA-EMEA/H/C/006743",
-   "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of non-squamous non-small cell lung cancer in adults",
-   "hubs": [
-    "onkologie"
-   ],
-   "satz": "Für Sintilimab ist die Zulassung zur Behandlung des nicht-plattenepithelial histologischen nicht-kleinzelligen Lungenkarzinoms bei Erwachsenen beantragt; die EMA prüft.",
-   "suchbar": true,
-   "studien": [
-    {
-     "pmid": "42736273",
-     "titel": "Sintilimab plus Bevacizumab biosimilar IBI305 and chemotherapy as a first-line treatment in advanced gastric or gastroesophageal junction adenocarcinoma (SBAGA): a single-arm, phase Ib/II study",
-     "datum": "2026-08",
-     "journal": "Nat Commun"
-    },
-    {
-     "pmid": "42252705",
-     "titel": "Final Analysis of Neoadjuvant Sintilimab Plus Chemotherapy in IB-IIIA Non-Small-Cell Lung Cancer: Phase 2 neoSCORE Trial",
-     "datum": "2026-09",
-     "journal": "Cancer Sci"
-    },
-    {
-     "pmid": "42225651",
-     "titel": "Sintilimab plus concurrent chemoradiotherapy for treatment of locally advanced small cell lung cancer (SINCE-01): a phase II clinical trial",
-     "datum": "2026-05",
-     "journal": "Signal Transduct Target Ther"
-    },
-    {
-     "pmid": "42206059",
-     "titel": "Sintilimab plus fruquintinib with or without radiotherapy for third-line treatment of colorectal cancer with liver metastases: study protocol for a randomized controlled, multicenter phase II trial",
-     "datum": "2026-01",
-     "journal": "Front Immunol"
-    }
-   ]
   },
   {
    "stufe": "antrag",
@@ -3972,7 +4085,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006292",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Indicated for the rapid conversion of paroxysmal supraventricular tachycardia (PSVT) episodes to sinus rhythm in adults.",
+   "indikation_en": "indicated for the rapid conversion of paroxysmal supraventricular tachycardia (PSVT) episodes to sinus rhythm in adults.",
    "hubs": [
     "kardio"
    ],
@@ -4020,7 +4133,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006383",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of tenosynovial giant cell tumour in adults and adolescents from 12 years of age",
+   "indikation_en": "treatment of tenosynovial giant cell tumour in adults and adolescents from 12 years of age",
    "hubs": [
     "onkologie"
    ],
@@ -4051,7 +4164,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006508",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of respiratory papillomatosis in adults",
+   "indikation_en": "treatment of respiratory papillomatosis in adults",
    "hubs": [
     "ohne-hub"
    ],
@@ -4118,7 +4231,7 @@
    "gutachten": "",
    "nummer": "EMA-EMEA/H/C/006515",
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
-   "indikation_en": "Treatment of primary sclerosing cholangitis (PSC) in adults.",
+   "indikation_en": "treatment of primary sclerosing cholangitis (PSC) in adults.",
    "hubs": [
     "ncd"
    ],
