@@ -1,18 +1,18 @@
 {
- "stand": "15.12.2026",
+ "stand": "16.12.2026",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
-  "zulassung": 41,
-  "gutachten": 26,
+  "zulassung": 42,
+  "gutachten": 25,
   "ohne_hub": 17,
   "bekanntmachungen_gelesen": 3,
   "diga_roh": 37,
   "diga_gezeigt": 5,
   "fda_roh": 36,
-  "fda_mit_label": 34,
-  "fda_ohne_label": 2,
-  "fda_mit_hub": 19,
+  "fda_mit_label": 35,
+  "fda_ohne_label": 1,
+  "fda_mit_hub": 20,
   "antrag_roh": 100,
   "antrag_generisch": 31,
   "antrag_gezeigt": 69,
@@ -445,24 +445,25 @@
    ]
   },
   {
-   "stufe": "fda-wartet",
+   "stufe": "fda",
    "datum": "2026-11-24",
    "name": "EKITNA",
    "wirkstoff": "BEZUCLASTINIB",
    "gebiet_mesh": "",
    "atc": "",
-   "inhaber": "COGENT BIOSCIENCES INC",
+   "inhaber": "COGENT",
    "kennzeichen": [
-    "NDA"
+    "NDA",
+    "Label Dec 14, 2026"
    ],
    "gutachten": "",
    "nummer": "FDA-NDA221283",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
-   "indikation_en": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5c4298b3-7bf5-41c9-b595-4c01c7e9252b",
+   "indikation_en": "EKITNA™, in combination with sunitinib, is indicated for the treatment of adult patients with advanced gastrointestinal stromal tumors (GIST) who have received prior treatment with imatinib. EKITNA is a kinase inhibitor indicated in combination with sunitinib for the treatment of adult patients with advanced gastrointestinal stromal tumors (GIST) who have received prior treatment with imatinib. ( 1 ) 2",
    "hubs": [
-    "ohne-hub"
+    "onkologie"
    ],
-   "satz": ""
+   "satz": "Die FDA hat Bezuclastinib (Ekitna) in Kombination mit Sunitinib zur Behandlung von Patienten mit fortgeschrittenem gastrointestinalem Stroma-Tumor nach vorheriger Imatinib-Therapie zugelassen."
   },
   {
    "stufe": "fda",
@@ -471,7 +472,7 @@
    "wirkstoff": "RIBITOL",
    "gebiet_mesh": "",
    "atc": "",
-   "inhaber": "ML BIO SOLUTIONS INC",
+   "inhaber": "ML BIO",
    "kennzeichen": [
     "NDA",
     "Label Nov 27, 2026"
@@ -885,6 +886,24 @@
     "onkologie"
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Zybrivo (Sintilimab) zur Behandlung des nicht-plattenepithelialen nicht-kleinzelligen Lungenkarzinoms bei Erwachsenen."
+  },
+  {
+   "stufe": "zulassung",
+   "datum": "2026-11-12",
+   "name": "Adcomfo",
+   "wirkstoff": "omalizumab",
+   "gebiet_mesh": "Asthma;Nasal Polyps;Urticaria",
+   "atc": "R03DX05",
+   "inhaber": "Advanz Pharma Limited",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMEA/H/C/006756",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcomfo",
+   "indikation_en": "Allergic asthma Adcomfo is indicated in adults, adolescents and children (6 to &lt;12 years of age). Adcomfo treatment should only be considered for patients with convincing IgE (immunoglobulin E) mediated asthma. Adults and adolescents (12 years of age and older) Adcomfo is indicated as add-on therapy to improve asthma control in patients with severe persistent allergic asthma who have a positive skin test or in vitro reactivity to a perennial aeroallergen and who have reduced lung function (FEV1 &lt;80%) as well as frequent daytime symptoms or night-time awakenings and who have had multiple documented severe asthma exacerbations despite daily high-dose inhaled corticosteroids, plus a long-acting inhaled beta2-agonist. Children (6 to &lt;12 years of age) Adcomfo is indicated as add-on therapy to improve asthma control in patients with severe persistent allergic asthma who have a positive skin test or in vitro reactivity to a perennial aeroallergen and frequent daytime symptoms or night-time awakenings and who have had multiple documented severe asthma exacerbations despite daily high-dose inhaled corticosteroids, plus a long-acting inhaled beta2-agonist. Chronic rhinosinusitis wit",
+   "hubs": [
+    "ncd"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Adcomfo (Omalizumab) zur Behandlung von Asthma, chronischer Rhinosinusitis mit Nasenpolypen und chronischer spontaner Urtikaria."
   },
   {
    "stufe": "fda",
@@ -1651,27 +1670,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-25",
-   "name": "ATEBRIOZ",
-   "wirkstoff": "ZILURGISERTIB FUMARATE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "MIRUM",
-   "kennzeichen": [
-    "NDA",
-    "Label Oct 12, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA221198",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f542e4b0-072a-42c6-80c9-5977054971e0",
-   "indikation_en": "ATEBRIOZ is indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ATEBRIOZ is an activin receptor-like kinase-2 (ALK2) inhibitor indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ( 1 ) 2.",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Die FDA hat Zilurgisertib-Fumarat (Atebrioz) zur Reduktion neuer heterotoper Ossifikationen bei Fibrodysplasia ossificans progressiva zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-25",
    "name": "JUVMO",
    "wirkstoff": "TAVAPADON",
    "gebiet_mesh": "",
@@ -1689,6 +1687,27 @@
     "longevity"
    ],
    "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-25",
+   "name": "ATEBRIOZ",
+   "wirkstoff": "ZILURGISERTIB FUMARATE",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "MIRUM",
+   "kennzeichen": [
+    "NDA",
+    "Label Oct 12, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA221198",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f542e4b0-072a-42c6-80c9-5977054971e0",
+   "indikation_en": "ATEBRIOZ is indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ATEBRIOZ is an activin receptor-like kinase-2 (ALK2) inhibitor indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ( 1 ) 2.",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Zilurgisertib-Fumarat (Atebrioz) zur Reduktion neuer heterotoper Ossifikationen bei Fibrodysplasia ossificans progressiva zugelassen."
   },
   {
    "stufe": "diga",
@@ -1714,27 +1733,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-23",
-   "name": "ONSWIK",
-   "wirkstoff": "INSULIN EFSITORA ALFA-GOBE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "ELI LILLY AND CO",
-   "kennzeichen": [
-    "BLA",
-    "Label Oct 01, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-BLA761408",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e02229e-262c-4e25-9240-9e9de4eb7c1d",
-   "indikation_en": "ONSWIK™ is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ONSWIK™ is a long-acting insulin analog indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) Limitations of Use: Not recommended for use in patients with type 1 diabetes mellitus due to increased risk of severe hypoglycemia ( 1 ) Limitations of Use ONSWIK is not recommended for use in patients with type 1 diabetes mellitus due to increased risk of severe hypoglycemia. [see Warnings and Precautions ( 5.2 )] . 2",
-   "hubs": [
-    "diabetes"
-   ],
-   "satz": "Die FDA hat Insulin Efsitora alfa-gobe (Onswik) zur Verbesserung der Glykämiekontrolle bei Typ-2-Diabetes zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-23",
    "name": "LYRFIGTU",
    "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
    "gebiet_mesh": "",
@@ -1752,6 +1750,27 @@
     "onkologie"
    ],
    "satz": "Die FDA hat Lirafugratinib (LYRFIGTU) zur Behandlung des vorbehandelten, nicht resektablen lokal fortgeschrittenen oder metastasierten Cholangiokarzinoms mit FGFR2-Fusion zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-23",
+   "name": "ONSWIK",
+   "wirkstoff": "INSULIN EFSITORA ALFA-GOBE",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "ELI LILLY AND CO",
+   "kennzeichen": [
+    "BLA",
+    "Label Oct 01, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-BLA761408",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e02229e-262c-4e25-9240-9e9de4eb7c1d",
+   "indikation_en": "ONSWIK™ is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ONSWIK™ is a long-acting insulin analog indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) Limitations of Use: Not recommended for use in patients with type 1 diabetes mellitus due to increased risk of severe hypoglycemia ( 1 ) Limitations of Use ONSWIK is not recommended for use in patients with type 1 diabetes mellitus due to increased risk of severe hypoglycemia. [see Warnings and Precautions ( 5.2 )] . 2",
+   "hubs": [
+    "diabetes"
+   ],
+   "satz": "Die FDA hat Insulin Efsitora alfa-gobe (Onswik) zur Verbesserung der Glykämiekontrolle bei Typ-2-Diabetes zugelassen."
   },
   {
    "stufe": "zulassung",
@@ -1900,24 +1919,6 @@
   {
    "stufe": "gutachten",
    "datum": "2026-09-17",
-   "name": "Adcomfo",
-   "wirkstoff": "omalizumab",
-   "gebiet_mesh": "Asthma;Nasal Polyps;Urticaria",
-   "atc": "R03DX05",
-   "inhaber": "Advanz Pharma Limited",
-   "kennzeichen": [],
-   "gutachten": "Positive",
-   "nummer": "EMEA/H/C/006756",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcomfo",
-   "indikation_en": "Treatment of asthma, chronic rhinosinusitis with nasal polyps (CRSwNP) and chronic spontaneous urticaria (CSU)",
-   "hubs": [
-    "ncd"
-   ],
-   "satz": "Der CHMP empfiehlt die Zulassung von Adcomfo (Omalizumab) zur Behandlung von Asthma, chronischer Rhinosinusitis mit Nasenpolypen und chronischer spontaner Urtikaria."
-  },
-  {
-   "stufe": "gutachten",
-   "datum": "2026-09-17",
    "name": "Lifyorli",
    "wirkstoff": "relacorilant",
    "gebiet_mesh": "Fallopian Tube Neoplasms;Peritoneal Neoplasms;Carcinoma, Ovarian Epithelial",
@@ -2005,27 +2006,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-11",
-   "name": "PIXCLARA",
-   "wirkstoff": "FLORETYROSINE F-18",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "TELIX",
-   "kennzeichen": [
-    "NDA",
-    "Label Oct 09, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA218592",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc78b128-3768-4448-b019-61574db05714",
-   "indikation_en": "PIXCLARA is indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. PIXCLARA is a radioactive diagnostic drug indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. ( 1 ) 2",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Die FDA hat Floretyrosin F-18 (Pixclara) zur PET-Bildgebung zur Differenzierung von rezidivierendem oder progredientem Gliom von therapieassoziierten Veränderungen zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-11",
    "name": "ISEMBYLD",
    "wirkstoff": "APITEGROMAB-MSTN",
    "gebiet_mesh": "",
@@ -2043,6 +2023,27 @@
     "ohne-hub"
    ],
    "satz": "Die FDA hat Apitegromab-MSTN (ISEMBYLD) zur Behandlung der spinalen Muskelatrophie bei Patienten ab zwei Jahren unter SMN2-gerichteter Therapie zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-11",
+   "name": "PIXCLARA",
+   "wirkstoff": "FLORETYROSINE F-18",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "TELIX",
+   "kennzeichen": [
+    "NDA",
+    "Label Oct 09, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA218592",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc78b128-3768-4448-b019-61574db05714",
+   "indikation_en": "PIXCLARA is indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. PIXCLARA is a radioactive diagnostic drug indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. ( 1 ) 2",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Floretyrosin F-18 (Pixclara) zur PET-Bildgebung zur Differenzierung von rezidivierendem oder progredientem Gliom von therapieassoziierten Veränderungen zugelassen."
   },
   {
    "stufe": "diga",
@@ -3024,7 +3025,7 @@
    "inhaber": "VIRIDIAN THERAPEUTICS INC",
    "kennzeichen": [
     "BLA",
-    "Label Jul 02, 2026"
+    "Label Dec 14, 2026"
    ],
    "gutachten": "",
    "nummer": "FDA-BLA761530",
@@ -3056,20 +3057,20 @@
   {
    "stufe": "zulassung",
    "datum": "2026-06-19",
-   "name": "Palbociclib Viatris",
-   "wirkstoff": "Palbociclib",
-   "gebiet_mesh": "Breast Neoplasms",
-   "atc": "L01EF01",
-   "inhaber": "Viatris Limited",
+   "name": "Rexatilux",
+   "wirkstoff": "ranibizumab",
+   "gebiet_mesh": "Wet Macular Degeneration",
+   "atc": "S01LA04",
+   "inhaber": "Intas Third Party Sales 2005 S.L.",
    "kennzeichen": [],
    "gutachten": "",
-   "nummer": "EMEA/H/C/006624",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/palbociclib-viatris",
-   "indikation_en": "Palbociclib Viatris is indicated for the treatment of hormone receptor (HR)‑positive, human epidermal growth factor receptor 2 (HER2)‑negative locally advanced or metastatic breast cancer. in combination with an aromatase inhibitor; in combination with fulvestrant in women who have received prior endocrine therapy (see section&nbsp;5.1). In pre‑ or perimenopausal women, the endocrine therapy should be combined with a luteinizing hormone‑releasing hormone (LHRH) agonist.",
+   "nummer": "EMEA/H/C/006634",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux",
+   "indikation_en": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
    "hubs": [
-    "onkologie"
+    "longevity"
    ],
-   "satz": "Palbociclib Viatris (Palbociclib) ist zur Behandlung von Hormonrezeptor-positivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom in Kombination mit einem Aromatasehemmer oder Fulvestrant indiziert."
+   "satz": "Rexatilux (Ranibizumab) ist zur Behandlung der feuchten altersbedingten Makuladegeneration, der diabetischen Makulaödem-bedingten Sehbehinderung, der proliferativen diabetischen Retinopathie, der durch Netzhautvenenokklusion bedingten Makulaödem-Sehbehinderung und der choroidalen Neovaskularisation indiziert."
   },
   {
    "stufe": "zulassung",
@@ -3092,20 +3093,20 @@
   {
    "stufe": "zulassung",
    "datum": "2026-06-19",
-   "name": "Rexatilux",
-   "wirkstoff": "ranibizumab",
-   "gebiet_mesh": "Wet Macular Degeneration",
-   "atc": "S01LA04",
-   "inhaber": "Intas Third Party Sales 2005 S.L.",
+   "name": "Palbociclib Viatris",
+   "wirkstoff": "Palbociclib",
+   "gebiet_mesh": "Breast Neoplasms",
+   "atc": "L01EF01",
+   "inhaber": "Viatris Limited",
    "kennzeichen": [],
    "gutachten": "",
-   "nummer": "EMEA/H/C/006634",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux",
-   "indikation_en": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
+   "nummer": "EMEA/H/C/006624",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/palbociclib-viatris",
+   "indikation_en": "Palbociclib Viatris is indicated for the treatment of hormone receptor (HR)‑positive, human epidermal growth factor receptor 2 (HER2)‑negative locally advanced or metastatic breast cancer. in combination with an aromatase inhibitor; in combination with fulvestrant in women who have received prior endocrine therapy (see section&nbsp;5.1). In pre‑ or perimenopausal women, the endocrine therapy should be combined with a luteinizing hormone‑releasing hormone (LHRH) agonist.",
    "hubs": [
-    "longevity"
+    "onkologie"
    ],
-   "satz": "Rexatilux (Ranibizumab) ist zur Behandlung der feuchten altersbedingten Makuladegeneration, der diabetischen Makulaödem-bedingten Sehbehinderung, der proliferativen diabetischen Retinopathie, der durch Netzhautvenenokklusion bedingten Makulaödem-Sehbehinderung und der choroidalen Neovaskularisation indiziert."
+   "satz": "Palbociclib Viatris (Palbociclib) ist zur Behandlung von Hormonrezeptor-positivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom in Kombination mit einem Aromatasehemmer oder Fulvestrant indiziert."
   },
   {
    "stufe": "antrag",
