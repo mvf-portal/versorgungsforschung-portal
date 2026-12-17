@@ -1,11 +1,11 @@
 {
- "stand": "16.12.2026",
+ "stand": "17.12.2026",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
-  "zulassung": 42,
-  "gutachten": 25,
-  "ohne_hub": 17,
+  "zulassung": 37,
+  "gutachten": 26,
+  "ohne_hub": 16,
   "bekanntmachungen_gelesen": 3,
   "diga_roh": 37,
   "diga_gezeigt": 5,
@@ -125,7 +125,7 @@
    "wirkstoff": "bevacizumab",
    "gebiet_mesh": "Colorectal Neoplasms;Breast Neoplasms;Carcinoma, Non-Small-Cell Lung;Carcinoma, Renal Cell;Ovarian Neoplasms;Fallopian Tube Neoplasms;Peritoneal Neoplasms;Uterine Cervical Neoplasms",
    "atc": "L01FG01",
-   "inhaber": "CuraTeQ Biologics s.r.o",
+   "inhaber": "CuraTeQ Biologics (Malta) Limited",
    "kennzeichen": [],
    "gutachten": "Positive",
    "nummer": "EMEA/H/C/005995",
@@ -886,24 +886,6 @@
     "onkologie"
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Zybrivo (Sintilimab) zur Behandlung des nicht-plattenepithelialen nicht-kleinzelligen Lungenkarzinoms bei Erwachsenen."
-  },
-  {
-   "stufe": "zulassung",
-   "datum": "2026-11-12",
-   "name": "Adcomfo",
-   "wirkstoff": "omalizumab",
-   "gebiet_mesh": "Asthma;Nasal Polyps;Urticaria",
-   "atc": "R03DX05",
-   "inhaber": "Advanz Pharma Limited",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMEA/H/C/006756",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcomfo",
-   "indikation_en": "Allergic asthma Adcomfo is indicated in adults, adolescents and children (6 to &lt;12 years of age). Adcomfo treatment should only be considered for patients with convincing IgE (immunoglobulin E) mediated asthma. Adults and adolescents (12 years of age and older) Adcomfo is indicated as add-on therapy to improve asthma control in patients with severe persistent allergic asthma who have a positive skin test or in vitro reactivity to a perennial aeroallergen and who have reduced lung function (FEV1 &lt;80%) as well as frequent daytime symptoms or night-time awakenings and who have had multiple documented severe asthma exacerbations despite daily high-dose inhaled corticosteroids, plus a long-acting inhaled beta2-agonist. Children (6 to &lt;12 years of age) Adcomfo is indicated as add-on therapy to improve asthma control in patients with severe persistent allergic asthma who have a positive skin test or in vitro reactivity to a perennial aeroallergen and frequent daytime symptoms or night-time awakenings and who have had multiple documented severe asthma exacerbations despite daily high-dose inhaled corticosteroids, plus a long-acting inhaled beta2-agonist. Chronic rhinosinusitis wit",
-   "hubs": [
-    "ncd"
-   ],
-   "satz": "Der CHMP empfiehlt die Zulassung von Adcomfo (Omalizumab) zur Behandlung von Asthma, chronischer Rhinosinusitis mit Nasenpolypen und chronischer spontaner Urtikaria."
   },
   {
    "stufe": "fda",
@@ -1670,27 +1652,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-25",
-   "name": "JUVMO",
-   "wirkstoff": "TAVAPADON",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "ABBVIE",
-   "kennzeichen": [
-    "NDA",
-    "Label Oct 28, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220415",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ae6df6e-6ca0-420f-bec9-effa7acdd085",
-   "indikation_en": "JUVMO is indicated for the treatment of Parkinson’s disease (PD) in adults. JUVMO is a non-ergot dopamine agonist indicated for the treatment of Parkinson’s disease in adults. ( 1 ) 2",
-   "hubs": [
-    "longevity"
-   ],
-   "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-25",
    "name": "ATEBRIOZ",
    "wirkstoff": "ZILURGISERTIB FUMARATE",
    "gebiet_mesh": "",
@@ -1708,6 +1669,27 @@
     "ohne-hub"
    ],
    "satz": "Die FDA hat Zilurgisertib-Fumarat (Atebrioz) zur Reduktion neuer heterotoper Ossifikationen bei Fibrodysplasia ossificans progressiva zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-25",
+   "name": "JUVMO",
+   "wirkstoff": "TAVAPADON",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "ABBVIE",
+   "kennzeichen": [
+    "NDA",
+    "Label Oct 28, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220415",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ae6df6e-6ca0-420f-bec9-effa7acdd085",
+   "indikation_en": "JUVMO is indicated for the treatment of Parkinson’s disease (PD) in adults. JUVMO is a non-ergot dopamine agonist indicated for the treatment of Parkinson’s disease in adults. ( 1 ) 2",
+   "hubs": [
+    "longevity"
+   ],
+   "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen."
   },
   {
    "stufe": "diga",
@@ -1733,27 +1715,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-23",
-   "name": "LYRFIGTU",
-   "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "ELEVAR",
-   "kennzeichen": [
-    "NDA",
-    "Label Dec 10, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220425",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c68ab3d3-c6ef-4a73-8021-d80aa1be22a9",
-   "indikation_en": "LYRFIGTU is indicated for the treatment of adults with previously treated, unresectable, locally advanced or metastatic cholangiocarcinoma harboring a fibroblast growth factor receptor 2 (FGFR2) fusion or other rearrangement [see Dosage and Administration (2.1) ]. LYRFIGTU is a kinase inhibitor indicated for the treatment of adults with previously treated, unresectable, locally advanced or metastatic cholangiocarcinoma harboring a FGFR2 fusion or other rearrangement. ( 1 , 2.1 ) 2",
-   "hubs": [
-    "onkologie"
-   ],
-   "satz": "Die FDA hat Lirafugratinib (LYRFIGTU) zur Behandlung des vorbehandelten, nicht resektablen lokal fortgeschrittenen oder metastasierten Cholangiokarzinoms mit FGFR2-Fusion zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-23",
    "name": "ONSWIK",
    "wirkstoff": "INSULIN EFSITORA ALFA-GOBE",
    "gebiet_mesh": "",
@@ -1771,6 +1732,27 @@
     "diabetes"
    ],
    "satz": "Die FDA hat Insulin Efsitora alfa-gobe (Onswik) zur Verbesserung der Glykämiekontrolle bei Typ-2-Diabetes zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-23",
+   "name": "LYRFIGTU",
+   "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "ELEVAR",
+   "kennzeichen": [
+    "NDA",
+    "Label Dec 10, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220425",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c68ab3d3-c6ef-4a73-8021-d80aa1be22a9",
+   "indikation_en": "LYRFIGTU is indicated for the treatment of adults with previously treated, unresectable, locally advanced or metastatic cholangiocarcinoma harboring a fibroblast growth factor receptor 2 (FGFR2) fusion or other rearrangement [see Dosage and Administration (2.1) ]. LYRFIGTU is a kinase inhibitor indicated for the treatment of adults with previously treated, unresectable, locally advanced or metastatic cholangiocarcinoma harboring a FGFR2 fusion or other rearrangement. ( 1 , 2.1 ) 2",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Die FDA hat Lirafugratinib (LYRFIGTU) zur Behandlung des vorbehandelten, nicht resektablen lokal fortgeschrittenen oder metastasierten Cholangiokarzinoms mit FGFR2-Fusion zugelassen."
   },
   {
    "stufe": "zulassung",
@@ -1919,6 +1901,24 @@
   {
    "stufe": "gutachten",
    "datum": "2026-09-17",
+   "name": "Adcomfo",
+   "wirkstoff": "omalizumab",
+   "gebiet_mesh": "Asthma;Nasal Polyps;Urticaria",
+   "atc": "R03DX05",
+   "inhaber": "Advanz Pharma Limited",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMEA/H/C/006756",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adcomfo",
+   "indikation_en": "Allergic asthma Adcomfo is indicated in adults, adolescents and children (6 to &lt;12 years of age). Adcomfo treatment should only be considered for patients with convincing IgE (immunoglobulin E) mediated asthma. Adults and adolescents (12 years of age and older) Adcomfo is indicated as add-on therapy to improve asthma control in patients with severe persistent allergic asthma who have a positive skin test or in vitro reactivity to a perennial aeroallergen and who have reduced lung function (FEV1 &lt;80%) as well as frequent daytime symptoms or night-time awakenings and who have had multiple documented severe asthma exacerbations despite daily high-dose inhaled corticosteroids, plus a long-acting inhaled beta2-agonist. Children (6 to &lt;12 years of age) Adcomfo is indicated as add-on therapy to improve asthma control in patients with severe persistent allergic asthma who have a positive skin test or in vitro reactivity to a perennial aeroallergen and frequent daytime symptoms or night-time awakenings and who have had multiple documented severe asthma exacerbations despite daily high-dose inhaled corticosteroids, plus a long-acting inhaled beta2-agonist. Chronic rhinosinusitis wit",
+   "hubs": [
+    "ncd"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Adcomfo (Omalizumab) zur Behandlung von Asthma, chronischer Rhinosinusitis mit Nasenpolypen und chronischer spontaner Urtikaria."
+  },
+  {
+   "stufe": "gutachten",
+   "datum": "2026-09-17",
    "name": "Lifyorli",
    "wirkstoff": "relacorilant",
    "gebiet_mesh": "Fallopian Tube Neoplasms;Peritoneal Neoplasms;Carcinoma, Ovarian Epithelial",
@@ -2006,27 +2006,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-11",
-   "name": "ISEMBYLD",
-   "wirkstoff": "APITEGROMAB-MSTN",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "SCHOLAR ROCK INC",
-   "kennzeichen": [
-    "BLA",
-    "Label Sep 17, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-BLA761463",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1cd8ab8-8a10-48ed-9806-75a44f22b963",
-   "indikation_en": "ISEMBYLD is indicated for the treatment of spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently receiving a survival motor neuron 2 (SMN2)-targeted treatment. ISEMBYLD is a recombinant monoclonal antibody targeting proforms of myostatin, indicated for the treatment of spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently receiving a survival motor neuron 2 (SMN2)-targeted treatment. ( 1 ) 2",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Die FDA hat Apitegromab-MSTN (ISEMBYLD) zur Behandlung der spinalen Muskelatrophie bei Patienten ab zwei Jahren unter SMN2-gerichteter Therapie zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-11",
    "name": "PIXCLARA",
    "wirkstoff": "FLORETYROSINE F-18",
    "gebiet_mesh": "",
@@ -2044,6 +2023,27 @@
     "ohne-hub"
    ],
    "satz": "Die FDA hat Floretyrosin F-18 (Pixclara) zur PET-Bildgebung zur Differenzierung von rezidivierendem oder progredientem Gliom von therapieassoziierten Veränderungen zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-11",
+   "name": "ISEMBYLD",
+   "wirkstoff": "APITEGROMAB-MSTN",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "SCHOLAR ROCK INC",
+   "kennzeichen": [
+    "BLA",
+    "Label Sep 17, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-BLA761463",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1cd8ab8-8a10-48ed-9806-75a44f22b963",
+   "indikation_en": "ISEMBYLD is indicated for the treatment of spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently receiving a survival motor neuron 2 (SMN2)-targeted treatment. ISEMBYLD is a recombinant monoclonal antibody targeting proforms of myostatin, indicated for the treatment of spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently receiving a survival motor neuron 2 (SMN2)-targeted treatment. ( 1 ) 2",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Apitegromab-MSTN (ISEMBYLD) zur Behandlung der spinalen Muskelatrophie bei Patienten ab zwei Jahren unter SMN2-gerichteter Therapie zugelassen."
   },
   {
    "stufe": "diga",
@@ -3053,60 +3053,6 @@
     "diabetes"
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Onswik (Insulin efsitora alfa) zur Behandlung des Diabetes mellitus Typ 2."
-  },
-  {
-   "stufe": "zulassung",
-   "datum": "2026-06-19",
-   "name": "Rexatilux",
-   "wirkstoff": "ranibizumab",
-   "gebiet_mesh": "Wet Macular Degeneration",
-   "atc": "S01LA04",
-   "inhaber": "Intas Third Party Sales 2005 S.L.",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMEA/H/C/006634",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rexatilux",
-   "indikation_en": "Rexatilux is indicated in adults for: - The treatment of neovascular (wet) age-related macular degeneration (AMD) - The treatment of visual impairment due to diabetic macular oedema (DME) - The treatment of proliferative diabetic retinopathy (PDR) - The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) - The treatment of visual impairment due to choroidal neovascularisation (CNV).",
-   "hubs": [
-    "longevity"
-   ],
-   "satz": "Rexatilux (Ranibizumab) ist zur Behandlung der feuchten altersbedingten Makuladegeneration, der diabetischen Makulaödem-bedingten Sehbehinderung, der proliferativen diabetischen Retinopathie, der durch Netzhautvenenokklusion bedingten Makulaödem-Sehbehinderung und der choroidalen Neovaskularisation indiziert."
-  },
-  {
-   "stufe": "zulassung",
-   "datum": "2026-06-19",
-   "name": "Cenrifki",
-   "wirkstoff": "tolebrutinib",
-   "gebiet_mesh": "Multiple Sclerosis, Chronic Progressive",
-   "atc": "L04AA62",
-   "inhaber": "Sanofi Winthrop Industrie",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMEA/H/C/006386",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cenrifki",
-   "indikation_en": "Cenrifki is indicated for the treatment of adult patients with secondary progressive multiple sclerosis (SPMS) without relapses in the last 2 years.",
-   "hubs": [
-    "ncd"
-   ],
-   "satz": "Cenrifki (Tolebrutinib) ist zur Behandlung der sekundär progredienten Multiplen Sklerose ohne Schübe in den letzten 2 Jahren zugelassen."
-  },
-  {
-   "stufe": "zulassung",
-   "datum": "2026-06-19",
-   "name": "Palbociclib Viatris",
-   "wirkstoff": "Palbociclib",
-   "gebiet_mesh": "Breast Neoplasms",
-   "atc": "L01EF01",
-   "inhaber": "Viatris Limited",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMEA/H/C/006624",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/palbociclib-viatris",
-   "indikation_en": "Palbociclib Viatris is indicated for the treatment of hormone receptor (HR)‑positive, human epidermal growth factor receptor 2 (HER2)‑negative locally advanced or metastatic breast cancer. in combination with an aromatase inhibitor; in combination with fulvestrant in women who have received prior endocrine therapy (see section&nbsp;5.1). In pre‑ or perimenopausal women, the endocrine therapy should be combined with a luteinizing hormone‑releasing hormone (LHRH) agonist.",
-   "hubs": [
-    "onkologie"
-   ],
-   "satz": "Palbociclib Viatris (Palbociclib) ist zur Behandlung von Hormonrezeptor-positivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom in Kombination mit einem Aromatasehemmer oder Fulvestrant indiziert."
   },
   {
    "stufe": "antrag",
