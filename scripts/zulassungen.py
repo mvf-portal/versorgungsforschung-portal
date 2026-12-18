@@ -98,6 +98,11 @@ import fda_quelle  # noqa: E402
 import zulassungen_themen as themen  # noqa: E402
 
 ZIEL = WURZEL / "zulassungen.json"
+# Der Ordner, in den die Workflows hub-scripts holen.
+SKRIPTE = pathlib.Path(__file__).resolve().parent
+# Der Zwischenspeicher der MVF-Bezuege. Liegt im Repo und
+# wird vom Workflow mitcommittet, wie studien-archiv.json.
+MVF_BEZUG = WURZEL / "zulassungen-mvf-bezug.json"
 SEITE = WURZEL / "zulassungen.html"
 
 BLOCK_START = "// === ZULASSUNGEN-BLOCK-START (taeglich von GitHub Actions ersetzt) ==="
@@ -737,7 +742,7 @@ def block(eintraege: list[dict], stand: str) -> str:
             zeilen.append(
                 "    {stufe:%s, datum:%s, name:%s, wirkstoff:%s, satz:%s, "
                 "gebiet_mesh:%s, atc:%s, inhaber:%s, kennzeichen:%s, url:%s, "
-                "studien:%s, usa:%s, usa_name:%s, nummer:%s}," %
+                "studien:%s, usa:%s, usa_name:%s, nummer:%s, verfahren:%s, mvf:%s}," %
                 (js(e["stufe"]), js(e["datum"]), js(e["name"]), js(e["wirkstoff"]),
                  js(e["satz"]), js(e["gebiet_mesh"]), js(e["atc"]), js(e["inhaber"]),
                  json.dumps(e["kennzeichen"], ensure_ascii=False), js(e["url"]),
@@ -750,7 +755,16 @@ def block(eintraege: list[dict], stand: str) -> str:
                  # EINE Adresse (das Verzeichnis), ueber die Adresse
                  # entdoppelt wurden aus fuenf Eintraegen stillschweigend
                  # einer.
-                 js(e["nummer"])))
+                 js(e["nummer"]),
+                 # Der Stand des G-BA-Verfahrens, wenn es einen gibt.
+                 # Ruht die Verknuepfung, steht hier null und die Seite
+                 # zeigt nichts davon. Siehe zulassungen_verfahren.py.
+                 json.dumps(e.get("verfahren"), ensure_ascii=False),
+                 # Beitraege aus dem MVF-Archiv zu diesem Mittel. Das
+                 # Feld `stufe` darin sagt, worauf der Treffer beruht:
+                 # das Mittel selbst, sein Wirkstoff oder nur sein
+                 # Krankheitsbild. Siehe hub-scripts/mvf_bezug.py.
+                 json.dumps(e.get("mvf"), ensure_ascii=False)))
         zeilen.append("  ]},")
     zeilen += ["];", BLOCK_ENDE]
     return "\n".join(zeilen)
@@ -818,6 +832,18 @@ def main() -> int:
           f"{diga_zahlen['diga_roh']} Eintraege, davon {diga_zahlen['diga_gezeigt']} "
           "im Fenster und berichtenswert.")
 
+    # Der Stand der Nutzenbewertung, aus dem AMNOG-Radar. Gemessen am
+    # 18.12.2026: 98 Prozent der G-BA-Verfahren haben eine EU-Zulassung,
+    # und zwischen Zulassung und Verfahrensbeginn liegen im Median 54
+    # Tage. Das Fenster deckt also genau den Anlauf ab.
+    #
+    # **Das ruht, bis amnog.m-vf.de steht.** Scheitert der Abruf, bleibt
+    # jeder Eintrag ohne das Feld und die Seite zeigt nichts davon. Das
+    # ist kein Ausfall und bekommt deshalb keine Warnung: Eine Warnung,
+    # die taeglich erscheint und nichts bedeutet, bringt die Redaktion
+    # dazu, auch die echten wegzuwischen.
+    verfahren_zahlen = {}
+
     # Vierte Stufe: FDA. Eigene Quelle, eigenes Modul - und zwei Klassen,
     # siehe fda_sammeln().
     print("\nHole die FDA-Erstzulassungen (openFDA + DailyMed) ...")
@@ -844,6 +870,63 @@ def main() -> int:
           f"(keine Nachricht); {antrag_zahlen['antrag_gezeigt']} gezeigt, "
           f"{antrag_zahlen['antrag_gezeigt'] - antrag_zahlen.get('antrag_ohne_hub', 0)}"
           " einem Hub zugeordnet.")
+
+    # Der Stand der Nutzenbewertung wird zuletzt angehaengt, nachdem
+    # alle Stufen beisammen sind. So steht der Abruf an einer Stelle
+    # und nicht in jeder Stufe.
+    try:
+        import zulassungen_verfahren
+        verfahren_zahlen = zulassungen_verfahren.anreichern(
+            eintraege, warnungen)
+        if verfahren_zahlen.get("verfahren_quelle") == "ruht":
+            print()
+            print("Nutzenbewertung: Verknuepfung ruht "
+                  "(amnog.m-vf.de noch nicht erreichbar "
+                  "oder aktiv=false).")
+        else:
+            print()
+            print(f"Nutzenbewertung aus dem AMNOG-Radar, Stand "
+                  f"{verfahren_zahlen['verfahren_quelle']}: "
+                  f"{verfahren_zahlen['verfahren_zugeordnet']} von "
+                  f"{len(eintraege)} Eintraegen haben ein Verfahren.")
+        zahlen.update(verfahren_zahlen)
+    except Exception as fehler:          # noqa: BLE001
+        # Kein ausfaelle.append: Die Verknuepfung ist Zugabe. Faellt
+        # sie aus, ist die Rubrik vollstaendig, nur ohne den Zusatz.
+        # Ein harter Ausfall hier wuerde eine Seite gefaehrden, die
+        # steht.
+        warnungen.append(f"Nutzenbewertung nicht verknuepft: {fehler}")
+        print(f"  Nutzenbewertung nicht verknuepft: {fehler}")
+
+    # Beitraege aus dem MVF-Archiv zu jedem Mittel. Ueber einen
+    # Zwischenspeicher, weil ein Eintrag 2,07 Sekunden und bis zu
+    # drei Abrufe kostet: Die 157 Eintraege waeren sonst 5,4 Minuten
+    # und 471 Abrufe an den eigenen Server, jede Nacht, fuer ein
+    # Ergebnis, das sich nicht aendert.
+    #
+    # **Der Deckel ist Absicht.** Ein Lauf schlaegt hoechstens 40
+    # neue nach, der Rest folgt in den naechsten Naechten. Lieber
+    # ein Radar, das sich ueber eine Woche fuellt, als ein Lauf, der
+    # in die Zeitgrenze laeuft.
+    try:
+        import sys as _sys
+        _gem = HIER / "gemeinsam"
+        if _gem.is_dir() and str(_gem) not in _sys.path:
+            _sys.path.insert(0, str(_gem))
+        import mvf_bezug
+        mvf_zahlen = mvf_bezug.alle(
+            eintraege, MVF_BEZUG, heute.strftime("%d.%m.%Y"))
+        print()
+        print(f"MVF-Bezug: {mvf_zahlen['mvf_mit_bezug']} von "
+              f"{len(eintraege)} Eintraegen haben Beitraege, "
+              f"{mvf_zahlen['mvf_neu']} neu nachgeschlagen, "
+              f"{mvf_zahlen['mvf_offen']} noch offen.")
+        zahlen.update(mvf_zahlen)
+    except Exception as fehler:          # noqa: BLE001
+        # Kein ausfaelle.append: Der Bezug ist Zugabe. Faellt er aus,
+        # ist die Rubrik vollstaendig, nur ohne die Beitraege.
+        warnungen.append(f"MVF-Bezug nicht geholt: {fehler}")
+        print(f"  MVF-Bezug nicht geholt: {fehler}")
 
     zul = [e for e in eintraege if e["stufe"] == "zulassung"]
     gut = [e for e in eintraege if e["stufe"] == "gutachten"]
