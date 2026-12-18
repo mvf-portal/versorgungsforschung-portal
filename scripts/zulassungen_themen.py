@@ -160,6 +160,24 @@ REGELN = {
         r"heterotopic ossification", r"hunter syndrome",
         r"fibrodysplasia ossificans",
     ]),
+    # Peter am 18.12.2026: "Schlaf hub soll auch im zulassungsradar
+    # erscheinen". Gemessen an 2.616 MeSH-Nennungen der EMA-Tabelle,
+    # Generika ausgenommen: 21 Nennungen ueber sechs Begriffe. Das ist
+    # eine duenne Rubrik, etwa wie Adipositas. Der Hub selbst ist am
+    # 18.12.2026 noch nicht gebaut, Messung in
+    # portal-vorlage/kandidaten/schlaf_ergebnis.md.
+    #
+    # ⚠ DER SLUG IST EINE ANNAHME. Er MUSS dem SLUG in der
+    # portal.json des Hubs entsprechen, sobald die angelegt ist, sonst
+    # findet die Hinweiskarte ihr Gebiet nicht. Beim Bau nachsehen.
+    "schlaf": ("Schlafmedizin", [
+        r"\bsleep", r"insomnia", r"narcoleps", r"somnolence",
+        r"sleepiness", r"restless legs", r"parasomnia", r"cataplexy",
+        r"hypersomn", r"circadian rhythm",
+        # ⚠ "apnea" allein NICHT. Die beiden Treffer dafuer sind
+        # Coffeincitrat gegen Fruehgeborenenapnoe (Gencebok, Peyona),
+        # also Neonatologie. "sleep apnea" faengt "\bsleep" bereits.
+    ]),
 }
 
 # ------------------------------------------------- britisch oder amerikanisch
