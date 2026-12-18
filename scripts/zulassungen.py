@@ -959,6 +959,23 @@ def main() -> int:
     }, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"\n{ZIEL.name} geschrieben ({len(eintraege)} Eintraege).")
 
+    # Das Archiv. Eigenes Modul und eigenes try: Das Radar fuehrt nur
+    # FENSTER_TAGE, und was herausfaellt, waere ohne Archiv fuer immer
+    # weg. Ein Fehler beim Fortschreiben darf aber den Radar nicht
+    # mitnehmen, denn die Seite ist das Dringende, das Gedaechtnis das
+    # Geduldige.
+    try:
+        import zulassungen_archiv
+        arch = zulassungen_archiv.schreiben(
+            {"eintraege": eintraege}, heute.strftime("%d.%m.%Y"))
+        az = arch["zahlen"]
+        print(f"zulassungen-archiv.json: {az['eintraege']} Eintraege, "
+              f"{az['neu_in_diesem_lauf']} neu, "
+              f"{az['geaendert_in_diesem_lauf']} geaendert.")
+    except Exception as fehler:          # noqa: BLE001
+        ausfaelle.append(f"Archiv nicht fortgeschrieben: {fehler}")
+        print(f"  AUSFALL Archiv nicht fortgeschrieben: {fehler}")
+
     if seite_schreiben(eintraege, heute.strftime("%d.%m.%Y"), warnungen):
         print(f"{SEITE.name}: Block ersetzt.")
     else:
