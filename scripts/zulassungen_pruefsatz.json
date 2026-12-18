@@ -1,6 +1,6 @@
 {
- "zweck": "Pruefsatz fuer zulassungen_themen.hubs_fuer_text(). Jeder Eintrag traegt den Indikationsabschnitt eines FDA-Beipackzettels und das von Hand gesetzte Soll. 'herkunft' unterscheidet den Arbeitssatz (an ihm sind die Regeln entstanden) vom zurueckgehaltenen Satz (aelteres Fenster, bei der Regelarbeit nicht vorgelegen).",
- "gemessen_am": "2026-10-22",
+ "zweck": "Pruefsatz fuer zulassungen_themen.hubs_fuer_text(). Jeder Eintrag traegt den Indikationsabschnitt eines FDA-Beipackzettels und das von Hand gesetzte Soll. 'herkunft' unterscheidet den Arbeitssatz (an ihm sind die Regeln entstanden) vom zurueckgehaltenen Satz (aelteres Fenster, bei der Regelarbeit nicht vorgelegen). Am 18.12.2026 wurde das Soll von sieben Faellen nachgezogen, weil die Hubs auge, muskel, neuro und genom bis dahin in REGELN fehlten. Jeder trägt die Begründung in 'nachgezogen_warum'. Die übrigen 47 blieben unberührt.",
+ "gemessen_am": "2026-10-22, Soll teilweise nachgezogen am 2026-12-18",
  "quelle": "DailyMed (National Library of Medicine), SPL-Volltext",
  "faelle": [
   {
@@ -16,8 +16,13 @@
    "wirkstoff": "",
    "datum": "",
    "text": "ATEBRIOZ is indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ATEBRIOZ is an activin receptor-like kinase-2 (ALK2) inhibitor indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ( 1 ) 2.",
-   "soll": [],
-   "herkunft": "arbeitssatz"
+   "soll": [
+    "genom",
+    "muskel"
+   ],
+   "herkunft": "arbeitssatz",
+   "nachgezogen_am": "2026-12-18",
+   "nachgezogen_warum": "Fibrodysplasia ossificans progressiva: Erbkrankheit (ACVR1) mit Knochenneubildung im Weichgewebe. Vorher kein Hub, weil es die Hubs auge, muskel, neuro und genom in REGELN noch nicht gab."
   },
   {
    "name": "BAXFENDY",
@@ -74,8 +79,14 @@
    "wirkstoff": "",
    "datum": "",
    "text": "ISEMBYLD is indicated for the treatment of spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently receiving a survival motor neuron 2 (SMN2)-targeted treatment. ISEMBYLD is a recombinant monoclonal antibody targeting proforms of myostatin, indicated for the treatment of spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently receiving a survival motor neuron 2 (SMN2)-targeted treatment. ( 1 ) 2",
-   "soll": [],
-   "herkunft": "arbeitssatz"
+   "soll": [
+    "genom",
+    "muskel",
+    "neuro"
+   ],
+   "herkunft": "arbeitssatz",
+   "nachgezogen_am": "2026-12-18",
+   "nachgezogen_warum": "spinale Muskelatrophie: Erbkrankheit (SMN1), Muskelschwund, Untergang der Motoneurone. Vorher kein Hub, weil es die Hubs auge, muskel, neuro und genom in REGELN noch nicht gab."
   },
   {
    "name": "JIDEYTRO",
@@ -93,9 +104,12 @@
    "datum": "",
    "text": "JUVMO is indicated for the treatment of Parkinson’s disease (PD) in adults. JUVMO is a non-ergot dopamine agonist indicated for the treatment of Parkinson’s disease in adults. ( 1 ) 2",
    "soll": [
-    "longevity"
+    "longevity",
+    "neuro"
    ],
-   "herkunft": "arbeitssatz"
+   "herkunft": "arbeitssatz",
+   "nachgezogen_am": "2026-12-18",
+   "nachgezogen_warum": "Parkinson. longevity stand schon da, neuro kam hinzu. Vorher ['longevity'], weil es die Hubs auge, muskel, neuro und genom in REGELN noch nicht gab."
   },
   {
    "name": "LIPFENDRA",
@@ -120,8 +134,12 @@
    "wirkstoff": "",
    "datum": "",
    "text": "LUMVOA is indicated for the treatment of thyroid eye disease regardless of thyroid eye disease activity or duration. LUMVOA is an insulin-like growth factor-1 receptor inhibitor indicated for the treatment of thyroid eye disease regardless of thyroid eye disease activity or duration. ( 1 ) 2",
-   "soll": [],
-   "herkunft": "arbeitssatz"
+   "soll": [
+    "auge"
+   ],
+   "herkunft": "arbeitssatz",
+   "nachgezogen_am": "2026-12-18",
+   "nachgezogen_warum": "endokrine Orbitopathie bei Schilddruesenerkrankung, behandelt wird das Auge. Vorher kein Hub, weil es die Hubs auge, muskel, neuro und genom in REGELN noch nicht gab."
   },
   {
    "name": "MIMRYLO",
@@ -148,8 +166,13 @@
    "wirkstoff": "",
    "datum": "",
    "text": "PASATRU is indicated to reduce formation of new heterotopic ossification (HO) lesions and clinician-assessed flare-ups in adults with fibrodysplasia ossificans progressiva (FOP). PASATRU is an activin signaling inhibitor indicated to reduce formation of new heterotopic ossification (HO) lesions and clinician-assessed flare-ups in adults with fibrodysplasia ossificans progressiva (FOP). ( 1 ) 2",
-   "soll": [],
-   "herkunft": "arbeitssatz"
+   "soll": [
+    "genom",
+    "muskel"
+   ],
+   "herkunft": "arbeitssatz",
+   "nachgezogen_am": "2026-12-18",
+   "nachgezogen_warum": "Fibrodysplasia ossificans progressiva, wie ATEBRIOZ. Vorher kein Hub, weil es die Hubs auge, muskel, neuro und genom in REGELN noch nicht gab."
   },
   {
    "name": "PIXCLARA",
@@ -250,8 +273,12 @@
    "wirkstoff": "TIVIDENOFUSP ALFA-EKNM",
    "datum": "2026-03-24",
    "text": "AVLAYAH is indicated for the treatment of neurologic manifestations of Hunter syndrome (Mucopolysaccharidosis type II, MPS II) when initiated in presymptomatic or symptomatic pediatric patients weighing at least 5 kg prior to advanced neurologic impairment. This indication is approved under accelerated approval based on the reduction of cerebrospinal fluid heparan sulfate [see Clinical Studies (14) ] . Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s). Limitations of Use AVLAYAH is not recommended for use in combination with other enzyme replacement therapies for the treatment of Hunter syndrome. AVLAYAH is a hydrolytic lysosomal glycosaminoglycan (GAG)-specific enzyme indicated for the treatment of neurologic manifestations of Hunter syndrome (Mucopolysaccharidosis type II, MPS II) when initiated in presymptomatic or symptomatic pediatric patients weighing at least 5 kg prior to advanced neurologic impairment. ( 1 ) This indication is approved under accelerated approval based on reduction of cerebrospinal fluid heparan sulfate observed in patients treated with AVLAYAH. Continued approval for this indication may be contingent upon verification of clinical benefit in a confirmatory trial(s). ( 1 ) Limitations of Use AVLAYAH is not recommended for use in combination with other enzyme replacement therapies. ( 1 ) 2",
-   "soll": [],
-   "herkunft": "zurueckgehalten"
+   "soll": [
+    "genom"
+   ],
+   "herkunft": "zurueckgehalten",
+   "nachgezogen_am": "2026-12-18",
+   "nachgezogen_warum": "Hunter-Syndrom (Mukopolysaccharidose II), X-chromosomale lysosomale Speicherkrankheit. Vorher kein Hub, weil es die Hubs auge, muskel, neuro und genom in REGELN noch nicht gab."
   },
   {
    "name": "AWIQLI FLEXTOUCH",
@@ -492,8 +519,12 @@
    "wirkstoff": "NAVEPEGRITIDE",
    "datum": "2026-02-27",
    "text": "YUVIWEL ® is indicated to increase linear growth in pediatric patients 2 years of age and older with achondroplasia with open epiphyses. This indication is approved under accelerated approval based on an improvement in annualized growth velocity [see Clinical Studies (14) ]. Continued approval for this indication may be contingent upon verification and description of clinical benefit in confirmatory trial(s). YUVIWEL is a C-type natriuretic peptide (CNP) analog indicated to increase linear growth in pediatric patients 2 years of age and older with achondroplasia with open epiphyses. ( 1 ) This indication is approved under accelerated approval based on an improvement in annualized growth velocity . Continued approval for this indication may be contingent upon verification and description of clinical benefit in confirmatory trial(s). ( 1 ) 2",
-   "soll": [],
-   "herkunft": "zurueckgehalten"
+   "soll": [
+    "genom"
+   ],
+   "herkunft": "zurueckgehalten",
+   "nachgezogen_am": "2026-12-18",
+   "nachgezogen_warum": "Achondroplasie, Mutation im FGFR3-Gen. Vorher kein Hub, weil es die Hubs auge, muskel, neuro und genom in REGELN noch nicht gab."
   },
   {
    "name": "ZYCUBO",

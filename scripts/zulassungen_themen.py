@@ -19,15 +19,24 @@ Adipositas- und im Diabetes-Hub, und das ist richtig - im Ausschreibungsradar
 gilt dieselbe Regel.
 
 **Nicht jeder Hub bekommt Zulassungen.** Pflege, Gesundheitskompetenz, Klima,
-KI, Geschlechtersensible Medizin, Patientensicherheit und Versorgungsforschung
-haben kein Krankheitsbild, auf das eine Arzneimittelzulassung zeigt. Sie
-stehen hier deshalb gar nicht erst - eine Rubrik, die immer leer bleibt, ist
-ein Versprechen, das die Quelle nicht einloesen kann.
+KI, Geschlechtersensible Medizin, Patientensicherheit, Landmark-Studien und
+Versorgungsforschung haben kein Krankheitsbild, auf das eine
+Arzneimittelzulassung zeigt. Sie stehen hier deshalb gar nicht erst - eine
+Rubrik, die immer leer bleibt, ist ein Versprechen, das die Quelle nicht
+einloesen kann.
 
-Deckung am 22.10.2026: 949 von 1.456 Eintraegen aus 24 Monaten (65 %). Die
-507 uebrigen sind ueberwiegend seltene Erkrankungen, HIV, Haemophilie und
-Diagnostika - sie gehoeren zu Recht in keinen der fuenfzehn Hubs, nicht etwa
-in einen fehlenden. Wer eine Regel aendert, moege diese Zahl neu messen.
+**Kinder- und Jugendmedizin steht aus einem anderen Grund nicht hier.** Das
+MeSH-Feld nennt das Alter fast nie: Am 18.12.2026 fanden sich in 2.616
+Nennungen genau 12, die auf Kinder zeigen ("Arthritis, Juvenile Rheumatoid",
+"Spasms, Infantile"). Das waere alle zwei Monate ein Eintrag. Ob das reicht,
+entscheidet die Redaktion, nicht dieses Modul.
+
+Deckung am 22.10.2026: 949 von 1.456 Eintraegen aus 24 Monaten (65 %). Am
+18.12.2026 kamen vier Hubs dazu (Auge, Muskel, Neuro, Genom), weil sie hier
+von Anfang an fehlten - der Satz oben, die uebrigen gehoerten "zu Recht in
+keinen Hub", stimmte fuer sie nicht. Was jetzt noch uebrig bleibt, sind vor
+allem HIV, Infektionen, Diagnostika und Transplantation. Wer eine Regel
+aendert, moege die Deckung neu messen.
 """
 import re
 
@@ -46,7 +55,12 @@ REGELN = {
     ]),
     "kardio": ("Kardiologie", [
         r"\bheart", r"cardiac", r"cardiomyo", r"cardiovascular", r"myocardial",
-        r"coronary", r"atrial", r"arrhythmi", r"hypertension", r"thromboembolism",
+        r"coronary", r"atrial", r"arrhythmi", r"thromboembolism",
+        # Am 18.12.2026 berichtigt: "hypertension" allein faengt
+        # auch "Ocular Hypertension", den Augeninnendruck. Elf
+        # Nennungen standen dadurch im Kardio-Hub. Der
+        # Augeninnendruck ist keine Herzsache.
+        r"(?<!ocular )hypertension",
         r"thrombosis", r"\bstroke", r"hyperlipidemi", r"hypercholesterolemi",
         r"dyslipidemi", r"angina", r"aortic", r"amyloidosis, famil",
         # Am 22.10.2026 am zurueckgehaltenen FDA-Satz nachgetragen:
@@ -91,6 +105,60 @@ REGELN = {
         # biliaere Cholangitis), JASCAYD (idiopathische Lungenfibrose),
         # RHAPSIDO (chronische spontane Urtikaria).
         r"cholangitis", r"pulmonary fibrosis", r"urticaria",
+    ]),
+    # Vier Hubs, die hier seit dem Bau des Radars fehlten. Peter am
+    # 18.12.2026: "Augenhub gibt es". Es waren vier. Gemessen am
+    # 18.12.2026 an 2.616 MeSH-Nennungen der EMA-Tabelle
+    # (Generika ausgenommen): zusammen 469 Nennungen, die vorher
+    # entweder in keinem oder nur in einem zu groben Hub standen.
+    "auge": ("Augenheilkunde", [
+        r"ophthalmolog", r"ophthalmopath", r"\bretina", r"retinopath",
+        r"macular", r"glaucoma", r"uveitis", r"keratitis", r"keratoconus",
+        r"myopia", r"cornea", r"conjunctiv", r"\beye\b", r"\bocular",
+        r"vision disorder", r"blindness", r"cataract", r"dry eye",
+        r"choroid", r"vitreous", r"\buveal", r"thyroid eye disease",
+    ]),
+    "muskel": ("Muskuloskelettale Erkrankungen", [
+        r"muscular dystroph", r"muscular atroph", r"\bmyopath",
+        r"myasthen", r"arthritis", r"osteoporo", r"osteoarthr",
+        r"spondyl", r"musculoskelet", r"bone disease", r"\bmyositis",
+        r"fibrodysplasia", r"\bgout\b", r"osteogenesis imperfecta",
+        r"fractures, bone", r"\bmyalgi",
+        r"spinal muscular atrophy", r"heterotopic ossification",
+        # "tendin" stand hier und zog "Xanthomatosis, Cerebrotendinous"
+        # herein, eine Stoffwechselkrankheit. Wieder heraus.
+    ]),
+    "neuro": ("Neurologie", [
+        # "sclerosis" braucht die Wortgrenze, sonst faengt es
+        # "Atherosclerosis" und stellt ein Herzmittel in die Neurologie.
+        r"\bsclerosis\b", r"sclerosis,", r"tuberous sclerosis",
+        r"epilep", r"parkinson", r"alzheimer", r"dementia", r"migraine",
+        r"neuropath", r"\bataxia", r"dyskinesi", r"huntington",
+        r"leukodystroph", r"rett syndrome", r"spinal muscular",
+        r"encephal", r"\bseizure", r"narcoleps",
+        r"polyradiculoneuropath", r"myasthen", r"\bstroke",
+        r"spinal muscular atrophy",
+    ]),
+    # Der Hub heisst "Genommedizin & Seltene Erkrankungen", deshalb
+    # stehen hier beide Seiten: die Erbkrankheiten und die
+    # Gentherapien. Das ist die groesste der vier Luecken gewesen,
+    # 126 Nennungen, darunter jede Haemophilie und jede Thalassaemie.
+    "genom": ("Genommedizin & Seltene Erkrankungen", [
+        r"genetic diseases", r"gaucher", r"fabry", r"pompe",
+        r"mucopolysacchar", r"niemann-pick", r"phenylketonuria",
+        r"prader-willi", r"achondroplasia", r"hemophilia", r"thalassem",
+        r"sickle cell", r"amyloidosis", r"porphyri", r"wilson disease",
+        r"urea cycle", r"homocystin", r"tyrosinem", r"galactosem",
+        r"mitochondrial disease", r"fanconi", r"angioedemas, hered",
+        r"rare disease", r"friedreich", r"adrenoleukodystroph",
+        r"epidermolysis bullosa", r"\bgene therapy", r"cystic fibrosis",
+        r"rett syndrome", r"duchenne",
+        # MeSH dreht um ("Muscular Atrophy, Spinal"), die FDA
+        # schreibt Prosa ("spinal muscular atrophy"). Dieselben
+        # Regeln laufen gegen beide Quellen, also beide Formen.
+        r"muscular atrophy, spinal", r"spinal muscular atrophy",
+        r"heterotopic ossification", r"hunter syndrome",
+        r"fibrodysplasia ossificans",
     ]),
 }
 
