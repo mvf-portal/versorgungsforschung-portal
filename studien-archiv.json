@@ -18,6 +18,96 @@
   "aufgenommen": "2026-12-19"
  },
  {
+  "pmid": "43206928",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Feng Y et al.",
+  "pubdate": "26.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12913-026-15601-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, nationale Erstattungsdaten; Preismechanismen in Sozialversicherungssystemen relevant",
+  "title": "Preisrelationen von Fixkombinationen vs. Einzelkomponenten in Erstattungslisten",
+  "sum": "Querschnittsstudie zu Preisrelationen zwischen Fixkombinationen und separat verordneten Kombinationen in Chinas Erstattungsarzneimittelliste.",
+  "result": "Median-Verhältnis Fixkombination zu Einzelkomponenten lag bei 0,94 (IQR 0,55-1,44); 55,56% der Gruppen hatten Verhältnisse unter 1. Verhandelte Fixkombinationen hatten niedrigere Verhältnisse (0,51) als reguläre (1,12, p<0,001).",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43206926",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Chen Y et al.",
+  "pubdate": "28.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12913-026-15702-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, elektronische Patientenakten aus Primärversorgung 2013-2024",
+  "title": "Ambulante vs. telefonische Nachsorge bei Hypertonie in der Primärversorgung",
+  "sum": "Längsschnittstudie zu Effektivität von ambulanter versus telefonischer Nachverfolgung bei älteren Patienten mit Hypertonie in China.",
+  "result": "Ambulante Nachverfolgung war mit besserer Blutdruckkontrolle assoziiert (OR 0,836, p<0,05) als telefonische Nachsorge; diese Assoziation wurde nach Adjustierung leicht abgeschwächt (OR 0,863, p<0,05). Telefonische Nachverfolgung war mit erhöhtem systolischem Blutdruck (+0,769 mmHg) assoziiert.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43206904",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Selvaraj K et al.",
+  "pubdate": "26.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12913-026-15671-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indien, tribale Population; Mechanismen der Gemeindegestaltung teilweise auf Deutschland übertragbar",
+  "title": "Stärkung von Dorf-Gesundheitskomitees zur Verbesserung der NCD-Versorgung",
+  "sum": "Implementierungsstudie zur Revitalisierung von Village Health Committees und deren Effekte auf Screening und Versorgung von Hypertonie und Diabetes in Indien.",
+  "result": "In der Interventionsgruppe stieg Hypertonie-Screening um 42% und Diabetes-Screening um 56,3%; ambulante Behandlungskontakte für diese Erkrankungen stiegen um das 10-fache. Funktionsfähigkeit der Committees verbesserte sich in regulären Meetings, Partizipation und intersektoraler Konvergenz.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43206889",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Tvaliashvili M et al.",
+  "pubdate": "26.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12913-026-15668-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Georgien, Sozialversicherungssystem; Mechanismen der finanziellen Risikoschutzlücken übertragbar",
+  "title": "Universelle Abdeckung ohne finanziellen Schutz: Zuzahlungen trotz Versicherung",
+  "sum": "Mixed-Methods-Studie zu Persistenz von Eigenleistungen trotz universeller Versicherungsabdeckung seit 2013 in Georgien mit qualitativen und sekundärdatengestützten Analysen.",
+  "result": "Trotz 90% Bevölkerungsabdeckung gehört Georgien zu Ländern mit höchsten Eigenleistungen in WHO-Europa-Region. Ursachen: enge Leistungspakete, veraltete Tarife, Balance-Billing-Praktiken, unzureichende Arzneimittelabdeckung, schwache Regulierung und fragmentierte Versorgung.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43199291",
+  "journal": "Lancet Digit Health",
+  "year": "2026",
+  "author": "O'Brien B et al.",
+  "pubdate": "16.12.2026",
+  "added": "16.12.2026",
+  "doi": "10.1016/j.landig.2026.101065",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Multinationale Entwicklung und UK-Validierung; herzchirurgische Prozesse systemunabhängig",
+  "title": "Prognosemodelle für Vorhofflimmern nach herzchirurgischen Eingriffen",
+  "sum": "Entwicklung und externe Validierung von klinischen Vorhersagemodellen (PARADISE1 präoperativ, PARADISE2 postoperativ) für neues Vorhofflimmern nach Herzoperation.",
+  "result": "PARADISE2 postoperativ: C-Statistik 0,701 (95% CI 0,672-0,728); PARADISE1 präoperativ 0,690 (0,650-0,727). Vereinfachte Scores: AFACS2 0,681 (0,660-0,700). Bei AFACS1-Score ≥4 (45,7% der Patienten) entwickelten 38,7% Vorhofflimmern vs. 18,5% bei niedrigerem Score.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43200017",
   "journal": "BMC Health Serv Res",
   "year": "2026",
