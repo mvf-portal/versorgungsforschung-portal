@@ -1,22 +1,22 @@
 {
- "stand": "18.12.2026",
+ "stand": "19.12.2026",
  "quelle": "Zulassungsradar des Versorgungsforschungs-Hubs, fortgeschrieben seit dem 18.12.2026",
  "hinweis": "zulassungen.json fuehrt nur die letzten 180 Tage. Diese Datei haelt jeden je gesehenen Eintrag fest. Es wird nie geloescht.",
  "zahlen": {
-  "eintraege": 157,
-  "neu_in_diesem_lauf": 0,
-  "geaendert_in_diesem_lauf": 0,
+  "eintraege": 165,
+  "neu_in_diesem_lauf": 8,
+  "geaendert_in_diesem_lauf": 47,
   "nach_stufe": {
    "antrag": 69,
    "fda": 35,
-   "zulassung": 26,
-   "gutachten": 21,
+   "zulassung": 32,
+   "gutachten": 23,
    "diga": 4,
    "diga-streichung": 1,
    "fda-wartet": 1
   },
   "nach_jahr": {
-   "2026": 152,
+   "2026": 160,
    "2025": 5
   }
  },
@@ -39,7 +39,35 @@
    ],
    "satz": "",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Deutsche Herzstiftung: Grippeimpfung schützt auch das Herz",
+      "url": "https://www.monitor-versorgungsforschung.de/news/deutsche-herzstiftung-grippeimpfung-schuetzt-auch-das-herz/",
+      "datum": "2026-11-10",
+      "stufe": "gebiet",
+      "begriff": "Grippe"
+     },
+     {
+      "titel": "Grippeimpfung: Bereitschaft steigt laut Civey-Umfrage auf 48 Prozent",
+      "url": "https://www.monitor-versorgungsforschung.de/news/grippeimpfung-bereitschaft-steigt-laut-civey-umfrage-auf-48-prozent/",
+      "datum": "2026-11-09",
+      "stufe": "gebiet",
+      "begriff": "Grippe"
+     },
+     {
+      "titel": "Impfkampagne zur Grippesaison: KVB kritisiert Apothekenimpfungen",
+      "url": "https://www.monitor-versorgungsforschung.de/news/impfkampagne-zur-grippesaison-kvb-kritisiert-apothekenimpfungen/",
+      "datum": "2026-10-05",
+      "stufe": "gebiet",
+      "begriff": "Grippe"
+     }
+    ],
+    "stufe": "gebiet",
+    "gesamt": 100,
+    "begriff": "Grippe"
+   }
   },
   {
    "stufe": "gutachten",
@@ -62,7 +90,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Yorlivi (Norucholic Acid) zur Behandlung der primär sklerosierenden Cholangitis bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -82,7 +110,35 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Talemqi (Taletrectinib adipat) zur Behandlung von Erwachsenen mit ROS1-positivem fortgeschrittenem nicht-kleinzelligem Lungenkarzinom.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Lungenkrebs-Nachsorge, Kinderpsyche und KI-Praxis: 117 Studien",
+      "url": "https://www.monitor-versorgungsforschung.de/news/lungenkrebs-nachsorge-kinderpsyche-und-ki-praxis-117-studien/",
+      "datum": "2026-11-20",
+      "stufe": "gebiet",
+      "begriff": "Lungenkrebs"
+     },
+     {
+      "titel": "Lungenkrebs in Rheinland-Pfalz: Krebsregister legt Zahlen für 2024 vor",
+      "url": "https://www.monitor-versorgungsforschung.de/news/lungenkrebs-in-rheinland-pfalz-krebsregister-legt-zahlen-fuer-2024-vor/",
+      "datum": "2026-09-23",
+      "stufe": "gebiet",
+      "begriff": "Lungenkrebs"
+     },
+     {
+      "titel": "Lungenkrebs-Früherkennung: Krebshilfe und VDBW fordern Betriebsärzte",
+      "url": "https://www.monitor-versorgungsforschung.de/news/lungenkrebs-frueherkennung-krebshilfe-und-vdbw-fordern-betriebsaerzte/",
+      "datum": "2026-09-22",
+      "stufe": "gebiet",
+      "begriff": "Lungenkrebs"
+     }
+    ],
+    "stufe": "gebiet",
+    "gesamt": 79,
+    "begriff": "Lungenkrebs"
+   }
   },
   {
    "stufe": "gutachten",
@@ -102,7 +158,21 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Secorzio (Enlicitide decanoate) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Hyperlipidämie bei Kindern: S3-Leitlinie aus Innovationsfonds-Projekt",
+      "url": "https://www.monitor-versorgungsforschung.de/news/hyperlipidaemie-bei-kindern-s3-leitlinie-aus-innovationsfonds-projekt/",
+      "datum": "2026-10-26",
+      "stufe": "gebiet",
+      "begriff": "Cholesterin"
+     }
+    ],
+    "stufe": "gebiet",
+    "gesamt": 34,
+    "begriff": "Cholesterin"
+   }
   },
   {
    "stufe": "gutachten",
@@ -125,7 +195,29 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Pimjetmi (Pimicotinib-hydrochlorid) zur Behandlung des Tenosynovialen Riesenzelltumors bei Erwachsenen und Jugendlichen ab 12 Jahren.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
+  },
+  {
+   "stufe": "gutachten",
+   "datum": "2026-12-10",
+   "name": "Pasatru",
+   "wirkstoff": "garetosmab",
+   "gebiet_mesh": "Myositis Ossificans",
+   "atc": "",
+   "inhaber": "Regeneron Ireland Designated Activity Company (DAC)",
+   "kennzeichen": [
+    "Orphan Drug"
+   ],
+   "gutachten": "Positive",
+   "nummer": "EMEA/H/C/005750",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
+   "indikation_en": "Treatment of adult patients with fibrodysplasia ossificans progressiva (FOP)",
+   "hubs": [
+    "muskel"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Pasatru (Garetosmab) zur Behandlung der progressiven Ossifikation von Bindegeweben (Fibrodysplasia ossificans progressiva, FOP) bei Erwachsenen.",
+   "zuerst_gesehen": "19.12.2026",
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -145,7 +237,21 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Lipfendra (Enlicitide decanoate) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Hyperlipidämie bei Kindern: S3-Leitlinie aus Innovationsfonds-Projekt",
+      "url": "https://www.monitor-versorgungsforschung.de/news/hyperlipidaemie-bei-kindern-s3-leitlinie-aus-innovationsfonds-projekt/",
+      "datum": "2026-10-26",
+      "stufe": "gebiet",
+      "begriff": "Cholesterin"
+     }
+    ],
+    "stufe": "gebiet",
+    "gesamt": 34,
+    "begriff": "Cholesterin"
+   }
   },
   {
    "stufe": "gutachten",
@@ -165,7 +271,21 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Bevqolva (Bevacizumab) zur Behandlung von Patienten mit fortgeschrittenen oder metastasierten Krebserkrankungen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Neuer Therapiestandard bei metastasiertem Zervixkarzinom: S3-Leitlinie",
+      "url": "https://www.monitor-versorgungsforschung.de/news/neuer-therapiestandard-bei-metastasiertem-zervixkarzinom-s3-leitlinie/",
+      "datum": "2026-10-27",
+      "stufe": "wirkstoff",
+      "begriff": "bevacizumab"
+     }
+    ],
+    "stufe": "wirkstoff",
+    "gesamt": 3,
+    "begriff": "bevacizumab"
+   }
   },
   {
    "stufe": "gutachten",
@@ -187,7 +307,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Beqalzi (Sonrotoclax) zur Behandlung von Erwachsenen mit rezidiviertem oder refraktärem Mantelzelllymphom.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -204,11 +324,12 @@
    "indikation_en": "Fovlussea is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
    "hubs": [
     "diabetes",
-    "longevity"
+    "longevity",
+    "auge"
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Fovlussea (Ranibizumab) zur Behandlung der neovaskularären altersbezogenen Makuladegeneration und weiterer visueller Beeinträchtigungen bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -230,7 +351,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -252,7 +373,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -270,7 +391,7 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "Treatment of sickle cell disease (SCD) in adults and paediatric patients aged 12 years and above.",
    "hubs": [
-    "ohne-hub"
+    "genom"
    ],
    "satz": "Für Etavopivat ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der Sichelzellkrankheit bei Erwachsenen und Kindern ab 12 Jahren eingereicht; die EMA prüft.",
    "suchbar": true,
@@ -289,7 +410,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -336,7 +457,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -358,7 +479,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -370,7 +491,7 @@
    "inhaber": "DECIPHERA PHARMS",
    "kennzeichen": [
     "NDA",
-    "Label Dec 07, 2026"
+    "Label Dec 18, 2026"
    ],
    "gutachten": "",
    "nummer": "FDA-NDA219758",
@@ -381,7 +502,7 @@
    ],
    "satz": "Die FDA hat Tirabrutinib (Velexbru) zur Behandlung des primären Lymphoms des Zentralnervensystems nach mindestens einer Vortherapie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -405,7 +526,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -427,7 +548,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -474,7 +595,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -497,7 +618,7 @@
    ],
    "satz": "Die FDA hat Bezuclastinib (Ekitna) in Kombination mit Sunitinib zur Behandlung von Patienten mit fortgeschrittenem gastrointestinalem Stroma-Tumor nach vorheriger Imatinib-Therapie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -520,7 +641,7 @@
    ],
    "satz": "Die FDA hat Giredestrant (Wilserdly) in Kombination mit Everolimus zur Behandlung von Erwachsenen mit ESR1-mutiertem, hormonrezeptorpositivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -539,11 +660,11 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=50260739-5e9d-4a53-b245-6ca348d49fbf",
    "indikation_en": "WELGEMDA is indicated for the treatment of limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9) in adult and pediatric patients weighing at least 30 kg. WELGEMDA is indicated for the treatment of limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9) in adult and pediatric patients weighing at least 30 kg. ( 1 ) 2",
    "hubs": [
-    "ohne-hub"
+    "muskel"
    ],
    "satz": "Die FDA hat Ribitol (Welgemda) zur Behandlung der Muskeldystrophie Typ LGMD2I/R9 (Gliedergürtel-Muskeldystrophie) bei Patienten ab 30 kg Körpergewicht zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -562,11 +683,12 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=122beaf9-5add-45ae-9a2e-457af1a7dddf",
    "indikation_en": "LIVSAYIS is indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody-positive. LIVSAYIS is a complement C5-directed small interfering RNA indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody positive. ( 1 ) 2",
    "hubs": [
-    "ohne-hub"
+    "muskel",
+    "neuro"
    ],
    "satz": "Die FDA hat Cemdisiran (Livsayis) zur Behandlung der generalisierten Myasthenia gravis bei Erwachsenen mit Anti-Acetylcholinrezeptor-Antikörpern zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -585,11 +707,11 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46d0c64b-2eb5-4f3c-b7c2-aaff221b5e8e",
    "indikation_en": "INFILBRAY is indicated for the treatment of neurological manifestations of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg. INFILBRAY is a glucosylceramide synthase inhibitor indicated for the treatment of neurological manifestations of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg. ( 1 ) 2",
    "hubs": [
-    "ohne-hub"
+    "genom"
    ],
    "satz": "Die FDA hat Venglustat (Infilbray) zur Behandlung neurologischer Manifestationen der Gaucher-Erkrankung Typ 3 zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -612,7 +734,7 @@
    ],
    "satz": "Die FDA hat Neladalkib (Nelkarmi) zur Behandlung von ALK-positivem, lokal fortgeschrittenem oder metastasiertem nicht-kleinzelligen Lungenkarzinom nach vorheriger ALK-TKI-Therapie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -631,11 +753,11 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff86030c-1e66-41b7-8b1f-d1397e94d81c",
    "indikation_en": "LEMBAZ™ is indicated to reduce the risk of mortality in adult and pediatric patients, who weigh 7 kg or greater, with Niemann-Pick disease type C (NPC) with neurological manifestations that started at less than 6 years of age. LEMBAZ is indicated to reduce the risk of mortality in adult and pediatric patients, who weigh 7 kg or greater, with Niemann-Pick disease type C (NPC) with neurological manifestations that started at less than 6 years of age. ( 1 ) 2",
    "hubs": [
-    "ohne-hub"
+    "genom"
    ],
    "satz": "",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -658,7 +780,7 @@
    ],
    "satz": "Die FDA hat Giredestrant (WILSERDLY) in Kombination mit Everolimus zur Behandlung von Erwachsenen mit Östrogen-Rezeptor-positivem, HER2-negativem, ESR1-mutiertem lokal fortgeschrittenem oder metastasiertem Brustkrebs zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -680,7 +802,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Rasonque (Daraxonrasib) zur Behandlung von Patienten mit metastasierendem Pankreasadenokarzinom nach mindestens einer vorangegangenen systemischen Therapie.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -700,7 +822,35 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Gevalka (Ensartinib-dihydrochlorid) zur Behandlung von Erwachsenen mit ALK-positivem fortgeschrittenem nicht-kleinzelligem Lungenkarzinom.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Lungenkrebs-Nachsorge, Kinderpsyche und KI-Praxis: 117 Studien",
+      "url": "https://www.monitor-versorgungsforschung.de/news/lungenkrebs-nachsorge-kinderpsyche-und-ki-praxis-117-studien/",
+      "datum": "2026-11-20",
+      "stufe": "gebiet",
+      "begriff": "Lungenkrebs"
+     },
+     {
+      "titel": "Lungenkrebs in Rheinland-Pfalz: Krebsregister legt Zahlen für 2024 vor",
+      "url": "https://www.monitor-versorgungsforschung.de/news/lungenkrebs-in-rheinland-pfalz-krebsregister-legt-zahlen-fuer-2024-vor/",
+      "datum": "2026-09-23",
+      "stufe": "gebiet",
+      "begriff": "Lungenkrebs"
+     },
+     {
+      "titel": "Lungenkrebs-Früherkennung: Krebshilfe und VDBW fordern Betriebsärzte",
+      "url": "https://www.monitor-versorgungsforschung.de/news/lungenkrebs-frueherkennung-krebshilfe-und-vdbw-fordern-betriebsaerzte/",
+      "datum": "2026-09-22",
+      "stufe": "gebiet",
+      "begriff": "Lungenkrebs"
+     }
+    ],
+    "stufe": "gebiet",
+    "gesamt": 79,
+    "begriff": "Lungenkrebs"
+   }
   },
   {
    "stufe": "zulassung",
@@ -720,7 +870,21 @@
    ],
    "satz": "Pebrilzo (Pertuzumab) ist zur Kombinationsbehandlung HER2-positiver Mammakarzinome indiziert: neoadjuvant und adjuvant bei frühen Stadien mit Rezidivrisiko sowie bei metastasierten oder lokal rezidivierenden Formen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Pertuzumab-Biosimilar: CHMP empfiehlt Zulassung von Pebrilzo",
+      "url": "https://www.monitor-versorgungsforschung.de/news/pertuzumab-biosimilar-chmp-empfiehlt-zulassung-von-pebrilzo/",
+      "datum": "2026-09-22",
+      "stufe": "mittel",
+      "begriff": "Pebrilzo"
+     }
+    ],
+    "stufe": "mittel",
+    "gesamt": 1,
+    "begriff": "Pebrilzo"
+   }
   },
   {
    "stufe": "fda",
@@ -739,11 +903,26 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97c5f200-b851-4d03-ad33-1ecd15089f0f",
    "indikation_en": "KLYGEFA is indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody positive. KLYGEFA is a complement inhibitor indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) antibody positive. ( 1 ) 2",
    "hubs": [
-    "ohne-hub"
+    "muskel",
+    "neuro"
    ],
    "satz": "Die FDA hat Gefurulimab-gaks (Klygefa) zur Behandlung der generalisierten Myasthenia gravis bei Erwachsenen mit Anti-Acetylcholinrezeptor-Antikörpern zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Alexion: EU-Zulassung für Gefurulimab bei Myasthenia gravis",
+      "url": "https://www.monitor-versorgungsforschung.de/news/alexion-eu-zulassung-fuer-gefurulimab-bei-myasthenia-gravis/",
+      "datum": "2026-11-18",
+      "stufe": "mittel",
+      "begriff": "KLYGEFA"
+     }
+    ],
+    "stufe": "mittel",
+    "gesamt": 1,
+    "begriff": "KLYGEFA"
+   }
   },
   {
    "stufe": "gutachten",
@@ -763,7 +942,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Zybrivo (Sintilimab) zur Behandlung des nicht-plattenepithelialen nicht-kleinzelligen Lungenkarzinoms bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -783,7 +962,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von VaxRabeo (Rabies-Virus inaktiviert, Stamm WISTAR) zur Prä- und Postexpositionsprophylaxe gegen Tollwut.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -803,7 +982,21 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Sepalna (Senaparib) zur Erhaltungstherapie des fortgeschrittenen epithelialen hochgradig malignen Ovarialkarzinoms, Eileiterkarzinoms oder primären Peritonealkarzinoms.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Eierstockkrebs – Inzidenz- und Mortalitätsraten leicht fallend – Günstigerer Verlauf bei Operationen in erfahrenen Kliniken",
+      "url": "https://www.monitor-versorgungsforschung.de/news/eierstockkrebs-inzidenz-und-mortalitaetsraten-leicht-fallend-guenstigerer-verlauf-bei-operationen-in-erfahrenen-kliniken/",
+      "datum": "2025-05-07",
+      "stufe": "gebiet",
+      "begriff": "Eierstockkrebs"
+     }
+    ],
+    "stufe": "gebiet",
+    "gesamt": 15,
+    "begriff": "Eierstockkrebs"
+   }
   },
   {
    "stufe": "zulassung",
@@ -823,7 +1016,28 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Ruxolitinib Zentiva (Ruxolitinib-Hemifumarat) zur Behandlung von Myelofibrose, Polycythaemia vera und Graft-versus-Host-Disease bei Erwachsenen und Kindern.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Polycythaemia vera: Takeda-Symposium zu Hepcidin und Eisenstoffwechsel",
+      "url": "https://www.monitor-versorgungsforschung.de/news/polycythaemia-vera-takeda-symposium-zu-hepcidin-und-eisenstoffwechsel/",
+      "datum": "2026-11-19",
+      "stufe": "gebiet",
+      "begriff": "Polycythaemia"
+     },
+     {
+      "titel": "Neue Perspektiven in der Behandlung der Polycythaemia vera (PV): Die Rolle des Eisenstoffwechsels bei der PV-Behandlung",
+      "url": "https://www.monitor-versorgungsforschung.de/news/neue-perspektiven-in-der-behandlung-der-polycythaemia-vera-pv-die-rolle-des-eisenstoffwechsels-bei-der-pv-behandlung/",
+      "datum": "2026-03-23",
+      "stufe": "gebiet",
+      "begriff": "Polycythaemia"
+     }
+    ],
+    "stufe": "gebiet",
+    "gesamt": 2,
+    "begriff": "Polycythaemia"
+   }
   },
   {
    "stufe": "gutachten",
@@ -843,7 +1057,42 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Ruxolitinib Krka (Ruxolitinib-hydrochlorid) zur Behandlung von Myelofibrose und Polycythaemia vera bei Erwachsenen sowie chronischer Graft-versus-Host-Disease bei Erwachsenen und Kindern.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
+  },
+  {
+   "stufe": "zulassung",
+   "datum": "2026-11-12",
+   "name": "Klygefa",
+   "wirkstoff": "gefurulimab",
+   "gebiet_mesh": "Myasthenia Gravis",
+   "atc": "L04AJ12",
+   "inhaber": "Alexion Europe",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMEA/H/C/006558",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/klygefa",
+   "indikation_en": "Treatment of adult patients with generalised myasthemia gravis (gMG)",
+   "hubs": [
+    "muskel",
+    "neuro"
+   ],
+   "satz": "Klygefa (Gefurulimab) ist zur Behandlung der generalisierten Myasthenia gravis bei erwachsenen Patienten zugelassen.",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Alexion: EU-Zulassung für Gefurulimab bei Myasthenia gravis",
+      "url": "https://www.monitor-versorgungsforschung.de/news/alexion-eu-zulassung-fuer-gefurulimab-bei-myasthenia-gravis/",
+      "datum": "2026-11-18",
+      "stufe": "mittel",
+      "begriff": "Klygefa"
+     }
+    ],
+    "stufe": "mittel",
+    "gesamt": 1,
+    "begriff": "Klygefa"
+   },
+   "zuerst_gesehen": "19.12.2026",
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -859,11 +1108,12 @@
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/inijaq",
    "indikation_en": "Rheumatoid arthritis&nbsp; Tofacitinib in combination with methotrexate (MTX) is indicated for the treatment of moderate to severe active rheumatoid arthritis (RA) in adult patients who have responded inadequately to, or who are intolerant to one or more disease-modifying antirheumatic drugs (DMARDs).&nbsp; Tofacitinib can be given as monotherapy in case of intolerance to MTX or when treatment with MTX is inappropriate.&nbsp;&nbsp; Psoriatic arthritis&nbsp; Tofacitinib in combination with MTX is indicated for the treatment of active psoriatic arthritis (PsA) in adult patients who have had an inadequate response or who have been intolerant to a prior disease-modifying antirheumatic drug (DMARD) therapy.&nbsp;&nbsp; Ankylosing spondylitis&nbsp; Tofacitinib is indicated for the treatment of adult patients with active ankylosing spondylitis (AS) who have responded inadequately to conventional therapy.&nbsp;&nbsp; Ulcerative colitis&nbsp; Tofacitinib is indicated for the treatment of adult patients with moderately to severely active ulcerative colitis (UC) who have had an inadequate response, lost response, or were intolerant to either conventional therapy or a biologic agent.&nbsp;&nbs",
    "hubs": [
-    "ncd"
+    "ncd",
+    "muskel"
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Inijaq (Tofacitinib-Citrat) zur Behandlung von rheumatoider Arthritis, Psoriasis-Arthritis, Spondylitis ankylosans und Colitis ulcerosa sowie juveniler idiopathischer Arthritis ab 2 Jahren.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -883,7 +1133,48 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Garzulys (Insulin aspart) zur Behandlung des Diabetes mellitus ab einem Alter von 1 Jahr.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
+  },
+  {
+   "stufe": "zulassung",
+   "datum": "2026-11-12",
+   "name": "Frehemgo",
+   "wirkstoff": "denecimig",
+   "gebiet_mesh": "Hemophilia A",
+   "atc": "B02BX13",
+   "inhaber": "Novo Nordisk A/S",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMEA/H/C/006344",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/frehemgo",
+   "indikation_en": "Frehemgo is indicated for routine prophylaxis of bleeding episodes in patients with haemophilia A (congenital factor VIII deficiency): with FVIII inhibitors without FVIII inhibitors who have, severe disease (FVIII &lt; 1%) moderate disease (FVIII ≥ 1% and ≤ 5%) requiring prophylaxis treatment. This medicinal product can be used in all age groups.",
+   "hubs": [
+    "genom"
+   ],
+   "satz": "",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "FREHEMGO® (Denecimig) – Zulassungsempfehlung zur Blutungsprophylaxe bei Hämophilie A",
+      "url": "https://www.monitor-versorgungsforschung.de/news/frehemgo-denecimig-zulassungsempfehlung-zur-blutungsprophylaxe-bei-haemophilie-a/",
+      "datum": "2026-09-29",
+      "stufe": "mittel",
+      "begriff": "Frehemgo"
+     },
+     {
+      "titel": "Denecimig gegen Hämophilie A: EU-Zulassung für Novo Nordisk",
+      "url": "https://www.monitor-versorgungsforschung.de/news/denecimig-gegen-haemophilie-a-eu-zulassung-fuer-novo-nordisk/",
+      "datum": "2026-11-20",
+      "stufe": "mittel",
+      "begriff": "Frehemgo"
+     }
+    ],
+    "stufe": "mittel",
+    "gesamt": 2,
+    "begriff": "Frehemgo"
+   },
+   "zuerst_gesehen": "19.12.2026",
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -903,7 +1194,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Fondaparinux sodium Evumed (Fondaparinux-Natrium) zur Prävention venöser Thromboembolien, Behandlung von Venenthrombosen und Lungenembolien sowie zur Behandlung instabiler Angina pectoris und Myokardinfarkt.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -923,7 +1214,35 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Donrafylix (Insulin aspart) zur Behandlung des Diabetes mellitus ab einem Alter von 1 Jahr.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Diabetes am Steuer, bei Kindern und Jugendlichen: Drei Patientenleitlinien der DDG",
+      "url": "https://www.monitor-versorgungsforschung.de/news/diabetes-am-steuer-bei-kindern-und-jugendlichen-drei-patientenleitlinien-der-ddg/",
+      "datum": "2026-12-14",
+      "stufe": "gebiet",
+      "begriff": "Diabetes"
+     },
+     {
+      "titel": "Finerenon vor Marktrückzug: Diabetes-Verbände fordern Versorgungslösung",
+      "url": "https://www.monitor-versorgungsforschung.de/news/finerenon-vor-marktrueckzug-diabetes-verbaende-fordern-versorgungsloesung/",
+      "datum": "2026-12-10",
+      "stufe": "gebiet",
+      "begriff": "Diabetes"
+     },
+     {
+      "titel": "Gestationsdiabetes: DGGG und DDG aktualisieren S3-Leitlinie",
+      "url": "https://www.monitor-versorgungsforschung.de/news/gestationsdiabetes-dggg-und-ddg-aktualisieren-s3-leitlinie/",
+      "datum": "2026-11-19",
+      "stufe": "gebiet",
+      "begriff": "Diabetes"
+     }
+    ],
+    "stufe": "gebiet",
+    "gesamt": 392,
+    "begriff": "Diabetes"
+   }
   },
   {
    "stufe": "gutachten",
@@ -943,7 +1262,35 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Baxfendy (Baxdrostat) zur Behandlung der Hypertonie bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Projekt für gendersensible Therapieansätze bei Bluthochdruck und Diabetes gestartet",
+      "url": "https://www.monitor-versorgungsforschung.de/news/projekt-fuer-gendersensible-therapieansaetze-bei-bluthochdruck-und-diabetes-gestartet/",
+      "datum": "2025-11-14",
+      "stufe": "gebiet",
+      "begriff": "Bluthochdruck"
+     },
+     {
+      "titel": "Online-Coach Bluthochdruck unterstützt Betroffene mit neuen Funktionen",
+      "url": "https://www.monitor-versorgungsforschung.de/news/online-coach-bluthochdruck-unterstuetzt-betroffene-mit-neuen-funktionen/",
+      "datum": "2025-05-15",
+      "stufe": "gebiet",
+      "begriff": "Bluthochdruck"
+     },
+     {
+      "titel": "Bluthochdruck steigert Risiko für vaskuläre Demenz",
+      "url": "https://www.monitor-versorgungsforschung.de/news/bluthochdruck-steigert-risiko-fuer-vaskulaere-demenz/",
+      "datum": "2024-09-16",
+      "stufe": "gebiet",
+      "begriff": "Bluthochdruck"
+     }
+    ],
+    "stufe": "gebiet",
+    "gesamt": 98,
+    "begriff": "Bluthochdruck"
+   }
   },
   {
    "stufe": "gutachten",
@@ -963,7 +1310,35 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Aumseqa (Aumolertinib) zur Behandlung des nicht-kleinzelligen Lungenkarzinoms bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026",
+   "mvf": {
+    "beitraege": [
+     {
+      "titel": "Lungenkrebs-Nachsorge, Kinderpsyche und KI-Praxis: 117 Studien",
+      "url": "https://www.monitor-versorgungsforschung.de/news/lungenkrebs-nachsorge-kinderpsyche-und-ki-praxis-117-studien/",
+      "datum": "2026-11-20",
+      "stufe": "gebiet",
+      "begriff": "Lungenkrebs"
+     },
+     {
+      "titel": "Lungenkrebs in Rheinland-Pfalz: Krebsregister legt Zahlen für 2024 vor",
+      "url": "https://www.monitor-versorgungsforschung.de/news/lungenkrebs-in-rheinland-pfalz-krebsregister-legt-zahlen-fuer-2024-vor/",
+      "datum": "2026-09-23",
+      "stufe": "gebiet",
+      "begriff": "Lungenkrebs"
+     },
+     {
+      "titel": "Lungenkrebs-Früherkennung: Krebshilfe und VDBW fordern Betriebsärzte",
+      "url": "https://www.monitor-versorgungsforschung.de/news/lungenkrebs-frueherkennung-krebshilfe-und-vdbw-fordern-betriebsaerzte/",
+      "datum": "2026-09-22",
+      "stufe": "gebiet",
+      "begriff": "Lungenkrebs"
+     }
+    ],
+    "stufe": "gebiet",
+    "gesamt": 79,
+    "begriff": "Lungenkrebs"
+   }
   },
   {
    "stufe": "fda",
@@ -986,7 +1361,7 @@
    ],
    "satz": "Die FDA hat Pimicotinib (Pimjetmi) zur Behandlung symptomatischer Tenosynovialriesenzelltumoren zugelassen, wenn eine chirurgische Resektion funktionelle Einschränkungen verschärfen würde.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -1005,11 +1380,12 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f48aee87-69a8-45a6-afa5-0917807efb70",
    "indikation_en": "Sunharbo is indicated in combination with antiplatelet therapy to reduce the risk of stroke in adults with recent non-cardioembolic ischemic stroke (NIH Stroke Scale ≤15) or high-risk transient ischemic attack (TIA). SUNHARBO is a factor XIa inhibitor indicated in combination with antiplatelet therapy to reduce the risk of stroke in adults with recent non-cardioembolic ischemic stroke (NIH Stroke Scale ≤15) or high-risk transient ischemic attack (TIA). 2",
    "hubs": [
-    "kardio"
+    "kardio",
+    "neuro"
    ],
    "satz": "Die FDA hat Asundexian (Sunharbo) zur Schlaganfallprophylaxe nach nicht-kardioembolischem ischämischem Schlaganfall oder transitorisch-ischämischer Attacke in Kombination mit Thrombozytenaggregationshemmern zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1040,7 +1416,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1064,7 +1440,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1111,7 +1487,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1146,7 +1522,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1195,7 +1571,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1213,7 +1589,7 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "Treatment of children with achondroplasia in patients 2 years of age and older whose epiphyses are open",
    "hubs": [
-    "ohne-hub"
+    "genom"
    ],
    "satz": "Für Infigratinib ist bei der EMA ein Zulassungsantrag zur Behandlung von Achondroplasie bei Kindern ab 2 Jahren mit offenen Epiphysen eingereicht; die Prüfung läuft.",
    "suchbar": true,
@@ -1244,7 +1620,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1275,7 +1651,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1316,7 +1692,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1334,7 +1710,9 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "Treatment of muscular atrophy in patients aged 2 years and older, with 5q spinal muscular atrophy (SMA)",
    "hubs": [
-    "ohne-hub"
+    "muskel",
+    "neuro",
+    "genom"
    ],
    "satz": "Für Apitegromab ist die Zulassung zur Behandlung von Muskelschwund bei spinaler Muskelatrophie 5q beantragt; die EMA prüft.",
    "suchbar": true,
@@ -1367,7 +1745,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -1389,7 +1767,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Lynavoy (Linerixibat) zur Behandlung des cholestatischen Pruritus bei Patienten mit primärer biliärer Cholangitis.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -1412,7 +1790,29 @@
    ],
    "satz": "Die FDA hat Bepirovirsen (Hibsago) in Kombination mit Nukleosid(t)id-Analoga zur Behandlung der chronischen Hepatitis-B-Virus-Infektion bei Erwachsenen ohne Zirrhose zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
+  },
+  {
+   "stufe": "gutachten",
+   "datum": "2026-10-15",
+   "name": "Yuviwel",
+   "wirkstoff": "navepegritide",
+   "gebiet_mesh": "Achondroplasia",
+   "atc": "M05BX",
+   "inhaber": "Ascendis Pharma Growth Disorders A/S",
+   "kennzeichen": [
+    "Orphan Drug"
+   ],
+   "gutachten": "Positive",
+   "nummer": "EMEA/H/C/006627",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yuviwel",
+   "indikation_en": "&nbsp;Treatment of achondroplasia in children",
+   "hubs": [
+    "genom"
+   ],
+   "satz": "Der CHMP empfiehlt die Zulassung von Yuviwel (Navepegritide) zur Behandlung der Achondroplasie bei Kindern.",
+   "zuerst_gesehen": "19.12.2026",
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -1434,7 +1834,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Kizfizo (Temozolomid) zur Behandlung des Glioblastoma multiforme bei Erwachsenen und maligner Gliome bei Kindern.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -1455,7 +1855,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Foundayo (Orforglipron-hemicalcium) zur Behandlung von Adipositas und Typ-2-Diabetes mellitus bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -1478,7 +1878,7 @@
    ],
    "satz": "Die FDA hat Pritelivir (Hovilpri) zur Behandlung von acyclovir-refraktären mukokutanen Herpes-simplex-Virus-Infektionen bei immungeschwächten Erwachsenen zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1527,7 +1927,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1545,13 +1945,13 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "Treatment of Mucopolysaccharidosis Type IIIA, MPS IIIA (Sanfilippo A Syndrome) in children from birth to 18 years old",
    "hubs": [
-    "ohne-hub"
+    "genom"
    ],
    "satz": "Für Rebisufligene etisparvovec ist die Zulassung zur Behandlung der Mukopolysaccharidose Typ IIIA bei Kindern beantragt; die EMA prüft.",
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1600,7 +2000,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1616,7 +2016,8 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "Treatment of osteoarthritis of the knee and hip in adults.",
    "hubs": [
-    "ncd"
+    "ncd",
+    "muskel"
    ],
    "satz": "Für Lorecivivint ist ein Zulassungsantrag zur Behandlung der Kniegelenks- und Hüftgelenksarthrose bei Erwachsenen gestellt; die EMA prüft.",
    "suchbar": true,
@@ -1647,7 +2048,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1680,7 +2081,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1727,7 +2128,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "diga-streichung",
@@ -1750,7 +2151,7 @@
    ],
    "satz": "Una Health für Diabetes ist aus dem Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen gestrichen worden und wird nicht mehr von der gesetzlichen Krankenversicherung erstattet.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -1773,7 +2174,7 @@
    ],
    "satz": "Die FDA hat Tiratricol (Emcitate) zur Behandlung der peripheren Thyreotoxikose bei MCT8-Mangel (Allan-Herndon-Dudley-Syndrom) zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -1792,11 +2193,12 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ae6df6e-6ca0-420f-bec9-effa7acdd085",
    "indikation_en": "JUVMO is indicated for the treatment of Parkinson’s disease (PD) in adults. JUVMO is a non-ergot dopamine agonist indicated for the treatment of Parkinson’s disease in adults. ( 1 ) 2",
    "hubs": [
-    "longevity"
+    "longevity",
+    "neuro"
    ],
    "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -1815,11 +2217,12 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f542e4b0-072a-42c6-80c9-5977054971e0",
    "indikation_en": "ATEBRIOZ is indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ATEBRIOZ is an activin receptor-like kinase-2 (ALK2) inhibitor indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ( 1 ) 2.",
    "hubs": [
-    "ohne-hub"
+    "muskel",
+    "genom"
    ],
    "satz": "Die FDA hat Zilurgisertib-Fumarat (Atebrioz) zur Reduktion neuer heterotoper Ossifikationen bei Fibrodysplasia ossificans progressiva zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "diga",
@@ -1842,7 +2245,7 @@
    ],
    "satz": "Pia-App bei Regelschmerzen ist vorläufig zur Erprobung in das Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen aufgenommen worden und damit auf Rezept erstattungsfähig.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -1865,7 +2268,7 @@
    ],
    "satz": "Die FDA hat Insulin Efsitora alfa-gobe (Onswik) zur Verbesserung der Glykämiekontrolle bei Typ-2-Diabetes zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -1888,7 +2291,30 @@
    ],
    "satz": "Die FDA hat Lirafugratinib (LYRFIGTU) zur Behandlung des vorbehandelten, nicht resektablen lokal fortgeschrittenen oder metastasierten Cholangiokarzinoms mit FGFR2-Fusion zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
+  },
+  {
+   "stufe": "zulassung",
+   "datum": "2026-09-21",
+   "name": "Nezglyal",
+   "wirkstoff": "leriglitazone",
+   "gebiet_mesh": "Adrenoleukodystrophy",
+   "atc": "A16AX23",
+   "inhaber": "Neuraxpharm Pharmaceuticals S.L.",
+   "kennzeichen": [
+    "Orphan Drug"
+   ],
+   "gutachten": "",
+   "nummer": "EMEA/H/C/006693",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nezglyal",
+   "indikation_en": "Nezglyal is indicated for the treatment of Cerebral Adrenoleukodystrophy (cALD) in males with Adrenoleukodystrophy (ALD) aged 2 to 12 years with non Gadolinium (Gd) enhancing lesions (i.e. Gd negative) in brain Magnetic Resonance Imaging (MRI), with a Neurological Functional Score (NFS) of 0 or 1.",
+   "hubs": [
+    "neuro",
+    "genom"
+   ],
+   "satz": "Nezglyal (Leriglitazone) ist zur Behandlung der zerebralen Adrenoleukodystrophie bei Männern mit Adrenoleukodystrophie im Alter von 2 bis 12 Jahren mit nicht gadoliniumanreichernden Läsionen und Neurological Functional Score 0 oder 1 zugelassen.",
+   "zuerst_gesehen": "19.12.2026",
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -1908,7 +2334,7 @@
    ],
    "satz": "Zokovea (Ensitrelvir) ist in der EU zur Postexpositionsprophylaxe von COVID-19 bei Erwachsenen und Jugendlichen ab 12 Jahren zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -1928,7 +2354,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Ubeslo (Obicetrapib-hemicalcium) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -1944,11 +2370,12 @@
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tafamidis-accord",
    "indikation_en": "Tafamidis Accord is indicated for the treatment of hereditary transthyretin amyloidosis in adult patients with cardiomyopathy (ATTRh-CM).",
    "hubs": [
-    "kardio"
+    "kardio",
+    "genom"
    ],
    "satz": "Tafamidis Accord (Tafamidis) ist zur Behandlung der hereditären Transthyretin-Amyloidose mit Kardiomyopathie bei Erwachsenen zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -1964,11 +2391,12 @@
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/susvimo",
    "indikation_en": "Susvimo is indicated in adult patients for the treatment of neovascular (wet) age-related macular degeneration (nAMD) who have achieved stable disease after previously responding to intravitreal treatment with a vascular endothelial growth factor (VEGF) inhibitor medicinal product.",
    "hubs": [
-    "longevity"
+    "longevity",
+    "auge"
    ],
    "satz": "Susvimo (Ranibizumab) ist zur Behandlung der neovaskulären feuchten Makuladegeneration bei Erwachsenen mit stabiler Erkrankung nach vorheriger VEGF-Inhibitor-Therapie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -1988,7 +2416,7 @@
    ],
    "satz": "Ruxolitinib Viatris (Ruxolitinib-Hemifumarat) ist zur Behandlung der Myelofibrose, Polycythaemia vera und akuten sowie chronischen Graft-versus-Host-Disease indiziert.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2008,7 +2436,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Lyrokaul (Lerodalcibep) zur Behandlung der primären Hypercholesterinämie und gemischten Dyslipidämie als Zusatztherapie zur Diät.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2028,7 +2456,7 @@
    ],
    "satz": "Icotyde (Icotrokinra-hydrochlorid) ist zur Behandlung der mittelschweren bis schweren Plaque-Psoriasis bei Erwachsenen und Jugendlichen ab 12 Jahren mit Körpergewicht von mindestens 40 kg zugelassen, die für eine Systemtherapie in Frage kommen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2048,7 +2476,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Evlarco (Obicetrapib/Ezetimib) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -2070,7 +2498,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Lifyorli (Relacorilant) zur Behandlung von Erwachsenen mit platinumresistentem epithelialem Ovarialkarzinom, Eileiterkarzinom oder primärem Peritonealkarzinom.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -2090,7 +2518,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Adcomfo (Omalizumab) zur Behandlung von Asthma, chronischer Rhinosinusitis mit Nasenpolypen und chronischer spontaner Urtikaria.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "diga",
@@ -2112,7 +2540,7 @@
    ],
    "satz": "ACTICORE1 ist vorläufig zur Erprobung in das Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen aufgenommen worden und damit auf Rezept erstattungsfähig.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2161,7 +2589,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -2184,7 +2612,7 @@
    ],
    "satz": "Die FDA hat Floretyrosin F-18 (Pixclara) zur PET-Bildgebung zur Differenzierung von rezidivierendem oder progredientem Gliom von therapieassoziierten Veränderungen zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -2203,11 +2631,13 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1cd8ab8-8a10-48ed-9806-75a44f22b963",
    "indikation_en": "ISEMBYLD is indicated for the treatment of spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently receiving a survival motor neuron 2 (SMN2)-targeted treatment. ISEMBYLD is a recombinant monoclonal antibody targeting proforms of myostatin, indicated for the treatment of spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently receiving a survival motor neuron 2 (SMN2)-targeted treatment. ( 1 ) 2",
    "hubs": [
-    "ohne-hub"
+    "muskel",
+    "neuro",
+    "genom"
    ],
    "satz": "Die FDA hat Apitegromab-MSTN (ISEMBYLD) zur Behandlung der spinalen Muskelatrophie bei Patienten ab zwei Jahren unter SMN2-gerichteter Therapie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "diga",
@@ -2229,7 +2659,7 @@
    ],
    "satz": "Frieda Menova ist vorläufig zur Erprobung in das Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen aufgenommen worden und damit auf Rezept erstattungsfähig.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -2252,7 +2682,7 @@
    ],
    "satz": "Die FDA hat Camizestrant (Etcamah) in Kombination mit CDK4/6-Inhibitoren zur Behandlung von HR-positiven, HER2-negativen lokal fortgeschrittenen oder metastasierten Mammakarzinomen bei ESR1-Mutation zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -2275,7 +2705,7 @@
    ],
    "satz": "Die FDA hat Zilganersen-Natrium (Zanvastro) zur Behandlung der Alexander-Krankheit zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -2298,7 +2728,7 @@
    ],
    "satz": "Die FDA hat Rusfertide Acetate (MIMRYLO) zur Behandlung der Erythrozytose bei Polycythemia vera zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2318,7 +2748,7 @@
    ],
    "satz": "Denosumab Ascend (Denosumab) ist zugelassen zur Prävention skelettbezogener Ereignisse bei Erwachsenen mit fortgeschrittenen Malignomen mit Knochenbefall und zur Behandlung von Riesenzelltumoren des Knochens.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -2341,7 +2771,7 @@
    ],
    "satz": "Die FDA hat Brepocitinib-Tosylat (Lisraya) zur Behandlung der Dermatomyositis bei erwachsenen Patienten zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -2364,7 +2794,7 @@
    ],
    "satz": "Die FDA hat Daraxonrasib (Rasonque) zur Behandlung des metastasierten Pankreasadenokarzinoms bei Patienten mit vorheriger Systemtherapie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2380,11 +2810,35 @@
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hopledo",
    "indikation_en": "Hopledo is indicated for the treatment of adult patients with Parkinson’s disease and moderate to severe motor fluctuations who have not been sufficiently stabilised with oral levodopa/dopa decarboxylase (DDC) inhibitor-based treatment regimens.",
    "hubs": [
-    "longevity"
+    "longevity",
+    "neuro"
    ],
    "satz": "Hopledo (Levodopa/Carbidopa) ist zur Behandlung von Parkinson-Patienten mit moderaten bis schweren Motorfluktuationen indiziert, die auf orale Levodopa/DDC-Inhibitor-Therapie nicht ausreichend ansprechen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
+  },
+  {
+   "stufe": "zulassung",
+   "datum": "2026-08-20",
+   "name": "Daybu",
+   "wirkstoff": "trofinetide",
+   "gebiet_mesh": "Rett Syndrome",
+   "atc": "N07XX24",
+   "inhaber": "Acadia Pharmaceuticals B.V.",
+   "kennzeichen": [
+    "Orphan Drug"
+   ],
+   "gutachten": "",
+   "nummer": "EMEA/H/C/006482",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/daybu",
+   "indikation_en": "Daybu is indicated for the treatment of neurobehavioural symptoms of Rett syndrome in adults and paediatric patients aged 5 years and older.&nbsp;",
+   "hubs": [
+    "neuro",
+    "genom"
+   ],
+   "satz": "Daybu (Trofinetide) ist zur Behandlung neurobehavioraler Symptome des Rett-Syndroms bei Patienten ab 5 Jahren zugelassen.",
+   "zuerst_gesehen": "19.12.2026",
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2404,7 +2858,7 @@
    ],
    "satz": "Aujemflu (Influenza-A(H1N1)-, A(H3N2)- und B(Victoria)-Virus-Antigene) ist zur Prophylaxe der Influenza bei Erwachsenen ab 50 Jahren zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -2423,11 +2877,12 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d5cec96-b02b-4f1d-bc66-51e62ce04e3c",
    "indikation_en": "PASATRU is indicated to reduce formation of new heterotopic ossification (HO) lesions and clinician-assessed flare-ups in adults with fibrodysplasia ossificans progressiva (FOP). PASATRU is an activin signaling inhibitor indicated to reduce formation of new heterotopic ossification (HO) lesions and clinician-assessed flare-ups in adults with fibrodysplasia ossificans progressiva (FOP). ( 1 ) 2",
    "hubs": [
-    "ohne-hub"
+    "muskel",
+    "genom"
    ],
    "satz": "Die FDA hat Garetosmab-grts (PASATRU) zur Reduktion neuer heterotoper Ossifikationen und klinisch bewerteter Schübe bei Fibrodysplasia ossificans progressiva zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2449,7 +2904,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2467,7 +2922,8 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "treatment of adults and paediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP)",
    "hubs": [
-    "ohne-hub"
+    "muskel",
+    "genom"
    ],
    "satz": "Für Zilurgisertib ist die Zulassung zur Behandlung der fibroödysplasia ossificans progressiva bei Erwachsenen und Patienten ab 12 Jahren beantragt; die EMA prüft.",
    "suchbar": true,
@@ -2494,7 +2950,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2529,7 +2985,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -2552,7 +3008,7 @@
    ],
    "satz": "Die FDA hat Iberdomide (ZENBEXUS) in Kombination mit Daratumumab und Dexamethason zur Behandlung des multiplen Myeloms zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2570,7 +3026,7 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "treatment of macular oedema (ME) associated with non-infectious uveitis (NIU) in adults",
    "hubs": [
-    "ohne-hub"
+    "auge"
    ],
    "satz": "Für Vamikibart ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung von Makulaödem bei nicht-infektiöser Uveitis bei Erwachsenen gestellt; die EMA prüft.",
    "suchbar": true,
@@ -2583,7 +3039,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda-wartet",
@@ -2605,7 +3061,7 @@
    ],
    "satz": "",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2656,7 +3112,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2680,7 +3136,7 @@
    "suchbar": true,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2702,7 +3158,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2724,7 +3180,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2765,7 +3221,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "diga",
@@ -2787,7 +3243,7 @@
    ],
    "satz": "isi PMS App ist vorläufig zur Erprobung in das Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen aufgenommen worden und damit auf Rezept erstattungsfähig.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -2806,11 +3262,13 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=136fdf62-c925-4b1f-b625-efb71b4bff16",
    "indikation_en": "ORZEYFUL TM is indicated for the treatment of narcolepsy type 1 (narcolepsy with cataplexy) in adult patients. ORZEYFUL is an orexin receptor 2 (OX2R) agonist indicated for the treatment of narcolepsy type 1 (narcolepsy with cataplexy) in adult patients. ( 1 ) 2",
    "hubs": [
-    "mental"
+    "mental",
+    "neuro",
+    "schlaf"
    ],
    "satz": "Die FDA hat Oveporexton (Orzeyful) zur Behandlung der Narkolepsie Typ 1 mit Kataplexie bei Erwachsenen zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -2833,7 +3291,7 @@
    ],
    "satz": "Die FDA hat Centanafadin-Hydrochlorid (SIMTRIYO) zur Behandlung der Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung bei Erwachsenen und Kindern ab 6 Jahren zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2849,11 +3307,12 @@
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/colchicine-agepha-pharma",
    "indikation_en": "Colchicine AGEPHA Pharma is indicated for secondary prevention of atherothrombotic events in adult patients with coronary disease stable for at least 6 months.",
    "hubs": [
-    "kardio"
+    "kardio",
+    "neuro"
    ],
    "satz": "Colchicine Agepha Pharma (Colchicin) ist zur Sekundärprävention atherothrombotischer Ereignisse bei Erwachsenen mit seit mindestens 6 Monaten stabiler Koronararterienerkrankung zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -2873,7 +3332,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Riociguat Accord (Riociguat) zur Behandlung der chronisch-thromboembolischen pulmonalen Hypertonie und pulmonalarteriellen Hypertonie bei Erwachsenen sowie PAH bei Kindern ab 6 Jahren.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -2896,7 +3355,7 @@
    ],
    "satz": "Die FDA hat Zidesamtinib (JIDEYTRO) zur Behandlung von Erwachsenen mit lokal fortgeschrittenem oder metastasiertem ROS1-positivem Adenokarzinom der Lunge zugelassen, die einen vorangegangenen ROS1-Kinase-Inhibitor erhalten haben.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2916,7 +3375,7 @@
    ],
    "satz": "Etcamah (Camizestrant) in Kombination mit einem CDK4/6-Inhibitor ist für Patientinnen mit ER-positivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom und nachgewiesener ESR1-Mutation ohne Krankheitsprogression unter Erstlinien-Endokrinotherapie mit CDK4/6-Inhibitor indiziert.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2932,7 +3391,8 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "treatment of adult patients with insomnia",
    "hubs": [
-    "mental"
+    "mental",
+    "schlaf"
    ],
    "satz": "Für Lemborexant ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung von Insomnie bei Erwachsenen eingereicht; die EMA prüft.",
    "suchbar": true,
@@ -2963,7 +3423,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2979,13 +3439,13 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "treatment of thyroid eye disease (TED) in adults",
    "hubs": [
-    "ohne-hub"
+    "auge"
    ],
    "satz": "Für Human-IgG1-Antikörper gegen Insulin-like-Growth-Factor-1-Rezeptor ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der Thyreoiditis-assoziierten Augenkrankheit bei Erwachsenen gestellt; die EMA prüft.",
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3034,7 +3494,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3058,7 +3518,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3107,7 +3567,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -3124,11 +3584,35 @@
    "indikation_en": "Vislyfa is indicated in adults for: The treatment of neovascular (wet) age-related macular degeneration (AMD) The treatment of visual impairment due to diabetic macular oedema (DME) The treatment of proliferative diabetic retinopathy (PDR) The treatment of visual impairment due to macular oedema secondary to retinal vein occlusion (branch RVO or central RVO) The treatment of visual impairment due to choroidal neovascularisation (CNV)",
    "hubs": [
     "diabetes",
-    "longevity"
+    "longevity",
+    "auge"
    ],
    "satz": "Vislyfa (Ranibizumab) ist bei Erwachsenen zur Behandlung der feuchten altersbezogenen Makuladegeneration, diabetischen Makulaödem, proliferativen diabetischen Retinopathie, Makulaödem nach Netzhautvenenverschluss und choroidalen Neovaskularisation zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
+  },
+  {
+   "stufe": "zulassung",
+   "datum": "2026-07-15",
+   "name": "Vijoice",
+   "wirkstoff": "alpelisib",
+   "gebiet_mesh": "Genetic Diseases, Inborn;Growth Disorders",
+   "atc": "L01EM03",
+   "inhaber": "Novartis Europharm Limited",
+   "kennzeichen": [
+    "Orphan Drug",
+    "bedingte Zulassung"
+   ],
+   "gutachten": "",
+   "nummer": "EMEA/H/C/006539",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vijoice",
+   "indikation_en": "Treatment of adult and paediatric patients aged 2 years and older with severe or life-threatening manifestations of PIK3CA-related overgrowth spectrum (PROS)",
+   "hubs": [
+    "genom"
+   ],
+   "satz": "Vijoice (Alpelisib) ist zur Behandlung von Patienten mit schweren oder lebensbedrohlichen Manifestationen des PIK3CA-assoziierten Overgrowth Spectrum (PROS) zugelassen.",
+   "zuerst_gesehen": "19.12.2026",
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -3148,7 +3632,7 @@
    ],
    "satz": "Liraglutide STADA (Liraglutide) ist zur Behandlung von Typ-2-Diabetes mellitus bei unzureichender Kontrolle durch Diät und Bewegung bei Erwachsenen, Jugendlichen und Kindern ab 10 Jahren zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -3171,7 +3655,7 @@
    ],
    "satz": "Die FDA hat Enlicitide Decanoate (Lipfendra) zur Senkung von LDL-Cholesterin bei Hypercholesterinämie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -3191,7 +3675,7 @@
    ],
    "satz": "Jascayd (Nerandomilast) ist zur Behandlung der idiopathischen Lungenfibrose und progressiven Lungenfibrose bei Erwachsenen zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -3211,7 +3695,7 @@
    ],
    "satz": "Ablymico (Liraglutid) ist in der EU zur Behandlung der Gewichtskontrolle zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -3234,7 +3718,7 @@
    ],
    "satz": "Die FDA hat Gedatolisib (Revtorpyk) in Kombination mit Fulvestrant zur Behandlung von HR-positiven, HER2-negativen lokal fortgeschrittenen oder metastasierten Mammakarzinomen ohne PIK3CA-Mutation zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -3257,7 +3741,29 @@
    ],
    "satz": "Die FDA hat Atacicept-VYMJ (Trutakna) zur Verringerung der Proteinurie bei primärer Immunglobulin-A-Nephropathie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
+  },
+  {
+   "stufe": "zulassung",
+   "datum": "2026-06-30",
+   "name": "Itvisma",
+   "wirkstoff": "onasemnogene abeparvovec",
+   "gebiet_mesh": "Muscular Atrophy, Spinal",
+   "atc": "M09AX09",
+   "inhaber": "Novartis Europharm Limited",
+   "kennzeichen": [],
+   "gutachten": "",
+   "nummer": "EMEA/H/C/006498",
+   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/itvisma",
+   "indikation_en": "Itvisma is indicated for the treatment of 5q spinal muscular atrophy (SMA) with a bi-allelic mutation in the SMN1 gene in patients 2 years of age and older.",
+   "hubs": [
+    "muskel",
+    "neuro",
+    "genom"
+   ],
+   "satz": "Itvisma (Onasemnogene abeparvovec) ist zur Behandlung der spinalen Muskelatrophie Typ 5q mit bi-allelischer SMN1-Gen-Mutation bei Patienten ab 2 Jahren zugelassen.",
+   "zuerst_gesehen": "19.12.2026",
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "fda",
@@ -3276,11 +3782,11 @@
    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11bc286a-5411-45af-af3f-69ad38efb610",
    "indikation_en": "LUMVOA is indicated for the treatment of thyroid eye disease regardless of thyroid eye disease activity or duration. LUMVOA is an insulin-like growth factor-1 receptor inhibitor indicated for the treatment of thyroid eye disease regardless of thyroid eye disease activity or duration. ( 1 ) 2",
    "hubs": [
-    "ohne-hub"
+    "auge"
    ],
    "satz": "Die FDA hat Veligrotug-vvze (Lumvoa), einen IGF-1-Rezeptor-Inhibitor, zur Behandlung der thyreoidalen Orbitopathie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -3300,7 +3806,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Onswik (Insulin efsitora alfa) zur Behandlung des Diabetes mellitus Typ 2.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3347,7 +3853,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3394,7 +3900,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3435,7 +3941,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3451,7 +3957,8 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "treatment of generalised myasthenia gravis in adult patients",
    "hubs": [
-    "ohne-hub"
+    "muskel",
+    "neuro"
    ],
    "satz": "Für Cemdisiran ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der generalisierten Myasthenia gravis bei Erwachsenen in Prüfung.",
    "suchbar": true,
@@ -3478,7 +3985,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3494,13 +4001,14 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "immunisation against Japanese encephalitis in adults, adolescents, children and infants aged 9 months and older",
    "hubs": [
-    "impfen"
+    "impfen",
+    "neuro"
    ],
    "satz": "Für Japanese Encephalitis Chimeric Vaccine Substipharm ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Immunisierung gegen Japanische Enzephalitis gestellt; die EMA prüft.",
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3518,7 +4026,7 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "treatment of Type 3 Gaucher disease (GD3) in adults and children",
    "hubs": [
-    "ohne-hub"
+    "genom"
    ],
    "satz": "Für Venglustat ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der Gaucher-Erkrankung Typ 3 bei Erwachsenen und Kindern eingereicht; die EMA prüft.",
    "suchbar": true,
@@ -3551,7 +4059,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3575,7 +4083,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3622,7 +4130,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3651,7 +4159,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3667,7 +4175,8 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "prevention of ischaemic stroke in adults",
    "hubs": [
-    "kardio"
+    "kardio",
+    "neuro"
    ],
    "satz": "Für Asundexian ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Prävention ischämischer Schlaganfälle gestellt; die EMA prüft.",
    "suchbar": true,
@@ -3700,7 +4209,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3725,7 +4234,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3772,7 +4281,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3821,7 +4330,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3870,7 +4379,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3919,7 +4428,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3954,7 +4463,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3970,7 +4479,7 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "treatment of moderate to severe thyroid eye disease in adults",
    "hubs": [
-    "ohne-hub"
+    "auge"
    ],
    "satz": "Für Veligrotug ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der moderaten bis schweren Schilddrüsen-Augenkrankheit bei Erwachsenen eingereicht; die EMA prüft.",
    "suchbar": true,
@@ -3985,7 +4494,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4032,7 +4541,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4073,7 +4582,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4108,7 +4617,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4155,7 +4664,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4179,7 +4688,7 @@
    "suchbar": true,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4208,7 +4717,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4230,7 +4739,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4248,7 +4757,8 @@
    "url": "https://www.ema.europa.eu/en/medicines/medicines-human-use-under-evaluation",
    "indikation_en": "treatment of adult patients with fibrodysplasia ossificans progressiva (FOP)",
    "hubs": [
-    "ohne-hub"
+    "muskel",
+    "genom"
    ],
    "satz": "Für Garetosmab ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der Fibrodysplasia ossificans progressiva bei Erwachsenen eingereicht; die EMA prüft.",
    "suchbar": true,
@@ -4281,7 +4791,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4318,7 +4828,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4342,7 +4852,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4376,7 +4886,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4423,7 +4933,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4470,7 +4980,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4494,7 +5004,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "18.12.2026"
+   "zuletzt_gesehen": "19.12.2026"
   }
  ]
 }
