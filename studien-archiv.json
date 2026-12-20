@@ -1,5 +1,95 @@
 [
  {
+  "pmid": "43212657",
+  "journal": "Res Involv Engagem",
+  "year": "2026",
+  "author": "Sibley KM et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s40900-026-01038-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada, Partnered Research – Prinzipien übertragbar auf deutsches Versorgungsforschungs-Ökosystem",
+  "title": "Erfolg in Partnered Health Research: Vielfältige Definitionen und Alignmentprozesse",
+  "sum": "Qualitative Interpretive-Descriptive-Studie mit 42 akademischen Forschern und Wissensnutzern aus kanadischen Partnered-Health-Research-Projekten (2011–2019) zu Erfolgsfaktoren.",
+  "result": "Zwei Hauptthemen: (i) Erfolg variiert innerhalb und über Projekte hinaus; (ii) Erfolg erfordert Alignment von Vorbereitung und Opportunity. Schlüsselerkenntnis: Einigung auf gemeinsame Ziele ist Fundament; Beziehungserfolg ist notwendige (aber nicht hinreichende) Bedingung für Projekterfolg. Tangible Aktionen sind seltene, aber kritische Erfolgsindikatoren. Alignment multiple Formen möglich; Lernen aus Fehlschlägen optimiert Alignment über Zeit.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43212544",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Lambert M et al.",
+  "pubdate": "29.09.2026",
+  "added": "18.12.2026",
+  "doi": "10.1186/s12913-026-15700-x",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada, Primärversorgung – Strukturen vergleichbar mit Deutschland",
+  "title": "Case Management in der Primärversorgung: Vertrauen und Empowerment als Erfolgsfaktoren",
+  "sum": "Qualitative Realist-Evaluation von Case-Management-Programmen in kanadischen Primärkliniken zur Versorgung von Patienten mit komplexen Versorgungsbedarfen.",
+  "result": "Zwölf Context-Mechanism-Outcome-Konfigurationen identifiziert: Kernmechanismen waren Vertrauensaufbau durch Case Manager, Integra­tion in interdisziplinäre Teams, interprofessionelle Zusammenarbeit und Patientenempowerment. Zwei Demi-Regularitäten: (1) Vertrauensbeziehungen zu Case Managern fördern Patientenengagement und Selbstmanagement; (2) Teamorientierung und Engagement verbessern Versorgungskoordination und reduzieren Arbeitsbelastung.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206908",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Alzahrani F et al.",
+  "pubdate": "26.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12913-026-15551-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Saudi-Arabien – Kontext unterschiedlich; aber Versorgungsrollenforschung in Apotheken relevant",
+  "title": "Depressionsversorgung durch Apotheker: Positive Haltung, aber niedrige Praxis",
+  "sum": "Querschnittstudie mit 377 Apothekern in Saudi-Arabien zu Depressionsmanagement in der Apotheke, Barrieren und Einflussfaktoren.",
+  "result": "Praxiswert: 51,0% (niedrig); Wahrnehmungs-/Einstellungswert: 77,4% (moderat). Häufige Aktivitäten: Adhärenzförderung und Rezeptprüfung; selten: Arztkonsultation und schriftliche Patientenmaterialien. Hauptbarrieren: begrenzte Zugriff auf Patientenakten, Zeitmangel, unzureichende Privatsphäre, mangelndes Mental-Health-Training. Regressionsmodell signifikant (R²=0,223): höhere Berufserfahrung →höhere Praxiswerte; Training allein nicht signifikant assoziiert.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43205941",
+  "journal": "Eur Respir J",
+  "year": "2026",
+  "author": "Deshler LN et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1183/13993003.00692-2026",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England, Routinedaten NHS – Health Services Research, Versorgungsepidemiolgie übertragbar",
+  "title": "Bronchiektasen in England: Inzidenz und Prävalenz steigen, Exazerbationen sinken",
+  "sum": "Epidemiologische Analyse von 85.950 Patienten mit Bronchiektasen aus klinischen Routinedaten (CPRD Aurum 2010–2025) zu Inzidenz, Prävalenz, Exazerbationsraten und Mortalität.",
+  "result": "Inzidenz: 0,39 pro 1.000 Personenjahre (2010) → 0,55 (2025), p<0,001. Prävalenz: 0,19% (2010) → 0,55% (2025). Exazerbationsraten: 53,15 pro 100 Personenjahre (2010) → 45,42 (2019), danach volatil. Mortalitätsraten stabil ab 2015 mit leichtem Anstieg 2020–2021. Medianalter: 70 Jahre; >50% weiblich.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43205494",
+  "journal": "Value Health",
+  "year": "2026",
+  "author": "He F et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.jval.2026.10.019",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien, Routine- und Kohortendata – Methode (Patient-Reported Outcomes) systemunabhängig relevant",
+  "title": "Gesundheitszustands-Nutzenwerte bei Krebspatienten: Stadium und Behandlung bestimmend",
+  "sum": "Longitudinale Kohortenstudie mit 1.491 Krebspatienten in Australien (5 häufigste Tumortypen: Brust, Prostata, HNO, Kolorektal, Lunge) mit QLU-C10D-Messung bis 1 Jahr nach Diagnose.",
+  "result": "Mittlere Prä-Treatment-Nutzenwerte: 0,48 (Stadium unbekannt Lunge) bis 0,93 (Stadium I Prostata). Niedrigster Post-Treatment-Wert: 0,43 (Stadium IV Lunge). Stadium III/IV signifikant assoziiert mit niedrigeren Nutzenwerten (Brust: β=–0,06, p=0,01; Prostata: β=–0,06, p<0,01). Lokale oder kombinierte Behandlung zeigte niedrigere Werte als keine Behandlung. Weitere Determinanten: weibliches Geschlecht, höhere Komorbiditäten, Rauchen, Rezidiv.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43206948",
   "journal": "BMC Health Serv Res",
   "year": "2026",
