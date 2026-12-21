@@ -1,5 +1,78 @@
 [
  {
+  "pmid": "43216474",
+  "journal": "Patient Educ Couns",
+  "year": "2026",
+  "author": "Murakami M et al.",
+  "pubdate": "01.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.pec.2026.110439",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Qualitative Erhebung zur Shared Decision-Making-Praxis; Erkenntnisse zu Barrieren systemunabhängig transferierbar.",
+  "title": "Barrieren zur Inanspruchnahme ärztlicher Beratung bei Krebsüberlebenden in Japan",
+  "sum": "Eine Mixed-Methods-Studie mit 1.049 Krebsüberlebenden in Japan identifizierte Barrieren bei der Konsultation von Fachkräften und entwickelte Botschaften zur Förderung der Konsultationsabsicht.",
+  "result": "64% der Teilnehmer gehörten zur Wissensbarrieren-Gruppe (nicht wissend, was/wie/wen konsultieren). Frauen, niedriges Einkommen und niedrige eHealth-Literalität waren mit mangelnder Konsultation assoziiert. Patienten bevorzugten spezifische, realistische Botschaften aus Patientenperspektive.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43216382",
+  "journal": "Eur J Oncol Nurs",
+  "year": "2026",
+  "author": "Stewart J et al.",
+  "pubdate": "12.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.ejon.2026.103393",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Einzelzentrische australische Daten; Erkenntnisse zu Überwachungsprotokollen in der CAR-T-Versorgung klinisch relevant.",
+  "title": "Schnelle Progression zu schwerem ICANS nach CAR-T-Zelltherapie",
+  "sum": "Retrospektive Audit von 158 Patienten untersuchte die Progression von ICANS nach axicabtagene ciloleucel.",
+  "result": "ICANS trat bei 93 Patienten (59%) auf, schweres ICANS bei 28 (18%). Von 25 Patienten mit schwerem ICANS begannen 25 (89%) mit Grad-1-ICANS. Mediane Zeit von Grad-1 zu schwerem ICANS: 13 Stunden (Range 1–163). Dies erfordert intensive neurologische Überwachung nach Symptombeginn.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43216328",
+  "journal": "J Am Med Dir Assoc",
+  "year": "2026",
+  "author": "Hajek A et al.",
+  "pubdate": "19.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1016/j.jamda.2026.106611",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Routinedaten, gesetzlich Versicherte; Erkenntnisse zu sozialer Isolation und Caregiving direkt übertragbar.",
+  "title": "Informelle Pflege und extreme soziale Isolation in Deutschland",
+  "sum": "Querschnittsstudie mit 2.587 deutschen Erwachsenen untersuchte den Zusammenhang zwischen informeller Pflege und Hikikomori-Symptomen.",
+  "result": "Frauen mit informeller Pflegeleistung zeigten signifikant weniger Hikikomori-Symptome (β = -2,90; p < 0,01), dieser Effekt bei Männern nicht nachweisbar (Interaktionsterm p < 0,01). Erste Studie zu diesem Zusammenhang; Ergebnis deutet auf Schutzeffekt der Caregiving-Aktivität für Frauen hin.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43209793",
+  "journal": "J Glob Health",
+  "year": "2026",
+  "author": "Zanette M et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.7189/jogh.16.04325",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Kohort LMIC-fokussiert; Versorgungsqualitäts-Messrahmen zur Health-Systems-Performance weltweit relevant.",
+  "title": "Effektive Versorgungsdeckung Mutter-Kind-Gesundheit in Ländern niedriger/mittlerer Einkommen",
+  "sum": "Systematischer Review mit Fokus auf Effektive-Versorgungsdeckung-Metriken (EC-Cascade) für Mutter-, Neugeborenen- und Kindergesundheit in LMICs.",
+  "result": "13.608 Records gescreent, 22 Studien mit 46 EC-Messungen eingeschlossen. Häufigste Settings: pränatale (n=12), Geburtshelfer- (n=10), postnale Versorgung (n=8). Stark heterogene Methoden, Qualitätsmessung inkonsistent, kaum Outcome-adjustierte Abdeckung gemessen. Weit verbreitete terminologische Verbesserungen seit 2021-Review, aber Implementierungslücken bleiben.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43212657",
   "journal": "Res Involv Engagem",
   "year": "2026",
