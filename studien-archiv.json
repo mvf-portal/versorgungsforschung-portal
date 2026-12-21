@@ -54,6 +54,42 @@
   "aufgenommen": "2026-12-21"
  },
  {
+  "pmid": "43214186",
+  "journal": "Digit Health",
+  "year": "2026",
+  "author": "Spånberg E et al.",
+  "pubdate": "08.10.2026",
+  "added": "19.12.2026",
+  "doi": "10.1177/20552076261490380",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden, Datengrundlage Primärversorgung; vergleichbar mit deutschen Strukturen bei Zugangssteuerung durch Kassenärzte.",
+  "title": "DTC-Telemedicine bei Atemwegsinfekten: Folgekonultationen, Kosten und Antibiotikaverordnung",
+  "sum": "Vergleich von direkter Telemedizin mit persönlichen Konsultationen für Atemwegsinfektionen in schwedischer Primärversorgung hinsichtlich Folgebesuche, Episodenkosten und Antibiotikaverordnung.",
+  "result": "DTC-Telemedicine war mit mehr Folgekonultationen assoziiert (IRR 1,93; 95% KI 1,88–1,97), aber niedrigeren Episodenkosten (Differenz −121 US-Dollar; 95% KI −122, −120) und seltenerem Antibiotikaverschreibung (OR 0,23; 95% KI 0,22–0,24). Niedrigere initiale Konsultationskosten übercompensieren höhere Folgeraten.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43214069",
+  "journal": "Subst Use",
+  "year": "2026",
+  "author": "Hayhurst KP et al.",
+  "pubdate": "16.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.1177/29768357261501210",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England; qualitativ ähnlich zu deutschen Versorgungsstrukturen, aber NHS-spezifisches Finanzierungssystem.",
+  "title": "Geografische Variation in Rückfallprävention bei Alkoholabhängigkeit in England",
+  "sum": "Retrospektive Kohortenstudie zur Verordnung von Acamprosat, Disulfiram und Naltrexon in englischen Fachbehandlungsdiensten für Alkoholabhängigkeit.",
+  "result": "Stationäre Einrichtungen: 47% erhielten min. ein Medikament (überwiegend Acamprosat 98%); ambulant: nur 5%. Regionale Variation stationär 17–64%, ambulant 3–8%. Keine Korrelation mit Schweregrad (SADQ), was auf Unterversorgung gemäß Richtlinien hindeutet.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43209793",
   "journal": "J Glob Health",
   "year": "2026",

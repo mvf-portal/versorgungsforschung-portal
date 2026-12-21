@@ -2170,16 +2170,16 @@ a.mvf-dach-karte:hover{border-color:var(--brand);transform:translateY(-2px);
 
     <div class="mvf-dach-karten">
     <a class="mvf-dach-karte" href="https://studien.m-vf.de/rekrutierend.html"><h3>Was gerade läuft</h3><p class="mvf-dach-was">Vorhaben, die noch nicht zu Ende sind.</p><ul><li><b>265</b><span>Studien suchen Teilnehmende</span></li><li><b>710</b><span>registrierte Studien</span></li><li><b>861</b><span>Innovationsfonds-Projekte</span></li></ul></a>
-    <a class="mvf-dach-karte" href="neue-studien.html"><h3>Was veröffentlicht ist</h3><p class="mvf-dach-was">Von der Arbeit von heute Morgen bis zum Jahrgang 2008.</p><ul><li><b>769</b><span>neue Arbeiten, täglich</span></li><li><b>936</b><span>Beiträge in MVF</span></li><li><b>11.011</b><span>Studien der 20 Hubs</span></li><li><b>600</b><span>Abstracts des DKVF</span></li></ul></a>
+    <a class="mvf-dach-karte" href="neue-studien.html"><h3>Was veröffentlicht ist</h3><p class="mvf-dach-was">Von der Arbeit von heute Morgen bis zum Jahrgang 2008.</p><ul><li><b>771</b><span>neue Arbeiten, täglich</span></li><li><b>936</b><span>Beiträge in MVF</span></li><li><b>11.011</b><span>Studien der 20 Hubs</span></li><li><b>600</b><span>Abstracts des DKVF</span></li></ul></a>
     <a class="mvf-dach-karte" href="https://studien.m-vf.de/forschende.html"><h3>Wer es macht</h3><p class="mvf-dach-was">Menschen, Häuser und Geldgeber, und wie sie zusammenhängen.</p><ul><li><b>5.355</b><span>Forschende</span></li><li><b>2.430</b><span>Institutionen</span></li><li><b>484</b><span>Förderer</span></li></ul></a>
-    <a class="mvf-dach-karte" href="ausschreibungen.html"><h3>Was als Nächstes kommt</h3><p class="mvf-dach-was">Geld, Zulassungen und der Nachwuchs.</p><ul><li><b>35</b><span>offene Ausschreibungen</span></li><li><b>165</b><span>Zulassungsverfahren</span></li><li><b>13</b><span>Abschlussarbeiten</span></li></ul></a>
+    <a class="mvf-dach-karte" href="ausschreibungen.html"><h3>Was als Nächstes kommt</h3><p class="mvf-dach-was">Geld, Zulassungen und der Nachwuchs.</p><ul><li><b>37</b><span>offene Ausschreibungen</span></li><li><b>165</b><span>Zulassungsverfahren</span></li><li><b>13</b><span>Abschlussarbeiten</span></li></ul></a>
     </div>
 
     <p class="mvf-dach-fuss">Literatur, Ausschreibungen und
       Zulassungsverfahren führt der tägliche Lauf dieses Hubs selbst nach.
       Die übrigen zehn Zahlen stehen fest, Stand 18. Dezember 2026, damit keine
       davon still veraltet. Zusammen
-      <b class="mvf-dach-summe">23.634</b> Einträge aus 13
+      <b class="mvf-dach-summe">23.638</b> Einträge aus 13
       Beständen.</p>
   </div>
 </section>
@@ -2534,9 +2534,29 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "21. Dez. 2026, 05:21 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
+  {
+    journal:"Patient Educ Couns", year:"2026", pmid:"43216474",
+    author:"Murakami M et al.", pubdate:"01.12.2026",
+    added:"19.12.2026", doi:"10.1016/j.pec.2026.110439",
+    pubtype:["Journal Article"], errata:[],
+    title:"Barrieren zur Inanspruchnahme ärztlicher Beratung bei Krebsüberlebenden in Japan",
+    sum:"Eine Mixed-Methods-Studie mit 1.049 Krebsüberlebenden in Japan identifizierte Barrieren bei der Konsultation von Fachkräften und entwickelte Botschaften zur Förderung der Konsultationsabsicht.",
+    result:"64% der Teilnehmer gehörten zur Wissensbarrieren-Gruppe (nicht wissend, was/wie/wen konsultieren). Frauen, niedriges Einkommen und niedrige eHealth-Literalität waren mit mangelnder Konsultation assoziiert. Patienten bevorzugten spezifische, realistische Botschaften aus Patientenperspektive.",
+    transfer:"Qualitative Erhebung zur Shared Decision-Making-Praxis; Erkenntnisse zu Barrieren systemunabhängig transferierbar."
+  },
+  {
+    journal:"Eur J Oncol Nurs", year:"2026", pmid:"43216382",
+    author:"Stewart J et al.", pubdate:"12.12.2026",
+    added:"19.12.2026", doi:"10.1016/j.ejon.2026.103393",
+    pubtype:["Journal Article"], errata:[],
+    title:"Schnelle Progression zu schwerem ICANS nach CAR-T-Zelltherapie",
+    sum:"Retrospektive Audit von 158 Patienten untersuchte die Progression von ICANS nach axicabtagene ciloleucel.",
+    result:"ICANS trat bei 93 Patienten (59%) auf, schweres ICANS bei 28 (18%). Von 25 Patienten mit schwerem ICANS begannen 25 (89%) mit Grad-1-ICANS. Mediane Zeit von Grad-1 zu schwerem ICANS: 13 Stunden (Range 1–163). Dies erfordert intensive neurologische Überwachung nach Symptombeginn.",
+    transfer:"Einzelzentrische australische Daten; Erkenntnisse zu Überwachungsprotokollen in der CAR-T-Versorgung klinisch relevant."
+  },
   {
     journal:"J Am Med Dir Assoc", year:"2026", pmid:"43216328",
     author:"Hajek A et al.", pubdate:"19.12.2026",
@@ -2558,24 +2578,24 @@ const STUDIES = [
     transfer:"Internationale Kohort LMIC-fokussiert; Versorgungsqualitäts-Messrahmen zur Health-Systems-Performance weltweit relevant."
   },
   {
-    journal:"Eur J Oncol Nurs", year:"2026", pmid:"43216382",
-    author:"Stewart J et al.", pubdate:"12.12.2026",
-    added:"19.12.2026", doi:"10.1016/j.ejon.2026.103393",
+    journal:"Subst Use", year:"2026", pmid:"43214069",
+    author:"Hayhurst KP et al.", pubdate:"16.12.2026",
+    added:"19.12.2026", doi:"10.1177/29768357261501210",
     pubtype:["Journal Article"], errata:[],
-    title:"Schnelle Progression zu schwerem ICANS nach CAR-T-Zelltherapie",
-    sum:"Retrospektive Audit von 158 Patienten untersuchte die Progression von ICANS nach axicabtagene ciloleucel.",
-    result:"ICANS trat bei 93 Patienten (59%) auf, schweres ICANS bei 28 (18%). Von 25 Patienten mit schwerem ICANS begannen 25 (89%) mit Grad-1-ICANS. Mediane Zeit von Grad-1 zu schwerem ICANS: 13 Stunden (Range 1–163). Dies erfordert intensive neurologische Überwachung nach Symptombeginn.",
-    transfer:"Einzelzentrische australische Daten; Erkenntnisse zu Überwachungsprotokollen in der CAR-T-Versorgung klinisch relevant."
+    title:"Geografische Variation in Rückfallprävention bei Alkoholabhängigkeit in England",
+    sum:"Retrospektive Kohortenstudie zur Verordnung von Acamprosat, Disulfiram und Naltrexon in englischen Fachbehandlungsdiensten für Alkoholabhängigkeit.",
+    result:"Stationäre Einrichtungen: 47% erhielten min. ein Medikament (überwiegend Acamprosat 98%); ambulant: nur 5%. Regionale Variation stationär 17–64%, ambulant 3–8%. Keine Korrelation mit Schweregrad (SADQ), was auf Unterversorgung gemäß Richtlinien hindeutet.",
+    transfer:"England; qualitativ ähnlich zu deutschen Versorgungsstrukturen, aber NHS-spezifisches Finanzierungssystem."
   },
   {
-    journal:"Patient Educ Couns", year:"2026", pmid:"43216474",
-    author:"Murakami M et al.", pubdate:"01.12.2026",
-    added:"19.12.2026", doi:"10.1016/j.pec.2026.110439",
+    journal:"Digit Health", year:"2026", pmid:"43214186",
+    author:"Spånberg E et al.", pubdate:"08.10.2026",
+    added:"19.12.2026", doi:"10.1177/20552076261490380",
     pubtype:["Journal Article"], errata:[],
-    title:"Barrieren zur Inanspruchnahme ärztlicher Beratung bei Krebsüberlebenden in Japan",
-    sum:"Eine Mixed-Methods-Studie mit 1.049 Krebsüberlebenden in Japan identifizierte Barrieren bei der Konsultation von Fachkräften und entwickelte Botschaften zur Förderung der Konsultationsabsicht.",
-    result:"64% der Teilnehmer gehörten zur Wissensbarrieren-Gruppe (nicht wissend, was/wie/wen konsultieren). Frauen, niedriges Einkommen und niedrige eHealth-Literalität waren mit mangelnder Konsultation assoziiert. Patienten bevorzugten spezifische, realistische Botschaften aus Patientenperspektive.",
-    transfer:"Qualitative Erhebung zur Shared Decision-Making-Praxis; Erkenntnisse zu Barrieren systemunabhängig transferierbar."
+    title:"DTC-Telemedicine bei Atemwegsinfekten: Folgekonultationen, Kosten und Antibiotikaverordnung",
+    sum:"Vergleich von direkter Telemedizin mit persönlichen Konsultationen für Atemwegsinfektionen in schwedischer Primärversorgung hinsichtlich Folgebesuche, Episodenkosten und Antibiotikaverordnung.",
+    result:"DTC-Telemedicine war mit mehr Folgekonultationen assoziiert (IRR 1,93; 95% KI 1,88–1,97), aber niedrigeren Episodenkosten (Differenz −121 US-Dollar; 95% KI −122, −120) und seltenerem Antibiotikaverschreibung (OR 0,23; 95% KI 0,22–0,24). Niedrigere initiale Konsultationskosten übercompensieren höhere Folgeraten.",
+    transfer:"Schweden, Datengrundlage Primärversorgung; vergleichbar mit deutschen Strukturen bei Zugangssteuerung durch Kassenärzte."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2586,7 +2606,7 @@ const RADAR_STAND = "21.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#versorgungsforschung";
 const RADAR_EIGENES = 0;
 const RADAR_ZUHAUSE = true;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-11", "2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-26", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
