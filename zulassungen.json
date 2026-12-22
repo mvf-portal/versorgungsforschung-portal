@@ -1,5 +1,5 @@
 {
- "stand": "21.12.2026",
+ "stand": "22.12.2026",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
@@ -9,8 +9,8 @@
   "bekanntmachungen_gelesen": 3,
   "diga_roh": 37,
   "diga_gezeigt": 5,
-  "fda_roh": 36,
-  "fda_mit_label": 35,
+  "fda_roh": 37,
+  "fda_mit_label": 36,
   "fda_ohne_label": 1,
   "fda_mit_hub": 29,
   "antrag_roh": 100,
@@ -25,13 +25,34 @@
   "mvf_offen": 125,
   "mvf_mit_bezug": 15,
   "mvf_vorher": 0,
-  "antrag_schon_usa": 13
+  "antrag_schon_usa": 14
  },
  "warnungen": [
   "mFlusiva: Wirkstoff 'subtype/strain' kommt im Satz nicht vor - Satz entfernt",
   "LEMBAZ: FDA-Zulassung, aber der Satz behauptet etwas ueber die EU oder die Erstattung - Satz entfernt"
  ],
  "eintraege": [
+  {
+   "stufe": "fda",
+   "datum": "2026-12-14",
+   "name": "KHONDAYA",
+   "wirkstoff": "IANALUMAB-BDUX",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "NOVARTIS PHARMS CORP",
+   "kennzeichen": [
+    "BLA",
+    "Label Dec 17, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-BLA761479",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b91656b2-3cbd-4b69-a716-80afd2095495",
+   "indikation_en": "KHONDAYA ® is indicated for the treatment of severe Sjögren's disease in adults. KHONDAYA is a B lymphocyte activating factor receptor antagonist indicated for the treatment of severe Sjögren's disease in adults. ( 1 ) 2",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Ianalumab-bdux (KHONDAYA) zur Behandlung der schweren Sjögren-Krankheit bei Erwachsenen zugelassen."
+  },
   {
    "stufe": "gutachten",
    "datum": "2026-12-10",
@@ -466,7 +487,7 @@
    "stufe": "fda",
    "datum": "2026-12-03",
    "name": "VELEXBRU",
-   "wirkstoff": "TIRABRUTINIB",
+   "wirkstoff": "TIRABRUTINIB HYDROCHLORIDE",
    "gebiet_mesh": "",
    "atc": "",
    "inhaber": "DECIPHERA PHARMS",
@@ -616,7 +637,7 @@
    "stufe": "fda",
    "datum": "2026-11-23",
    "name": "WILSERDLY",
-   "wirkstoff": "GIREDESTRANT",
+   "wirkstoff": "GIREDESTRANT TARTRATE",
    "gebiet_mesh": "",
    "atc": "",
    "inhaber": "GENENTECH INC",
@@ -1187,7 +1208,7 @@
      }
     ],
     "stufe": "gebiet",
-    "gesamt": 392,
+    "gesamt": 393,
     "begriff": "Diabetes"
    }
   },
@@ -2052,28 +2073,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-25",
-   "name": "JUVMO",
-   "wirkstoff": "TAVAPADON",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "ABBVIE",
-   "kennzeichen": [
-    "NDA",
-    "Label Oct 28, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220415",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ae6df6e-6ca0-420f-bec9-effa7acdd085",
-   "indikation_en": "JUVMO is indicated for the treatment of Parkinson’s disease (PD) in adults. JUVMO is a non-ergot dopamine agonist indicated for the treatment of Parkinson’s disease in adults. ( 1 ) 2",
-   "hubs": [
-    "longevity",
-    "neuro"
-   ],
-   "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-25",
    "name": "ATEBRIOZ",
    "wirkstoff": "ZILURGISERTIB FUMARATE",
    "gebiet_mesh": "",
@@ -2092,6 +2091,28 @@
     "genom"
    ],
    "satz": "Die FDA hat Zilurgisertib-Fumarat (Atebrioz) zur Reduktion neuer heterotoper Ossifikationen bei Fibrodysplasia ossificans progressiva zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-25",
+   "name": "JUVMO",
+   "wirkstoff": "TAVAPADON",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "ABBVIE",
+   "kennzeichen": [
+    "NDA",
+    "Label Oct 28, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220415",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ae6df6e-6ca0-420f-bec9-effa7acdd085",
+   "indikation_en": "JUVMO is indicated for the treatment of Parkinson’s disease (PD) in adults. JUVMO is a non-ergot dopamine agonist indicated for the treatment of Parkinson’s disease in adults. ( 1 ) 2",
+   "hubs": [
+    "longevity",
+    "neuro"
+   ],
+   "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen."
   },
   {
    "stufe": "diga",
@@ -2431,6 +2452,27 @@
   {
    "stufe": "fda",
    "datum": "2026-09-11",
+   "name": "PIXCLARA",
+   "wirkstoff": "FLORETYROSINE F-18",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "TELIX",
+   "kennzeichen": [
+    "NDA",
+    "Label Oct 09, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA218592",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc78b128-3768-4448-b019-61574db05714",
+   "indikation_en": "PIXCLARA is indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. PIXCLARA is a radioactive diagnostic drug indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. ( 1 ) 2",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Floretyrosin F-18 (Pixclara) zur PET-Bildgebung zur Differenzierung von rezidivierendem oder progredientem Gliom von therapieassoziierten Veränderungen zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-11",
    "name": "ISEMBYLD",
    "wirkstoff": "APITEGROMAB-MSTN",
    "gebiet_mesh": "",
@@ -2450,27 +2492,6 @@
     "genom"
    ],
    "satz": "Die FDA hat Apitegromab-MSTN (ISEMBYLD) zur Behandlung der spinalen Muskelatrophie bei Patienten ab zwei Jahren unter SMN2-gerichteter Therapie zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-11",
-   "name": "PIXCLARA",
-   "wirkstoff": "FLORETYROSINE F-18",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "TELIX",
-   "kennzeichen": [
-    "NDA",
-    "Label Oct 09, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA218592",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc78b128-3768-4448-b019-61574db05714",
-   "indikation_en": "PIXCLARA is indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. PIXCLARA is a radioactive diagnostic drug indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. ( 1 ) 2",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Die FDA hat Floretyrosin F-18 (Pixclara) zur PET-Bildgebung zur Differenzierung von rezidivierendem oder progredientem Gliom von therapieassoziierten Veränderungen zugelassen."
   },
   {
    "stufe": "diga",
@@ -4266,6 +4287,8 @@
    ],
    "satz": "Für Ianalumab ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der Sjögren-Krankheit bei Erwachsenen eingereicht; die Behörde prüft.",
    "suchbar": true,
+   "usa": "2026-12-14",
+   "usa_name": "KHONDAYA",
    "studien": [
     {
      "pmid": "41363800",

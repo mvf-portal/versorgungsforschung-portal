@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43222272",
+  "journal": "JMIR Med Inform",
+  "year": "2026",
+  "author": "Graafsma J et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.2196/89326",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Sozialversicherungssystem mit Apotheken; direkt übertragbar auf deutsche Apothekenpraxis",
+  "title": "Computergestützte Warnmeldungen zu Antikoagulantien in Apotheken: niedrige Effizienz und Optimierungspotenzial",
+  "sum": "Eine niederländische Studie untersuchte die Effizienz von klinischen Entscheidungsunterstützungssystemen (CDSS) bei Meldungen zu Antikoagulantien in Apotheken während einer 1-Schicht-Erhebung.",
+  "result": "Von 2463 Warnmeldungen zu Antikoagulantien führten nur 0,0 % (IQR 2,4 %) zu einer Intervention; bei allen Medikamenten betrug die Effizienz 1,9 % (IQR 2,9 %). Mitarbeiter gaben durchschnittlich 1 Stunde und 54 Minuten pro Schicht für die Bewertung auf. Die niedrige Effizienz deutet auf Optimierungsbedarf hin, um die Patientensicherheit zu verbessern.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43219831",
+  "journal": "Palliat Support Care",
+  "year": "2026",
+  "author": "Heier L et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1017/S1478951526104623",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland/österreichische Strukturen, qualitative Versorgungsforschung; Aussagen zu psychosozialen Belastungen systemunabhängig relevant",
+  "title": "Psychische Belastung von Familien mit krebskrankem Elternteil: Trauer, Überforderung, Einsamkeit",
+  "sum": "Qualitative Studie mit 16 gesunden Elternteilen (9 Frauen, 7 Männer) zur alltäglichen emotionalen Belastung von Familien mit minderjährigen Kindern, bei denen ein Elternteil an Krebs erkrankt ist.",
+  "result": "Thematische Analyse von 27 Transkripten identifizierte drei Kernthemen: Endlichkeit und Trauer, Überforderung und Einsamkeit. Krebs der Eltern fungiert als chronischer systemischer Stressor, der Familiendynamiken persistent disrupted und kontinuierliche Adaptation erfordert.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43218495",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Ikuno M et al.",
+  "pubdate": "30.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12913-026-15698-2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Japan (steuerfinanziertes System); begrenzt – Vertrauensfaktoren aber für deutsches Versorgungssystem relevant",
+  "title": "Vertrauensfaktoren in der Arzt-Patient-Beziehung: Wartezeiten und Beratungsdauer spielen Rolle",
+  "sum": "Querschnittsstudie mit 2.173 japanischen Erwachsenen mit chronischen Erkrankungen zur Assoziation zwischen Zugangsmerkmalen und Patientenvertrauen (Trust100-Skala, 0–100).",
+  "result": "Mittleres Vertrauen 66,8 ± 0,66; Wartezeit zeigte schwache negative Assoziation (adj. p=0,073, partielles R²=0,0043). Post-hoc: Patienten mit ≥3 Min. Beratungszeit wiesen 7,69 Punkte höheres Vertrauen auf (95 %-CI 6,10–9,27). Gemessene Variablen erklärten Vertrauen schwach.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43218481",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Wiik AB et al.",
+  "pubdate": "30.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12913-026-15748-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Skandinavien, aber Personalentwicklung und Pflegequalität systemunabhängig relevant; begrenzte Übertragung der Vergütungsstrukturen",
+  "title": "Fachkompetenz von Pflegekräften senkt Notfalltransporte in norwegischen Altenheimen",
+  "sum": "Norwegische Kohortenstudie mit 76.140 Altenheimbewohnern (2017–2022) zur Assoziation zwischen Personalmerkmalen und dem Risiko eines Notfalltransfers.",
+  "result": "Jedes Jahrzehnt längerer Berufserfahrung reduzierte das Transferrisiko um etwa 5–6 % (Hazard Ratio 0,95 für Männer, 0,94 für Frauen, beide p<0,001). Höhere Personalfluktuation war bei Frauen mit erhöhtem Transferrisiko assoziiert (HR 1,01 pro 10 %-Punkte Jahresumsatz, p=0,035). Fehlzeiten waren nicht signifikant.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43218469",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Ospelt M et al.",
+  "pubdate": "29.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12913-026-15738-x",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweiz (ähnliche Sozialversicherung); qualitative Versorgungsforschung zu Nachsorgequalität und Langzeitfolgen übertragbar",
+  "title": "Versicherungs-, rechtliche und finanzielle Belastungen von Kinderkrebsüberlebenden in der Schweiz",
+  "sum": "Qualitative Fokusgruppenstudie mit 11 erwachsenen Krebsüberlebenden und 18 Eltern (von 17 Überlebenden) zur Erkundung von Versicherungs-, Rechts- und Finanzbelastungen nach Kinderkrebs.",
+  "result": "11 Fokusgruppen (29 Teilnehmer, 11 Transkripte). Thematische Inhaltsanalyse zeigte starke Verknüpfung von finanziellem Stress mit Versicherungsproblemen, begrenzte Leistungsabdeckung, Ablehnung von Behindertenleistungen und reduzierter Arbeitsfähigkeit. Viele berichteten Diskriminierung und fehlende Unterstützung bei der Wahrnehmung ihrer Rechte.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
+  "pmid": "43218468",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Hellar A et al.",
+  "pubdate": "30.09.2026",
+  "added": "20.12.2026",
+  "doi": "10.1186/s12913-026-15769-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Subsahara-Afrika; begrenzte Übertragbarkeit – andere Ressourcenlage; Lücken zwischen Nutzung und effektiver Versorgungsdeckung aber systemunabhängig relevant",
+  "title": "Antenatalversorgung in Tansania: hohe Inanspruchnahme, aber Lücken bei essentiellen Interventionen",
+  "sum": "Sekundäranalyse von Routinedaten aus 6 tansanischen Gesundheitseinrichtungen (Jan. 2023–Aug. 2024) zu Unterschieden in der Umsetzung von Antenatalinterventionen trotz hoher ANC4+-Abdeckung.",
+  "result": "5.936 schwangere Frauen in 149 Gruppen-ANC-Kohorten; ANC4+-Abdeckung 90,2–95,0 %, Blutdruckmessung 100 %. Deutlich höhere Variation bei vorbeugenden Interventionen: IPTp3+ 60,1–86,3 %, Eisenfolat-Supplementation 75,0–92,7 %, HIV/Syphilis-Test 59,9–95,0 %, Urintest 30,1–62,7 %. Composite-Performance-Scores 80,1–91,9 %.",
+  "aufgenommen": "2026-12-22"
+ },
+ {
   "pmid": "43216474",
   "journal": "Patient Educ Couns",
   "year": "2026",
