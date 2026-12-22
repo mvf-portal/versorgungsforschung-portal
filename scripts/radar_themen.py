@@ -1,17 +1,17 @@
 # -*- coding: utf-8 -*-
-"""Die fuenfzehn Themengebiete des Ausschreibungsradars - an einer Stelle.
+"""Die Themengebiete des Ausschreibungsradars - an einer Stelle.
 
 Entscheidung des Herausgebers vom 28.08.2026: Der Radar laeuft **einmal
 zentral** im Versorgungsforschungs-Hub und ist dort nach Themengebieten
-gegliedert (`ausschreibungen.html`). Die vierzehn Schwesterhubs suchen nicht
+gegliedert (`ausschreibungen.html`). Die Schwesterhubs suchen nicht
 selbst; sie zeigen in ihrer Kopfkarte nur die Zahl ihres Gebiets und verweisen
 auf die zentrale Seite (`scripts/radar_hinweis.py`).
 
-Warum zentral: Fuenfzehn Hubs, die dieselben drei Quellen abfragen, holen jede
-Nacht fuenfzehnmal dasselbe - und fuenfzehnmal muss ein Modell dieselben
-Kandidaten lesen. Der Unterschied liegt allein in der Auswahlregel, und die
-passt in eine Zeile je Gebiet. Aus fuenfzehn Laeufen wird so einer, aus
-fuenfzehn Fassungen des Wahrheitsstands eine.
+Warum zentral: Jeder Hub, der dieselben drei Quellen selbst abfragte, holte jede
+Nacht dasselbe noch einmal - und ein Modell muesste dieselben Kandidaten noch
+einmal lesen. Der Unterschied liegt allein in der Auswahlregel, und die passt
+in eine Zeile je Gebiet. Aus vielen Laeufen wird so einer, aus vielen
+Fassungen des Wahrheitsstands eine.
 
 Diese Datei ist die einzige Pflegestelle dafuer. Kommt ein Hub hinzu, gehoert
 er hier hinein. PORTALE in `knowledge-hubs/scripts/versand_bericht.py` kommt
@@ -49,7 +49,7 @@ in den betroffenen Regeln und sind keine Nebensache:
      Die Begruendung steht in der Diabetes-Regel.
 """
 
-# Die zentrale Seite, auf die alle vierzehn anderen Hubs verweisen. Der Anker
+# Die zentrale Seite, auf die alle anderen Hubs verweisen. Der Anker
 # ist der Slug des Themengebiets - deshalb traegt jede Rubrik dort eine id.
 ZENTRALE = "https://wissen.m-vf.de/ausschreibungen.html"
 
@@ -69,7 +69,7 @@ FEEDS = [
     "bekanntmachungen-internationales",
 ]
 
-# Die fuenfzehn Themengebiete in der Reihenfolge der Hub-Reihe.
+# Die Themengebiete in der Reihenfolge der Hub-Reihe.
 #   slug   - Anker auf der zentralen Seite und Kennung in ausschreibungen.json.
 #            MUSS dem SLUG in der portal.json des Hubs entsprechen: Daran
 #            findet scripts/radar_hinweis.py sein Gebiet wieder. Zwei heissen
@@ -457,8 +457,77 @@ einschlägig sind Pflanzen- und Tierzüchtung, bioinformatische Methodenarbeiten
 ohne klinische Fragestellung sowie Sequenziertechnik ohne
 Versorgungsbezug.""",
     },
+    # ------------------------------------------------------------------
+    # Schlafmedizin und Landmark-Studien, aufgenommen am 22.12.2026.
+    #
+    # Peter auf die Frage, ob der Landmark-Hub in die Netzleiste und
+    # Schlaf in dieses Radar gehoert: "Beide aufnehmen".
+    #
+    # ⚠ DIE ABGRENZUNGEN SIND ABGELEITET, NICHT EINZELN BESTAETIGT.
+    # Alle uebrigen Regeln dieser Datei hat der Herausgeber am
+    # 28.08.2026 Stueck fuer Stueck bestaetigt. Diese beiden stammen
+    # aus den Themenprofilen der Hubs (portal-vorlage/themen/
+    # schlaf.json und landmark.json, Felder kriterium_a und
+    # ausschluss) und, fuer den Zuschnitt von Schlaf, aus dem
+    # Regelsatz, den zulassungen_themen.py seit dem 18.12.2026 fuehrt.
+    # Wer sie aendert, aendert den Zuschnitt eines Hubs.
+    {
+        "slug": "schlaf",
+        "name": "Schlafmedizin",
+        "domain": "schlaf.m-vf.de",
+        "suche": ["sleep medicine", "sleep disorders research"],
+        "regel": """Einschlägig ist eine Ausschreibung, wenn sie Forschung
+zu Diagnostik, Therapie oder Versorgung bei Schlafstörungen fördert -
+Insomnie, Schlafapnoe, Narkolepsie und Hypersomnien, Restless-Legs-Syndrom,
+Parasomnien, Störungen des zirkadianen Rhythmus, Schichtarbeit und Schlaf -
+oder die Folgen gestörten Schlafs für Gesundheit, Arbeitsfähigkeit und
+Teilhabe; einschließlich der Versorgungswege: Schlaflabore und ihre
+Kapazitäten, ambulante Diagnostik, Verhaltenstherapie bei Insomnie,
+Beatmungstherapie und ihre Nachsorge.
+
+Die Insomnie gehört in beide Gebiete und ist hier NICHT ausgeschlossen -
+dieselbe Teilung wie im Hub: Steht die Schlafstörung im Mittelpunkt, gehört
+die Ausschreibung hierher; steht die psychische Grunderkrankung im
+Mittelpunkt, zu Psychische Gesundheit. Ebenso bei Narkolepsie und
+Restless Legs gegenüber der Neurologie.
+
+NICHT einschlägig sind Schlafphysiologie ohne klinischen Bezug, reine Tier-
+und Zellmodelle, die Apnoe Frühgeborener (das ist Kinder- und
+Jugendmedizin) sowie Validierungen von Fragebogen und Skalen ohne
+Versorgungsfrage.""",
+    },
+    {
+        "slug": "landmark",
+        "name": "Landmark-Studien",
+        "domain": "landmark.m-vf.de",
+        "suche": ["clinical trial funding", "randomized controlled trial"],
+        "regel": """Dieses Gebiet ist als einziges nicht nach einem Thema
+geschnitten, sondern nach der Art der Studie. Der Hub führt randomisierte
+Studien, Phase-III-Studien und systematische Zusammenfassungen mit hartem
+klinischem Endpunkt.
+
+Einschlägig ist eine Ausschreibung deshalb, wenn sie ausdrücklich die
+DURCHFÜHRUNG solcher Studien fördert und dabei offen für das Krankheitsbild
+ist - Förderlinien für klinische Studien und klinische Prüfungen,
+investigator-initiierte Studien, pragmatische und Versorgungsstudien mit
+Endpunkt Sterblichkeit, Krankheitslast oder Teilhabe, Studienzentren und
+Studienregister, systematische Übersichten und Metaanalysen mit solchen
+Endpunkten.
+
+Eine Ausschreibung, die an ein Krankheitsbild gebunden ist, gehört in
+dessen Gebiet und nicht hierher, auch wenn sie eine randomisierte Studie
+verlangt. Hierher gehört, was die Studie selbst zum Gegenstand hat.
+
+NICHT einschlägig sind Studien der Phasen I und II, Machbarkeits- und
+Pilotstudien, reine Methoden- und Biometrieforschung ohne eigene Studie,
+Register und Kohorten ohne Intervention sowie Förderung von Protokollen
+und Anträgen.""",
+    },
 ]
 
-# Alle Suchbegriffe der achtzehn Gebiete, entdoppelt und in fester Reihenfolge:
-# Der Pool wird einmal geholt und danach achtzehnmal befragt.
+# Alle Suchbegriffe aller Gebiete, entdoppelt und in fester Reihenfolge:
+# Der Pool wird einmal geholt und danach einmal je Gebiet befragt.
+#
+# ⚠ KEINE ZAHL IN DIESEM SATZ. Hier stand "achtzehn", als es achtzehn
+# Gebiete waren, und es blieb stehen, als es zwanzig wurden.
 SUCHE = list(dict.fromkeys(b for t in THEMEN for b in t["suche"]))

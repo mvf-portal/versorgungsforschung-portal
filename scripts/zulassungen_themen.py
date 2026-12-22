@@ -167,9 +167,11 @@ REGELN = {
     # 18.12.2026 noch nicht gebaut, Messung in
     # portal-vorlage/kandidaten/schlaf_ergebnis.md.
     #
-    # ⚠ DER SLUG IST EINE ANNAHME. Er MUSS dem SLUG in der
-    # portal.json des Hubs entsprechen, sobald die angelegt ist, sonst
-    # findet die Hinweiskarte ihr Gebiet nicht. Beim Bau nachsehen.
+    # Der Slug ist bestaetigt und nachgemessen: Der Hub ist gebaut,
+    # schlaf.m-vf.de ist live, und seine portal.json traegt SLUG
+    # "schlaf" (nachgesehen am 22.12.2026). Die Hinweiskarte findet ihr
+    # Gebiet. Seit dem 22.12.2026 fuehrt auch das Ausschreibungsradar
+    # das Gebiet schlaf, auf Peters Wort "Beide aufnehmen".
     "schlaf": ("Schlafmedizin", [
         r"\bsleep", r"insomnia", r"narcoleps", r"somnolence",
         r"sleepiness", r"restless legs", r"parasomnia", r"cataplexy",
