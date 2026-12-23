@@ -1,11 +1,11 @@
 {
- "stand": "22.12.2026",
+ "stand": "23.12.2026",
  "quelle": "Zulassungsradar des Versorgungsforschungs-Hubs, fortgeschrieben seit dem 18.12.2026",
  "hinweis": "zulassungen.json fuehrt nur die letzten 180 Tage. Diese Datei haelt jeden je gesehenen Eintrag fest. Es wird nie geloescht.",
  "zahlen": {
   "eintraege": 166,
-  "neu_in_diesem_lauf": 1,
-  "geaendert_in_diesem_lauf": 4,
+  "neu_in_diesem_lauf": 0,
+  "geaendert_in_diesem_lauf": 0,
   "nach_stufe": {
    "antrag": 69,
    "fda": 36,
@@ -42,7 +42,7 @@
    ],
    "satz": "Die FDA hat Ianalumab-bdux (KHONDAYA) zur Behandlung der schweren Sjögren-Krankheit bei Erwachsenen zugelassen.",
    "zuerst_gesehen": "22.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -62,7 +62,7 @@
    ],
    "satz": "",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -113,7 +113,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Yorlivi (Norucholic Acid) zur Behandlung der primär sklerosierenden Cholangitis bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -133,7 +133,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Talemqi (Taletrectinib adipat) zur Behandlung von Erwachsenen mit ROS1-positivem fortgeschrittenem nicht-kleinzelligem Lungenkarzinom.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -181,7 +181,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Secorzio (Enlicitide decanoate) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -218,7 +218,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Pimjetmi (Pimicotinib-hydrochlorid) zur Behandlung des Tenosynovialen Riesenzelltumors bei Erwachsenen und Jugendlichen ab 12 Jahren.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -240,7 +240,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Pasatru (Garetosmab) zur Behandlung der progressiven Ossifikation von Bindegeweben (Fibrodysplasia ossificans progressiva, FOP) bei Erwachsenen.",
    "zuerst_gesehen": "19.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -260,7 +260,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Lipfendra (Enlicitide decanoate) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -294,7 +294,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Bevqolva (Bevacizumab) zur Behandlung von Patienten mit fortgeschrittenen oder metastasierten Krebserkrankungen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -330,7 +330,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Beqalzi (Sonrotoclax) zur Behandlung von Erwachsenen mit rezidiviertem oder refraktärem Mantelzelllymphom.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -352,7 +352,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Fovlussea (Ranibizumab) zur Behandlung der neovaskularären altersbezogenen Makuladegeneration und weiterer visueller Beeinträchtigungen bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -374,7 +374,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -396,7 +396,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -433,7 +433,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -480,7 +480,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -502,7 +502,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -525,7 +525,7 @@
    ],
    "satz": "Die FDA hat Tirabrutinib (Velexbru) zur Behandlung des primären Lymphoms des Zentralnervensystems nach mindestens einer Vortherapie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -549,7 +549,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -571,7 +571,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -618,7 +618,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -641,7 +641,7 @@
    ],
    "satz": "Die FDA hat Bezuclastinib (Ekitna) in Kombination mit Sunitinib zur Behandlung von Patienten mit fortgeschrittenem gastrointestinalem Stroma-Tumor nach vorheriger Imatinib-Therapie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -664,7 +664,7 @@
    ],
    "satz": "Die FDA hat Giredestrant (Wilserdly) in Kombination mit Everolimus zur Behandlung von Erwachsenen mit ESR1-mutiertem, hormonrezeptorpositivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -687,7 +687,7 @@
    ],
    "satz": "Die FDA hat Ribitol (Welgemda) zur Behandlung der Muskeldystrophie Typ LGMD2I/R9 (Gliedergürtel-Muskeldystrophie) bei Patienten ab 30 kg Körpergewicht zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -711,7 +711,7 @@
    ],
    "satz": "Die FDA hat Cemdisiran (Livsayis) zur Behandlung der generalisierten Myasthenia gravis bei Erwachsenen mit Anti-Acetylcholinrezeptor-Antikörpern zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -734,7 +734,7 @@
    ],
    "satz": "Die FDA hat Venglustat (Infilbray) zur Behandlung neurologischer Manifestationen der Gaucher-Erkrankung Typ 3 zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -757,7 +757,7 @@
    ],
    "satz": "Die FDA hat Neladalkib (Nelkarmi) zur Behandlung von ALK-positivem, lokal fortgeschrittenem oder metastasiertem nicht-kleinzelligen Lungenkarzinom nach vorheriger ALK-TKI-Therapie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -780,7 +780,7 @@
    ],
    "satz": "",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -803,7 +803,7 @@
    ],
    "satz": "Die FDA hat Giredestrant (WILSERDLY) in Kombination mit Everolimus zur Behandlung von Erwachsenen mit Östrogen-Rezeptor-positivem, HER2-negativem, ESR1-mutiertem lokal fortgeschrittenem oder metastasiertem Brustkrebs zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -825,7 +825,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Rasonque (Daraxonrasib) zur Behandlung von Patienten mit metastasierendem Pankreasadenokarzinom nach mindestens einer vorangegangenen systemischen Therapie.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -845,7 +845,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Gevalka (Ensartinib-dihydrochlorid) zur Behandlung von Erwachsenen mit ALK-positivem fortgeschrittenem nicht-kleinzelligem Lungenkarzinom.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -893,7 +893,7 @@
    ],
    "satz": "Pebrilzo (Pertuzumab) ist zur Kombinationsbehandlung HER2-positiver Mammakarzinome indiziert: neoadjuvant und adjuvant bei frühen Stadien mit Rezidivrisiko sowie bei metastasierten oder lokal rezidivierenden Formen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -931,7 +931,7 @@
    ],
    "satz": "Die FDA hat Gefurulimab-gaks (Klygefa) zur Behandlung der generalisierten Myasthenia gravis bei Erwachsenen mit Anti-Acetylcholinrezeptor-Antikörpern zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -965,7 +965,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Zybrivo (Sintilimab) zur Behandlung des nicht-plattenepithelialen nicht-kleinzelligen Lungenkarzinoms bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -985,7 +985,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von VaxRabeo (Rabies-Virus inaktiviert, Stamm WISTAR) zur Prä- und Postexpositionsprophylaxe gegen Tollwut.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -1005,7 +1005,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Sepalna (Senaparib) zur Erhaltungstherapie des fortgeschrittenen epithelialen hochgradig malignen Ovarialkarzinoms, Eileiterkarzinoms oder primären Peritonealkarzinoms.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -1039,7 +1039,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Ruxolitinib Zentiva (Ruxolitinib-Hemifumarat) zur Behandlung von Myelofibrose, Polycythaemia vera und Graft-versus-Host-Disease bei Erwachsenen und Kindern.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -1080,7 +1080,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Ruxolitinib Krka (Ruxolitinib-hydrochlorid) zur Behandlung von Myelofibrose und Polycythaemia vera bei Erwachsenen sowie chronischer Graft-versus-Host-Disease bei Erwachsenen und Kindern.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -1115,7 +1115,7 @@
     "begriff": "Klygefa"
    },
    "zuerst_gesehen": "19.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -1136,7 +1136,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Inijaq (Tofacitinib-Citrat) zur Behandlung von rheumatoider Arthritis, Psoriasis-Arthritis, Spondylitis ankylosans und Colitis ulcerosa sowie juveniler idiopathischer Arthritis ab 2 Jahren.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -1156,7 +1156,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Garzulys (Insulin aspart) zur Behandlung des Diabetes mellitus ab einem Alter von 1 Jahr.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -1197,7 +1197,7 @@
     "begriff": "Frehemgo"
    },
    "zuerst_gesehen": "19.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -1217,7 +1217,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Fondaparinux sodium Evumed (Fondaparinux-Natrium) zur Prävention venöser Thromboembolien, Behandlung von Venenthrombosen und Lungenembolien sowie zur Behandlung instabiler Angina pectoris und Myokardinfarkt.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -1237,7 +1237,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Donrafylix (Insulin aspart) zur Behandlung des Diabetes mellitus ab einem Alter von 1 Jahr.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -1285,7 +1285,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Baxfendy (Baxdrostat) zur Behandlung der Hypertonie bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -1333,7 +1333,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Aumseqa (Aumolertinib) zur Behandlung des nicht-kleinzelligen Lungenkarzinoms bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "mvf": {
     "beitraege": [
      {
@@ -1384,7 +1384,7 @@
    ],
    "satz": "Die FDA hat Pimicotinib (Pimjetmi) zur Behandlung symptomatischer Tenosynovialriesenzelltumoren zugelassen, wenn eine chirurgische Resektion funktionelle Einschränkungen verschärfen würde.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -1408,7 +1408,7 @@
    ],
    "satz": "Die FDA hat Asundexian (Sunharbo) zur Schlaganfallprophylaxe nach nicht-kardioembolischem ischämischem Schlaganfall oder transitorisch-ischämischer Attacke in Kombination mit Thrombozytenaggregationshemmern zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1439,7 +1439,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1463,7 +1463,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1510,7 +1510,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1545,7 +1545,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1594,7 +1594,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1643,7 +1643,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1674,7 +1674,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1715,7 +1715,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1768,7 +1768,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -1790,7 +1790,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Lynavoy (Linerixibat) zur Behandlung des cholestatischen Pruritus bei Patienten mit primärer biliärer Cholangitis.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -1813,7 +1813,7 @@
    ],
    "satz": "Die FDA hat Bepirovirsen (Hibsago) in Kombination mit Nukleosid(t)id-Analoga zur Behandlung der chronischen Hepatitis-B-Virus-Infektion bei Erwachsenen ohne Zirrhose zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -1835,7 +1835,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Yuviwel (Navepegritide) zur Behandlung der Achondroplasie bei Kindern.",
    "zuerst_gesehen": "19.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -1857,7 +1857,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Kizfizo (Temozolomid) zur Behandlung des Glioblastoma multiforme bei Erwachsenen und maligner Gliome bei Kindern.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -1878,7 +1878,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Foundayo (Orforglipron-hemicalcium) zur Behandlung von Adipositas und Typ-2-Diabetes mellitus bei Erwachsenen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -1901,7 +1901,7 @@
    ],
    "satz": "Die FDA hat Pritelivir (Hovilpri) zur Behandlung von acyclovir-refraktären mukokutanen Herpes-simplex-Virus-Infektionen bei immungeschwächten Erwachsenen zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1950,7 +1950,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -1974,7 +1974,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2023,7 +2023,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2071,7 +2071,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2104,7 +2104,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2151,7 +2151,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "diga-streichung",
@@ -2174,7 +2174,7 @@
    ],
    "satz": "Una Health für Diabetes ist aus dem Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen gestrichen worden und wird nicht mehr von der gesetzlichen Krankenversicherung erstattet.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2197,7 +2197,7 @@
    ],
    "satz": "Die FDA hat Tiratricol (Emcitate) zur Behandlung der peripheren Thyreotoxikose bei MCT8-Mangel (Allan-Herndon-Dudley-Syndrom) zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2221,7 +2221,7 @@
    ],
    "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2245,7 +2245,7 @@
    ],
    "satz": "Die FDA hat Zilurgisertib-Fumarat (Atebrioz) zur Reduktion neuer heterotoper Ossifikationen bei Fibrodysplasia ossificans progressiva zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "diga",
@@ -2268,7 +2268,7 @@
    ],
    "satz": "Pia-App bei Regelschmerzen ist vorläufig zur Erprobung in das Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen aufgenommen worden und damit auf Rezept erstattungsfähig.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2291,7 +2291,7 @@
    ],
    "satz": "Die FDA hat Insulin Efsitora alfa-gobe (Onswik) zur Verbesserung der Glykämiekontrolle bei Typ-2-Diabetes zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2314,7 +2314,7 @@
    ],
    "satz": "Die FDA hat Lirafugratinib (LYRFIGTU) zur Behandlung des vorbehandelten, nicht resektablen lokal fortgeschrittenen oder metastasierten Cholangiokarzinoms mit FGFR2-Fusion zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2337,7 +2337,7 @@
    ],
    "satz": "Nezglyal (Leriglitazone) ist zur Behandlung der zerebralen Adrenoleukodystrophie bei Männern mit Adrenoleukodystrophie im Alter von 2 bis 12 Jahren mit nicht gadoliniumanreichernden Läsionen und Neurological Functional Score 0 oder 1 zugelassen.",
    "zuerst_gesehen": "19.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2357,7 +2357,7 @@
    ],
    "satz": "Zokovea (Ensitrelvir) ist in der EU zur Postexpositionsprophylaxe von COVID-19 bei Erwachsenen und Jugendlichen ab 12 Jahren zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2377,7 +2377,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Ubeslo (Obicetrapib-hemicalcium) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2398,7 +2398,7 @@
    ],
    "satz": "Tafamidis Accord (Tafamidis) ist zur Behandlung der hereditären Transthyretin-Amyloidose mit Kardiomyopathie bei Erwachsenen zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2419,7 +2419,7 @@
    ],
    "satz": "Susvimo (Ranibizumab) ist zur Behandlung der neovaskulären feuchten Makuladegeneration bei Erwachsenen mit stabiler Erkrankung nach vorheriger VEGF-Inhibitor-Therapie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2439,7 +2439,7 @@
    ],
    "satz": "Ruxolitinib Viatris (Ruxolitinib-Hemifumarat) ist zur Behandlung der Myelofibrose, Polycythaemia vera und akuten sowie chronischen Graft-versus-Host-Disease indiziert.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2459,7 +2459,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Lyrokaul (Lerodalcibep) zur Behandlung der primären Hypercholesterinämie und gemischten Dyslipidämie als Zusatztherapie zur Diät.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2479,7 +2479,7 @@
    ],
    "satz": "Icotyde (Icotrokinra-hydrochlorid) ist zur Behandlung der mittelschweren bis schweren Plaque-Psoriasis bei Erwachsenen und Jugendlichen ab 12 Jahren mit Körpergewicht von mindestens 40 kg zugelassen, die für eine Systemtherapie in Frage kommen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2499,7 +2499,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Evlarco (Obicetrapib/Ezetimib) zur Behandlung der primären Hypercholesterinämie oder gemischten Dyslipidämie.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -2521,7 +2521,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Lifyorli (Relacorilant) zur Behandlung von Erwachsenen mit platinumresistentem epithelialem Ovarialkarzinom, Eileiterkarzinom oder primärem Peritonealkarzinom.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -2541,7 +2541,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Adcomfo (Omalizumab) zur Behandlung von Asthma, chronischer Rhinosinusitis mit Nasenpolypen und chronischer spontaner Urtikaria.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "diga",
@@ -2563,7 +2563,7 @@
    ],
    "satz": "ACTICORE1 ist vorläufig zur Erprobung in das Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen aufgenommen worden und damit auf Rezept erstattungsfähig.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2612,7 +2612,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2635,7 +2635,7 @@
    ],
    "satz": "Die FDA hat Floretyrosin F-18 (Pixclara) zur PET-Bildgebung zur Differenzierung von rezidivierendem oder progredientem Gliom von therapieassoziierten Veränderungen zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2660,7 +2660,7 @@
    ],
    "satz": "Die FDA hat Apitegromab-MSTN (ISEMBYLD) zur Behandlung der spinalen Muskelatrophie bei Patienten ab zwei Jahren unter SMN2-gerichteter Therapie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "diga",
@@ -2682,7 +2682,7 @@
    ],
    "satz": "Frieda Menova ist vorläufig zur Erprobung in das Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen aufgenommen worden und damit auf Rezept erstattungsfähig.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2705,7 +2705,7 @@
    ],
    "satz": "Die FDA hat Camizestrant (Etcamah) in Kombination mit CDK4/6-Inhibitoren zur Behandlung von HR-positiven, HER2-negativen lokal fortgeschrittenen oder metastasierten Mammakarzinomen bei ESR1-Mutation zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2728,7 +2728,7 @@
    ],
    "satz": "Die FDA hat Zilganersen-Natrium (Zanvastro) zur Behandlung der Alexander-Krankheit zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2751,7 +2751,7 @@
    ],
    "satz": "Die FDA hat Rusfertide Acetate (MIMRYLO) zur Behandlung der Erythrozytose bei Polycythemia vera zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2771,7 +2771,7 @@
    ],
    "satz": "Denosumab Ascend (Denosumab) ist zugelassen zur Prävention skelettbezogener Ereignisse bei Erwachsenen mit fortgeschrittenen Malignomen mit Knochenbefall und zur Behandlung von Riesenzelltumoren des Knochens.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2794,7 +2794,7 @@
    ],
    "satz": "Die FDA hat Brepocitinib-Tosylat (Lisraya) zur Behandlung der Dermatomyositis bei erwachsenen Patienten zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2817,7 +2817,7 @@
    ],
    "satz": "Die FDA hat Daraxonrasib (Rasonque) zur Behandlung des metastasierten Pankreasadenokarzinoms bei Patienten mit vorheriger Systemtherapie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2838,7 +2838,7 @@
    ],
    "satz": "Hopledo (Levodopa/Carbidopa) ist zur Behandlung von Parkinson-Patienten mit moderaten bis schweren Motorfluktuationen indiziert, die auf orale Levodopa/DDC-Inhibitor-Therapie nicht ausreichend ansprechen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2861,7 +2861,7 @@
    ],
    "satz": "Daybu (Trofinetide) ist zur Behandlung neurobehavioraler Symptome des Rett-Syndroms bei Patienten ab 5 Jahren zugelassen.",
    "zuerst_gesehen": "19.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -2881,7 +2881,7 @@
    ],
    "satz": "Aujemflu (Influenza-A(H1N1)-, A(H3N2)- und B(Victoria)-Virus-Antigene) ist zur Prophylaxe der Influenza bei Erwachsenen ab 50 Jahren zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -2905,7 +2905,7 @@
    ],
    "satz": "Die FDA hat Garetosmab-grts (PASATRU) zur Reduktion neuer heterotoper Ossifikationen und klinisch bewerteter Schübe bei Fibrodysplasia ossificans progressiva zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2927,7 +2927,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -2973,7 +2973,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3008,7 +3008,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -3031,7 +3031,7 @@
    ],
    "satz": "Die FDA hat Iberdomide (ZENBEXUS) in Kombination mit Daratumumab und Dexamethason zur Behandlung des multiplen Myeloms zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3062,7 +3062,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda-wartet",
@@ -3084,7 +3084,7 @@
    ],
    "satz": "",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3135,7 +3135,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3159,7 +3159,7 @@
    "suchbar": true,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3181,7 +3181,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3203,7 +3203,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3244,7 +3244,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "diga",
@@ -3266,7 +3266,7 @@
    ],
    "satz": "isi PMS App ist vorläufig zur Erprobung in das Verzeichnis erstattungsfähiger digitaler Gesundheitsanwendungen aufgenommen worden und damit auf Rezept erstattungsfähig.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -3291,7 +3291,7 @@
    ],
    "satz": "Die FDA hat Oveporexton (Orzeyful) zur Behandlung der Narkolepsie Typ 1 mit Kataplexie bei Erwachsenen zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -3314,7 +3314,7 @@
    ],
    "satz": "Die FDA hat Centanafadin-Hydrochlorid (SIMTRIYO) zur Behandlung der Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung bei Erwachsenen und Kindern ab 6 Jahren zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -3335,7 +3335,7 @@
    ],
    "satz": "Colchicine Agepha Pharma (Colchicin) ist zur Sekundärprävention atherothrombotischer Ereignisse bei Erwachsenen mit seit mindestens 6 Monaten stabiler Koronararterienerkrankung zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -3355,7 +3355,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Riociguat Accord (Riociguat) zur Behandlung der chronisch-thromboembolischen pulmonalen Hypertonie und pulmonalarteriellen Hypertonie bei Erwachsenen sowie PAH bei Kindern ab 6 Jahren.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -3378,7 +3378,7 @@
    ],
    "satz": "Die FDA hat Zidesamtinib (JIDEYTRO) zur Behandlung von Erwachsenen mit lokal fortgeschrittenem oder metastasiertem ROS1-positivem Adenokarzinom der Lunge zugelassen, die einen vorangegangenen ROS1-Kinase-Inhibitor erhalten haben.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -3398,7 +3398,7 @@
    ],
    "satz": "Etcamah (Camizestrant) in Kombination mit einem CDK4/6-Inhibitor ist für Patientinnen mit ER-positivem, HER2-negativem lokal fortgeschrittenem oder metastasiertem Mammakarzinom und nachgewiesener ESR1-Mutation ohne Krankheitsprogression unter Erstlinien-Endokrinotherapie mit CDK4/6-Inhibitor indiziert.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3446,7 +3446,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3468,7 +3468,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3517,7 +3517,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3541,7 +3541,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3590,7 +3590,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -3612,7 +3612,7 @@
    ],
    "satz": "Vislyfa (Ranibizumab) ist bei Erwachsenen zur Behandlung der feuchten altersbezogenen Makuladegeneration, diabetischen Makulaödem, proliferativen diabetischen Retinopathie, Makulaödem nach Netzhautvenenverschluss und choroidalen Neovaskularisation zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -3635,7 +3635,7 @@
    ],
    "satz": "Vijoice (Alpelisib) ist zur Behandlung von Patienten mit schweren oder lebensbedrohlichen Manifestationen des PIK3CA-assoziierten Overgrowth Spectrum (PROS) zugelassen.",
    "zuerst_gesehen": "19.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -3655,7 +3655,7 @@
    ],
    "satz": "Liraglutide STADA (Liraglutide) ist zur Behandlung von Typ-2-Diabetes mellitus bei unzureichender Kontrolle durch Diät und Bewegung bei Erwachsenen, Jugendlichen und Kindern ab 10 Jahren zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -3678,7 +3678,7 @@
    ],
    "satz": "Die FDA hat Enlicitide Decanoate (Lipfendra) zur Senkung von LDL-Cholesterin bei Hypercholesterinämie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -3698,7 +3698,7 @@
    ],
    "satz": "Jascayd (Nerandomilast) ist zur Behandlung der idiopathischen Lungenfibrose und progressiven Lungenfibrose bei Erwachsenen zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -3718,7 +3718,7 @@
    ],
    "satz": "Ablymico (Liraglutid) ist in der EU zur Behandlung der Gewichtskontrolle zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -3741,7 +3741,7 @@
    ],
    "satz": "Die FDA hat Gedatolisib (Revtorpyk) in Kombination mit Fulvestrant zur Behandlung von HR-positiven, HER2-negativen lokal fortgeschrittenen oder metastasierten Mammakarzinomen ohne PIK3CA-Mutation zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -3764,7 +3764,7 @@
    ],
    "satz": "Die FDA hat Atacicept-VYMJ (Trutakna) zur Verringerung der Proteinurie bei primärer Immunglobulin-A-Nephropathie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "zulassung",
@@ -3786,7 +3786,7 @@
    ],
    "satz": "Itvisma (Onasemnogene abeparvovec) ist zur Behandlung der spinalen Muskelatrophie Typ 5q mit bi-allelischer SMN1-Gen-Mutation bei Patienten ab 2 Jahren zugelassen.",
    "zuerst_gesehen": "19.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "fda",
@@ -3809,7 +3809,7 @@
    ],
    "satz": "Die FDA hat Veligrotug-vvze (Lumvoa), einen IGF-1-Rezeptor-Inhibitor, zur Behandlung der thyreoidalen Orbitopathie zugelassen.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "gutachten",
@@ -3829,7 +3829,7 @@
    ],
    "satz": "Der CHMP empfiehlt die Zulassung von Onswik (Insulin efsitora alfa) zur Behandlung des Diabetes mellitus Typ 2.",
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3876,7 +3876,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3923,7 +3923,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -3964,7 +3964,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4008,7 +4008,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4031,7 +4031,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4082,7 +4082,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4106,7 +4106,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4153,7 +4153,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4182,7 +4182,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4232,7 +4232,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4257,7 +4257,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4304,7 +4304,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4353,7 +4353,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4402,7 +4402,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4451,7 +4451,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4486,7 +4486,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4517,7 +4517,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4564,7 +4564,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026",
+   "zuletzt_gesehen": "23.12.2026",
    "usa": "2026-12-14",
    "usa_name": "KHONDAYA"
   },
@@ -4607,7 +4607,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4642,7 +4642,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4689,7 +4689,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4713,7 +4713,7 @@
    "suchbar": true,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4742,7 +4742,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4764,7 +4764,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4816,7 +4816,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4853,7 +4853,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4877,7 +4877,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4911,7 +4911,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -4958,7 +4958,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -5005,7 +5005,7 @@
     }
    ],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   },
   {
    "stufe": "antrag",
@@ -5029,7 +5029,7 @@
    "suchbar": false,
    "studien": [],
    "zuerst_gesehen": "18.12.2026",
-   "zuletzt_gesehen": "22.12.2026"
+   "zuletzt_gesehen": "23.12.2026"
   }
  ]
 }
