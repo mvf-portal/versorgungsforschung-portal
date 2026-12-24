@@ -1,5 +1,5 @@
 {
- "stand": "23.12.2026",
+ "stand": "24.12.2026",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
@@ -23,15 +23,39 @@
   "mvf_bekannt": 40,
   "mvf_neu": 40,
   "mvf_offen": 125,
-  "mvf_mit_bezug": 15,
+  "mvf_mit_bezug": 14,
   "mvf_vorher": 0,
-  "antrag_schon_usa": 14
+  "antrag_schon_usa": 13
  },
  "warnungen": [
+  "GLEMWAY: FDA-Zulassung, aber der Satz behauptet etwas ueber die EU oder die Erstattung - Satz entfernt",
   "mFlusiva: Wirkstoff 'subtype/strain' kommt im Satz nicht vor - Satz entfernt",
   "LEMBAZ: FDA-Zulassung, aber der Satz behauptet etwas ueber die EU oder die Erstattung - Satz entfernt"
  ],
  "eintraege": [
+  {
+   "stufe": "fda",
+   "datum": "2026-12-17",
+   "name": "GLEMWAY",
+   "wirkstoff": "SEMAGLUTIDE, CAGRILINTIDE",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "NOVO NORDISK INC",
+   "kennzeichen": [
+    "NDA",
+    "Label Dec 23, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220573",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74b84f50-f8c6-43f9-97a0-5e3f83b4990e",
+   "indikation_en": "GLEMWAY is a combination of semaglutide and cagrilintide indicated in combination with a reduced-calorie diet and increased physical activity to reduce excess body weight and maintain weight reduction long term in adults with obesity or adults with overweight in the presence of at least one weight-related comorbid condition. Semaglutide, one of the components of GLEMWAY, is indicated to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established CV disease and either obesity or overweight [see Clinical Studies ( 14.2 )] . The effectiveness of GLEMWAY in reducing the risk of major adverse CV events in adults with established CV disease and obesity or overweight has not been established. Limitations of Use GLEMWAY contains semaglutide and cagrilintide. Concomitant use with other semaglutide-containing products or any other glucagon-like peptide-1 (GLP-1) receptor agonist is not recommended. GLEMWAY is a combination of semaglutide, a glucagon-like peptide-1 (GLP-1) receptor agonist, and cagrilintide, an amylin analog, indicated in combination with a reduced-calorie diet and increased physical activity to reduce excess body weight and maintain weight reduction long term in adults with obesity or adults with overweight in the presence of at least one weight-related comorbid condition. ( 1 ) Semaglutide, one of the components of GLEMWAY, is indicated to reduce the risk of major adverse cardiovascular (CV) events (CV death, non-fatal myocardial infarction, or non-fatal stroke) in adults with established CV disease and either obesity or overweight. The effectiveness of GLEMWAY in reducing the risk of major adverse CV events in adults with established CV disease and obesity or overweight has not been established. ( 1 ) Limitations of Use : • GLEMWAY contains semaglutide and cagrilintide. Concomitant use with other semaglutide-containing products or any other GLP-1 receptor agonist is not recommended. ( 1 ) 2",
+   "hubs": [
+    "kardio",
+    "adipositas",
+    "neuro"
+   ],
+   "satz": ""
+  },
   {
    "stufe": "fda",
    "datum": "2026-12-14",
@@ -700,27 +724,6 @@
   {
    "stufe": "fda",
    "datum": "2026-11-17",
-   "name": "NELKARMI",
-   "wirkstoff": "NELADALKIB",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "NUVALENT",
-   "kennzeichen": [
-    "NDA",
-    "Label Nov 23, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220936",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbfdd79a-13c5-42f4-b8a2-4586f5b32c7b",
-   "indikation_en": "NELKARMI ™ (neladalkib) is indicated for the treatment of adult patients with locally advanced or metastatic ALK-positive non-small cell lung cancer (NSCLC) who have previously received the following therapy in the unresectable locally advanced or metastatic setting: 1 prior ALK TKI consisting of alectinib; or 2 or more prior ALK TKIs and platinum-based chemotherapy This indication is approved under accelerated approval based on tumor response rate and duration of response [see Clinical Studies ( 14.1 )] . Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial. NELKARMI is a kinase inhibitor indicated for the treatment of adult patients with locally advanced or metastatic ALK-positive non-small cell lung cancer (NSCLC) who have previously received the following therapy in the unresectable locally advanced or metastatic setting: 1 prior ALK TKI consisting of alectinib; or 2 or more prior ALK TKIs and platinum-based chemotherapy This indication is approved under accelerated approval based on tumor response rate and duration of response. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial. ( 1 ) 2",
-   "hubs": [
-    "onkologie"
-   ],
-   "satz": "Die FDA hat Neladalkib (Nelkarmi) zur Behandlung von ALK-positivem, lokal fortgeschrittenem oder metastasiertem nicht-kleinzelligen Lungenkarzinom nach vorheriger ALK-TKI-Therapie zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-11-17",
    "name": "LEMBAZ",
    "wirkstoff": "ADRABETADEX",
    "gebiet_mesh": "",
@@ -738,6 +741,27 @@
     "genom"
    ],
    "satz": ""
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-11-17",
+   "name": "NELKARMI",
+   "wirkstoff": "NELADALKIB",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "NUVALENT",
+   "kennzeichen": [
+    "NDA",
+    "Label Nov 23, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220936",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=cbfdd79a-13c5-42f4-b8a2-4586f5b32c7b",
+   "indikation_en": "NELKARMI ™ (neladalkib) is indicated for the treatment of adult patients with locally advanced or metastatic ALK-positive non-small cell lung cancer (NSCLC) who have previously received the following therapy in the unresectable locally advanced or metastatic setting: 1 prior ALK TKI consisting of alectinib; or 2 or more prior ALK TKIs and platinum-based chemotherapy This indication is approved under accelerated approval based on tumor response rate and duration of response [see Clinical Studies ( 14.1 )] . Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial. NELKARMI is a kinase inhibitor indicated for the treatment of adult patients with locally advanced or metastatic ALK-positive non-small cell lung cancer (NSCLC) who have previously received the following therapy in the unresectable locally advanced or metastatic setting: 1 prior ALK TKI consisting of alectinib; or 2 or more prior ALK TKIs and platinum-based chemotherapy This indication is approved under accelerated approval based on tumor response rate and duration of response. Continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial. ( 1 ) 2",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Die FDA hat Neladalkib (Nelkarmi) zur Behandlung von ALK-positivem, lokal fortgeschrittenem oder metastasiertem nicht-kleinzelligen Lungenkarzinom nach vorheriger ALK-TKI-Therapie zugelassen."
   },
   {
    "stufe": "zulassung",
@@ -1182,35 +1206,7 @@
    "hubs": [
     "diabetes"
    ],
-   "satz": "Der CHMP empfiehlt die Zulassung von Donrafylix (Insulin aspart) zur Behandlung des Diabetes mellitus ab einem Alter von 1 Jahr.",
-   "mvf": {
-    "beitraege": [
-     {
-      "titel": "Diabetes am Steuer, bei Kindern und Jugendlichen: Drei Patientenleitlinien der DDG",
-      "url": "https://www.monitor-versorgungsforschung.de/news/diabetes-am-steuer-bei-kindern-und-jugendlichen-drei-patientenleitlinien-der-ddg/",
-      "datum": "2026-12-14",
-      "stufe": "gebiet",
-      "begriff": "Diabetes"
-     },
-     {
-      "titel": "Finerenon vor Marktrückzug: Diabetes-Verbände fordern Versorgungslösung",
-      "url": "https://www.monitor-versorgungsforschung.de/news/finerenon-vor-marktrueckzug-diabetes-verbaende-fordern-versorgungsloesung/",
-      "datum": "2026-12-10",
-      "stufe": "gebiet",
-      "begriff": "Diabetes"
-     },
-     {
-      "titel": "Gestationsdiabetes: DGGG und DDG aktualisieren S3-Leitlinie",
-      "url": "https://www.monitor-versorgungsforschung.de/news/gestationsdiabetes-dggg-und-ddg-aktualisieren-s3-leitlinie/",
-      "datum": "2026-11-19",
-      "stufe": "gebiet",
-      "begriff": "Diabetes"
-     }
-    ],
-    "stufe": "gebiet",
-    "gesamt": 393,
-    "begriff": "Diabetes"
-   }
+   "satz": "Der CHMP empfiehlt die Zulassung von Donrafylix (Insulin aspart) zur Behandlung des Diabetes mellitus ab einem Alter von 1 Jahr."
   },
   {
    "stufe": "gutachten",
@@ -2138,27 +2134,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-23",
-   "name": "LYRFIGTU",
-   "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "ELEVAR",
-   "kennzeichen": [
-    "NDA",
-    "Label Dec 10, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220425",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c68ab3d3-c6ef-4a73-8021-d80aa1be22a9",
-   "indikation_en": "LYRFIGTU is indicated for the treatment of adults with previously treated, unresectable, locally advanced or metastatic cholangiocarcinoma harboring a fibroblast growth factor receptor 2 (FGFR2) fusion or other rearrangement [see Dosage and Administration (2.1) ]. LYRFIGTU is a kinase inhibitor indicated for the treatment of adults with previously treated, unresectable, locally advanced or metastatic cholangiocarcinoma harboring a FGFR2 fusion or other rearrangement. ( 1 , 2.1 ) 2",
-   "hubs": [
-    "onkologie"
-   ],
-   "satz": "Die FDA hat Lirafugratinib (LYRFIGTU) zur Behandlung des vorbehandelten, nicht resektablen lokal fortgeschrittenen oder metastasierten Cholangiokarzinoms mit FGFR2-Fusion zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-23",
    "name": "ONSWIK",
    "wirkstoff": "INSULIN EFSITORA ALFA-GOBE",
    "gebiet_mesh": "",
@@ -2176,6 +2151,27 @@
     "diabetes"
    ],
    "satz": "Die FDA hat Insulin Efsitora alfa-gobe (Onswik) zur Verbesserung der Glykämiekontrolle bei Typ-2-Diabetes zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-23",
+   "name": "LYRFIGTU",
+   "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "ELEVAR",
+   "kennzeichen": [
+    "NDA",
+    "Label Dec 10, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220425",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c68ab3d3-c6ef-4a73-8021-d80aa1be22a9",
+   "indikation_en": "LYRFIGTU is indicated for the treatment of adults with previously treated, unresectable, locally advanced or metastatic cholangiocarcinoma harboring a fibroblast growth factor receptor 2 (FGFR2) fusion or other rearrangement [see Dosage and Administration (2.1) ]. LYRFIGTU is a kinase inhibitor indicated for the treatment of adults with previously treated, unresectable, locally advanced or metastatic cholangiocarcinoma harboring a FGFR2 fusion or other rearrangement. ( 1 , 2.1 ) 2",
+   "hubs": [
+    "onkologie"
+   ],
+   "satz": "Die FDA hat Lirafugratinib (LYRFIGTU) zur Behandlung des vorbehandelten, nicht resektablen lokal fortgeschrittenen oder metastasierten Cholangiokarzinoms mit FGFR2-Fusion zugelassen."
   },
   {
    "stufe": "zulassung",
@@ -2717,26 +2713,6 @@
    "satz": "Die FDA hat Garetosmab-grts (PASATRU) zur Reduktion neuer heterotoper Ossifikationen und klinisch bewerteter Schübe bei Fibrodysplasia ossificans progressiva zugelassen."
   },
   {
-   "stufe": "fda-wartet",
-   "datum": "2026-08-13",
-   "name": "TAUKLARIFY",
-   "wirkstoff": "FLORQUINITAU F-18",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "CERVEAU LANTHEUS",
-   "kennzeichen": [
-    "NDA"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220496",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220496",
-   "indikation_en": "",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": ""
-  },
-  {
    "stufe": "fda",
    "datum": "2026-08-13",
    "name": "ZENBEXUS",
@@ -2756,6 +2732,26 @@
     "onkologie"
    ],
    "satz": "Die FDA hat Iberdomide (ZENBEXUS) in Kombination mit Daratumumab und Dexamethason zur Behandlung des multiplen Myeloms zugelassen."
+  },
+  {
+   "stufe": "fda-wartet",
+   "datum": "2026-08-13",
+   "name": "TAUKLARIFY",
+   "wirkstoff": "FLORQUINITAU F-18",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "CERVEAU LANTHEUS",
+   "kennzeichen": [
+    "NDA"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220496",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220496",
+   "indikation_en": "",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": ""
   },
   {
    "stufe": "antrag",
@@ -2856,7 +2852,14 @@
    ],
    "satz": "Für Encaleret (Encaleret) ist die Zulassung zur Behandlung von ADH1 bei Patienten ab 16 Jahren beantragt; die EMA prüft den Antrag.",
    "suchbar": true,
-   "studien": []
+   "studien": [
+    {
+     "pmid": "43228721",
+     "titel": "PTH-independent CaSR inhibition with the oral calcilytic encaleret improves calcium homeostasis in post-surgical hypoparathyroidism: a phase 2 open-label proof-of-concept trial",
+     "datum": "2026-12",
+     "journal": "Bone Res"
+    }
+   ]
   },
   {
    "stufe": "antrag",
@@ -3532,27 +3535,6 @@
     "genom"
    ],
    "satz": "Itvisma (Onasemnogene abeparvovec) ist zur Behandlung der spinalen Muskelatrophie Typ 5q mit bi-allelischer SMN1-Gen-Mutation bei Patienten ab 2 Jahren zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-06-26",
-   "name": "LUMVOA",
-   "wirkstoff": "VELIGROTUG-VVZE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "VIRIDIAN THERAPEUTICS INC",
-   "kennzeichen": [
-    "BLA",
-    "Label Dec 14, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-BLA761530",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11bc286a-5411-45af-af3f-69ad38efb610",
-   "indikation_en": "LUMVOA is indicated for the treatment of thyroid eye disease regardless of thyroid eye disease activity or duration. LUMVOA is an insulin-like growth factor-1 receptor inhibitor indicated for the treatment of thyroid eye disease regardless of thyroid eye disease activity or duration. ( 1 ) 2",
-   "hubs": [
-    "auge"
-   ],
-   "satz": "Die FDA hat Veligrotug-vvze (Lumvoa), einen IGF-1-Rezeptor-Inhibitor, zur Behandlung der thyreoidalen Orbitopathie zugelassen."
   },
   {
    "stufe": "gutachten",
@@ -4334,8 +4316,6 @@
    ],
    "satz": "Für Veligrotug ist bei der Europäischen Arzneimittel-Agentur ein Zulassungsantrag zur Behandlung der moderaten bis schweren Schilddrüsen-Augenkrankheit bei Erwachsenen eingereicht; die EMA prüft.",
    "suchbar": true,
-   "usa": "2026-06-26",
-   "usa_name": "LUMVOA",
    "studien": [
     {
      "pmid": "42223386",
