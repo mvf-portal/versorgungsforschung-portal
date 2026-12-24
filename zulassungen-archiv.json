@@ -4,8 +4,8 @@
  "hinweis": "zulassungen.json fuehrt nur die letzten 180 Tage. Diese Datei haelt jeden je gesehenen Eintrag fest. Es wird nie geloescht.",
  "zahlen": {
   "eintraege": 167,
-  "neu_in_diesem_lauf": 1,
-  "geaendert_in_diesem_lauf": 1,
+  "neu_in_diesem_lauf": 0,
+  "geaendert_in_diesem_lauf": 0,
   "nach_stufe": {
    "antrag": 69,
    "fda": 37,
