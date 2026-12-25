@@ -1,5 +1,5 @@
 {
- "stand": "24.12.2026",
+ "stand": "25.12.2026",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
@@ -724,27 +724,6 @@
   {
    "stufe": "fda",
    "datum": "2026-11-17",
-   "name": "LEMBAZ",
-   "wirkstoff": "ADRABETADEX",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "MANDOS",
-   "kennzeichen": [
-    "NDA",
-    "Label Nov 23, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220996",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff86030c-1e66-41b7-8b1f-d1397e94d81c",
-   "indikation_en": "LEMBAZ™ is indicated to reduce the risk of mortality in adult and pediatric patients, who weigh 7 kg or greater, with Niemann-Pick disease type C (NPC) with neurological manifestations that started at less than 6 years of age. LEMBAZ is indicated to reduce the risk of mortality in adult and pediatric patients, who weigh 7 kg or greater, with Niemann-Pick disease type C (NPC) with neurological manifestations that started at less than 6 years of age. ( 1 ) 2",
-   "hubs": [
-    "genom"
-   ],
-   "satz": ""
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-11-17",
    "name": "NELKARMI",
    "wirkstoff": "NELADALKIB",
    "gebiet_mesh": "",
@@ -762,6 +741,27 @@
     "onkologie"
    ],
    "satz": "Die FDA hat Neladalkib (Nelkarmi) zur Behandlung von ALK-positivem, lokal fortgeschrittenem oder metastasiertem nicht-kleinzelligen Lungenkarzinom nach vorheriger ALK-TKI-Therapie zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-11-17",
+   "name": "LEMBAZ",
+   "wirkstoff": "ADRABETADEX",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "MANDOS",
+   "kennzeichen": [
+    "NDA",
+    "Label Nov 23, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220996",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ff86030c-1e66-41b7-8b1f-d1397e94d81c",
+   "indikation_en": "LEMBAZ™ is indicated to reduce the risk of mortality in adult and pediatric patients, who weigh 7 kg or greater, with Niemann-Pick disease type C (NPC) with neurological manifestations that started at less than 6 years of age. LEMBAZ is indicated to reduce the risk of mortality in adult and pediatric patients, who weigh 7 kg or greater, with Niemann-Pick disease type C (NPC) with neurological manifestations that started at less than 6 years of age. ( 1 ) 2",
+   "hubs": [
+    "genom"
+   ],
+   "satz": ""
   },
   {
    "stufe": "zulassung",
@@ -2069,28 +2069,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-25",
-   "name": "ATEBRIOZ",
-   "wirkstoff": "ZILURGISERTIB FUMARATE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "MIRUM",
-   "kennzeichen": [
-    "NDA",
-    "Label Oct 12, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA221198",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f542e4b0-072a-42c6-80c9-5977054971e0",
-   "indikation_en": "ATEBRIOZ is indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ATEBRIOZ is an activin receptor-like kinase-2 (ALK2) inhibitor indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ( 1 ) 2.",
-   "hubs": [
-    "muskel",
-    "genom"
-   ],
-   "satz": "Die FDA hat Zilurgisertib-Fumarat (Atebrioz) zur Reduktion neuer heterotoper Ossifikationen bei Fibrodysplasia ossificans progressiva zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-25",
    "name": "JUVMO",
    "wirkstoff": "TAVAPADON",
    "gebiet_mesh": "",
@@ -2109,6 +2087,28 @@
     "neuro"
    ],
    "satz": "Die FDA hat Tavapadon (JUVMO) zur Behandlung der Parkinson-Krankheit bei Erwachsenen zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-25",
+   "name": "ATEBRIOZ",
+   "wirkstoff": "ZILURGISERTIB FUMARATE",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "MIRUM",
+   "kennzeichen": [
+    "NDA",
+    "Label Oct 12, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA221198",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f542e4b0-072a-42c6-80c9-5977054971e0",
+   "indikation_en": "ATEBRIOZ is indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ATEBRIOZ is an activin receptor-like kinase-2 (ALK2) inhibitor indicated to reduce the volume of total new heterotopic ossification (HO) in adults and pediatric patients aged 12 years and older with fibrodysplasia ossificans progressiva (FOP). ( 1 ) 2.",
+   "hubs": [
+    "muskel",
+    "genom"
+   ],
+   "satz": "Die FDA hat Zilurgisertib-Fumarat (Atebrioz) zur Reduktion neuer heterotoper Ossifikationen bei Fibrodysplasia ossificans progressiva zugelassen."
   },
   {
    "stufe": "diga",
@@ -2134,27 +2134,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-23",
-   "name": "ONSWIK",
-   "wirkstoff": "INSULIN EFSITORA ALFA-GOBE",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "ELI LILLY AND CO",
-   "kennzeichen": [
-    "BLA",
-    "Label Oct 01, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-BLA761408",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e02229e-262c-4e25-9240-9e9de4eb7c1d",
-   "indikation_en": "ONSWIK™ is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ONSWIK™ is a long-acting insulin analog indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) Limitations of Use: Not recommended for use in patients with type 1 diabetes mellitus due to increased risk of severe hypoglycemia ( 1 ) Limitations of Use ONSWIK is not recommended for use in patients with type 1 diabetes mellitus due to increased risk of severe hypoglycemia. [see Warnings and Precautions ( 5.2 )] . 2",
-   "hubs": [
-    "diabetes"
-   ],
-   "satz": "Die FDA hat Insulin Efsitora alfa-gobe (Onswik) zur Verbesserung der Glykämiekontrolle bei Typ-2-Diabetes zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-23",
    "name": "LYRFIGTU",
    "wirkstoff": "LIRAFUGRATINIB HYDROCHLORIDE",
    "gebiet_mesh": "",
@@ -2172,6 +2151,27 @@
     "onkologie"
    ],
    "satz": "Die FDA hat Lirafugratinib (LYRFIGTU) zur Behandlung des vorbehandelten, nicht resektablen lokal fortgeschrittenen oder metastasierten Cholangiokarzinoms mit FGFR2-Fusion zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-23",
+   "name": "ONSWIK",
+   "wirkstoff": "INSULIN EFSITORA ALFA-GOBE",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "ELI LILLY AND CO",
+   "kennzeichen": [
+    "BLA",
+    "Label Oct 01, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-BLA761408",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e02229e-262c-4e25-9240-9e9de4eb7c1d",
+   "indikation_en": "ONSWIK™ is indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ONSWIK™ is a long-acting insulin analog indicated as an adjunct to diet and exercise to improve glycemic control in adults with type 2 diabetes mellitus. ( 1 ) Limitations of Use: Not recommended for use in patients with type 1 diabetes mellitus due to increased risk of severe hypoglycemia ( 1 ) Limitations of Use ONSWIK is not recommended for use in patients with type 1 diabetes mellitus due to increased risk of severe hypoglycemia. [see Warnings and Precautions ( 5.2 )] . 2",
+   "hubs": [
+    "diabetes"
+   ],
+   "satz": "Die FDA hat Insulin Efsitora alfa-gobe (Onswik) zur Verbesserung der Glykämiekontrolle bei Typ-2-Diabetes zugelassen."
   },
   {
    "stufe": "zulassung",
@@ -2448,27 +2448,6 @@
   {
    "stufe": "fda",
    "datum": "2026-09-11",
-   "name": "PIXCLARA",
-   "wirkstoff": "FLORETYROSINE F-18",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "TELIX",
-   "kennzeichen": [
-    "NDA",
-    "Label Oct 09, 2026"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA218592",
-   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc78b128-3768-4448-b019-61574db05714",
-   "indikation_en": "PIXCLARA is indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. PIXCLARA is a radioactive diagnostic drug indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. ( 1 ) 2",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": "Die FDA hat Floretyrosin F-18 (Pixclara) zur PET-Bildgebung zur Differenzierung von rezidivierendem oder progredientem Gliom von therapieassoziierten Veränderungen zugelassen."
-  },
-  {
-   "stufe": "fda",
-   "datum": "2026-09-11",
    "name": "ISEMBYLD",
    "wirkstoff": "APITEGROMAB-MSTN",
    "gebiet_mesh": "",
@@ -2488,6 +2467,27 @@
     "genom"
    ],
    "satz": "Die FDA hat Apitegromab-MSTN (ISEMBYLD) zur Behandlung der spinalen Muskelatrophie bei Patienten ab zwei Jahren unter SMN2-gerichteter Therapie zugelassen."
+  },
+  {
+   "stufe": "fda",
+   "datum": "2026-09-11",
+   "name": "PIXCLARA",
+   "wirkstoff": "FLORETYROSINE F-18",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "TELIX",
+   "kennzeichen": [
+    "NDA",
+    "Label Oct 09, 2026"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA218592",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc78b128-3768-4448-b019-61574db05714",
+   "indikation_en": "PIXCLARA is indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. PIXCLARA is a radioactive diagnostic drug indicated for use with positron emission tomography (PET) to differentiate recurrent or progressive glioma from treatment-related change, in conjunction with other diagnostic evaluations, in adults and pediatric patients 1 month of age and older. ( 1 ) 2",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": "Die FDA hat Floretyrosin F-18 (Pixclara) zur PET-Bildgebung zur Differenzierung von rezidivierendem oder progredientem Gliom von therapieassoziierten Veränderungen zugelassen."
   },
   {
    "stufe": "diga",
@@ -2713,6 +2713,26 @@
    "satz": "Die FDA hat Garetosmab-grts (PASATRU) zur Reduktion neuer heterotoper Ossifikationen und klinisch bewerteter Schübe bei Fibrodysplasia ossificans progressiva zugelassen."
   },
   {
+   "stufe": "fda-wartet",
+   "datum": "2026-08-13",
+   "name": "TAUKLARIFY",
+   "wirkstoff": "FLORQUINITAU F-18",
+   "gebiet_mesh": "",
+   "atc": "",
+   "inhaber": "CERVEAU LANTHEUS",
+   "kennzeichen": [
+    "NDA"
+   ],
+   "gutachten": "",
+   "nummer": "FDA-NDA220496",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220496",
+   "indikation_en": "",
+   "hubs": [
+    "ohne-hub"
+   ],
+   "satz": ""
+  },
+  {
    "stufe": "fda",
    "datum": "2026-08-13",
    "name": "ZENBEXUS",
@@ -2732,26 +2752,6 @@
     "onkologie"
    ],
    "satz": "Die FDA hat Iberdomide (ZENBEXUS) in Kombination mit Daratumumab und Dexamethason zur Behandlung des multiplen Myeloms zugelassen."
-  },
-  {
-   "stufe": "fda-wartet",
-   "datum": "2026-08-13",
-   "name": "TAUKLARIFY",
-   "wirkstoff": "FLORQUINITAU F-18",
-   "gebiet_mesh": "",
-   "atc": "",
-   "inhaber": "CERVEAU LANTHEUS",
-   "kennzeichen": [
-    "NDA"
-   ],
-   "gutachten": "",
-   "nummer": "FDA-NDA220496",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220496",
-   "indikation_en": "",
-   "hubs": [
-    "ohne-hub"
-   ],
-   "satz": ""
   },
   {
    "stufe": "antrag",

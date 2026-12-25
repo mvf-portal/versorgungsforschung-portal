@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43239491",
+  "journal": "Health Promot Int",
+  "year": "2026",
+  "author": "Koelmans I et al.",
+  "pubdate": "31.10.2026",
+  "added": "24.12.2026",
+  "doi": "10.1093/heapro/daag187",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Pragmatic Clinical Trial"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Sozialversicherungssystem mit Beitragsfinanzierung",
+  "title": "Gesundheitskompetenz-Intervention in Gemeindezentren: Effektivität und Kosteneffektivität",
+  "sum": "Pragmatische stepped-wedge-Studie zur Effektivität und Kosteneffektivität einer co-creatierten Gesundheitskompetenz-Intervention für Erwachsene in fünf niederländischen Gemeinden mit Datenerhebung über neun Monate.",
+  "result": "Keine signifikanten Effekte auf primäre und sekundäre Outcomes; moderate bis hohe Wahrscheinlichkeit der Kosteneffektivität (75% bei €20.000/QALY bis 85% bei €80.000/QALY). Kosteneinsparungen resultierten überwiegend aus reduzierten Produktivitätskosten.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235378",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Liao M et al.",
+  "pubdate": "01.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15640-6",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Internationale Daten, Fragestellung aber systemunabhängig und für deutsches Setting relevant",
+  "title": "Digitale Rehabilitation nach Knieendoprothese: systematische Übersicht und Metaanalyse",
+  "sum": "Systematische Übersicht mit Metaanalyse von 36 RCTs (n=3.811) zu Effekten digitaler Rehabilitationsinterventionen vs. Standardversorgung nach Knieendoprothese.",
+  "result": "Statistisch signifikante Effekte zugunsten digitaler Interventionen für WOMAC-Score (SMD −0,33; 95%-KI −0,59 bis −0,06) und Knieflexion (SMD 0,30; 95%-KI 0,12–0,48), beide mit niedriger Evidenzsicherheit. Keine signifikanten Unterschiede für Schmerz, Knieextension oder TUG. Klinische Relevanz unklar.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235376",
+  "journal": "BMC Palliat Care",
+  "year": "2026",
+  "author": "Muehlensiepen F et al.",
+  "pubdate": "06.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12904-026-02362-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Routinedaten, direkt transferierbar auf Versorgungspraxis vor Ort",
+  "title": "Digitale Technologien in Hospiz- und Palliativversorgung: Nutzung und Haltungen von Fachpersonen",
+  "sum": "Nationale Querschnittsstudie unter 618 deutschen Palliativmedizinern zur Adoption, Haltung und wahrgenommenen Barrieren digitaler Gesundheitstechnologien in Hospiz- und Palliativversorgung.",
+  "result": "Etablierte Tools werden von >99% (Computer, E-Mail) bis 73% (elektronische Patientendokumentation) genutzt; patientenorientierte Technologien (<40%) untergenutzt. 75% nennen unzureichende technische Infrastruktur, 67% begrenzte digitale Kompetenz von Patienten als Barrieren. eHealth-Literacy hoch (M=4,31 auf 1–5-Skala).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235370",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Vo TN et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15734-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Qualitative Erkenntnisse zu Barrieren, Strategien und Unterstützungsbedarf international anwendbar",
+  "title": "Selbstmanagement bei Hypertonie und niedriger Gesundheitskompetenz: Perspektiven von Patienten und Fachpersonen",
+  "sum": "Qualitative Studie mit semi-strukturierten Interviews zu Erfahrungen und Barrieren beim Selbstmanagement hypertoner Patienten mit niedriger Gesundheitskompetenz in Vietnam.",
+  "result": "Drei Hauptthemen identifiziert: (1) Begrenzte Nutzung von Gesundheitsinformation und Selbstmanagement, (2) Gestaltung von Gesundheitspraktiken aus eigenen Ressourcen, (3) Bedarf für besseres Management. Persistente Barrieren reduzieren die Fähigkeit, Gesundheitsinformation anzuwenden.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235366",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Engen T et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15772-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nordeuropa (Norwegen), bedingt relevant für dezentralisierte deutsche Strukturen",
+  "title": "Hebammen im Rettungstransport: Erfahrungen bei Zentralisierung der Geburtshilfe",
+  "sum": "Qualitative Studie mit acht Hebammen zu ihren Erfahrungen bei der Begleitung schwangerer Frauen während des Transports zur Klinik nach norwegischer Zentralisierungspolitik.",
+  "result": "Vier Hauptthemen: (1) Entscheidungsfindung in Isolation, (2) Starke professionelle Identität, (3) Organisatorische Probleme und Stress durch Unsicherheit, (4) Sowohl belastendes als auch befähigendes Erleben. Forderung nach interdisziplinärer Zusammenarbeit und Unterstützungssystemen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235148",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Özer ZY et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15755-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Türkei, Erkenntnisse zu Katastrophenvorbereitung für Ausbildungsprogramme international relevant",
+  "title": "Residentenärzte als Katastrophenüberlebende und Versorger: Erlebnisse im türkischen Erdbeben 2023",
+  "sum": "Interpretativ-phänomenologische qualitative Studie mit 20 Assistenzärzten der Familienmedizin zu ihren Erfahrungen als sowohl Katastrophenüberlebende als auch Versorger während des Erdbebens 2023.",
+  "result": "Zwei Hauptthemen: (1) Existenzielle Störung und angefochtene berufliche Pflicht – persönliche und Familiensicherheitsrisiken destabilisierten Annahmen über Pflichtethik, (2) Übergang von klinischer Unvorbereitetheit zu systemischer Neubewertung. Versorgungsbereitschaft sollte praktisches Training mit psychologischer Unterstützung kombinieren.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43233489",
   "journal": "JMIR Hum Factors",
   "year": "2026",
