@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43240982",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Bünning F et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/bmjopen-2026-124999",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Studie mit deutschem Versorgungssystem, fünf Notaufnahmen",
+  "title": "Organisationsentwicklung in Notaufnahmen: Studie zu Diversität und Chancengleichheit",
+  "sum": "Partizipative Studie in fünf deutschen Notaufnahmen zur Erhebung von intersektionalen Disparitäten bei Patienten mit nicht-traumatischen Bauchschmerzen und zur Entwicklung von Organisationsansätzen zur Verbesserung der Versorgung.",
+  "result": "Studienprotokoll: geplant sind Experteninterviews (n=20), Patientenbefragung (n=576), ethnografische Beobachtungen (n=40), Mitarbeitendenbefragungen (n=25) und Patienteninterviews (n=20), ergänzt durch partizipative Workshops (n=6) zur Co-Entwicklung von Verbesserungsansätzen; Laufzeit Januar 2026 bis Dezember 2028.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235398",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Riihimies R et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15684-8",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Finnland - vergleichbar steuerfinanziertes Hausarzt-System, Validierung übertragbar",
+  "title": "Validität eines Patienten-Segmentierungsinstruments in der Diabetesversorgung",
+  "sum": "Validierungsstudie eines finnischen Patient-Segmentierungsinstruments (Navigator) bei 304 Diabetikern in der Primärversorgung mit Messungen zu Funktionsfähigkeit, Gesundheitszustand und gesundheitsbezogener Lebensqualität.",
+  "result": "Explorative Faktorenanalyse identifizierte vier Faktoren (Patientenstimmung, Patientenbefähigung, erfüllende Versorgung, Gesundheitszustand); signifikante Korrelationen zwischen Navigator-Dimensionen und Validierungsinstrumenten (WHODAS 2.0, Selbstbewertete Gesundheit, EQ-VAS, WBQ-12; alle p < 0,001) und chronischen Erkrankungen, Medikation, HbA1c, UACR, Rauchen und BMI (alle p < 0,05).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235390",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Neziraj M et al.",
+  "pubdate": "18.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-16379-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden - Hausarzt-System mit starkem Public-Health-Fokus, Altenheim-Versorgung teilweise übertragbar",
+  "title": "Machbarkeitsstudie eines Schulungsinterventions in schwedischen Altenheimen",
+  "sum": "Konvergente Mixed-Methods-Studie zur Bewertung von Fidelität und Akzeptanz einer Schulungsintervention (STAIR OF KNOWLEDGE) zur Prävention von Dekubiti, Mangelernährung, schlechter Mundgesundheit und Stürzen bei älteren Menschen in vier schwedischen Altenheimen.",
+  "result": "Fragebogenrücklauf n=84 Mitarbeitende mit hoher selbstberichteter Interventionstreue; qualitative Interviews (n=11, bestehend aus 7 Einzelinterviews und 4 Fokusgruppen mit 19 Teilnehmenden) zeigten Akzeptanz, identifizierten aber organisatorische/umweltbedingte Barrieren und technische Herausforderungen; Pflegefachpersonen waren unterrepräsentiert.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235177",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Kim H et al.",
+  "pubdate": "01.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15699-1",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Evidenz mit hohem Abstraktionsniveau, Erkenntnisse für deutsches System generalisierbar",
+  "title": "Patient- und familienorientierte Versorgung: Umbrella Review über alle Versorgungssettings",
+  "sum": "Aktualisierte Umbrella Review systematischer Reviews über Patient- und Family-Centered Care (PFCC) in akuter, ambulanter und Langzeitversorgung mit Synthese von Versorgungselementen, Liefermodalitäten und Outcomes.",
+  "result": "63 systematische Reviews eingeschlossen (21 akut, 35 ambulant, 7 Langzeit); akute Versorgung betont Familieninvolvement und Edukation, ambulante Versorgung zeigt breiteste Palette von PFCC-Elementen und Outcomes (Selbstwirksamkeit, Autonomie, Lebensqualität, Angehörigen-Outcomes); Langzeitversorgung weniger auf Familienoutcomes fokussiert; persönliche Treffen überwiegen, hybrid/digital konzentriert in ambulanter Versorgung.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235162",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Jha MK et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15782-7",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Niedriges Einkommenland - demonstriert Systemproblem; Erkenntnisse zu Implementierungsbarrieren relevant für Deutschland",
+  "title": "Psychische Gesundheit in der Primärversorgung: Effekt von mhGAP-Training auf Datenqualität",
+  "sum": "Vergleichende Mixed-Methods-Studie in 28 nepalesischen Primärversorgungseinrichtungen (14 mhGAP-geschult, 14 ungeschult) zur Bewertung der Routine-Berichterstattung psychischer Gesundheitsindizes über 12 Monate.",
+  "result": "Vollständigkeit der psychischen Gesundheitsberichte betrug 0% in beiden Gruppen; Aktualität war hoch in mhGAP-geschulten (100%) und ungeschulten (96,4%) Einrichtungen; Genauigkeit nicht nachgewiesen in allen Einrichtungen; strukturelle Vorbereitung war in mhGAP-geschulten höher, aber Gesamtperformanz in Berichtserstattung war in beiden Gruppen schlecht – Training allein reicht ohne Supervision, Systemkoordination und Integration nicht aus.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235140",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Achame MS et al.",
+  "pubdate": "01.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15749-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Äthiopien - anderes Gesundheitssystem; patientenorientierte Perspektive aber systemunabhängig relevant",
+  "title": "Erlebte Erfahrungen von Patienten mit Hypertonie in Äthiopien",
+  "sum": "Deskriptive phänomenologische Studie zu gelebten Erfahrungen von Hypertoniekranken (n=11) in einem äthiopischen Krankenhaus mit Fokus auf emotionale Reaktionen, Bewältigungsstrategien und psychosoziale Aspekte.",
+  "result": "Aus 11 Interviews (Datensättigung nach 11 statt geplanter 15) sechs Hauptthemen extrahiert: Diagnose und erste Reaktionen, Managementstrategien und Gesundheitspraktiken, Unterstützungssysteme und Beziehungen, emotionale Gesundheit und Wohlbefinden, Barrieren und zukünftige Sorgen; komplex Zusammenspiel zwischen emotionalen Reaktionen, Bewältigungsstrategien, sozialer Unterstützung und zukünftigen Sorgen identifiziert.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43239491",
   "journal": "Health Promot Int",
   "year": "2026",
