@@ -2314,7 +2314,7 @@ a.mvf-dach-karte:hover{border-color:var(--brand);transform:translateY(-2px);
       <div class="studies-ki"><span class="ki-pille">Von KI ausgewählt und zusammengefasst</span></div>
       <div class="studies-claim">mit Bezug zu Deutschland ausgewählt</div>
       <div class="studies-status" id="studiesStatus" hidden></div>
-      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues — an Wochenenden häufig —, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Ausgewählt wird nach Übertragbarkeit auf das deutsche Versorgungssystem; dafür ordnet die Auswahl die Gesundheitssysteme nach Vergleichbarkeit: hoch bei DACH, Niederlanden, Belgien und Frankreich (Sozialversicherung), mittel bei Skandinavien, Großbritannien, Kanada und Australien (steuerfinanziert), gering bei den USA.</div>
+      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues, an Wochenenden häufig, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Ausgewählt wird nach Übertragbarkeit auf das deutsche Versorgungssystem; dafür ordnet die Auswahl die Gesundheitssysteme nach Vergleichbarkeit: hoch bei DACH, Niederlanden, Belgien und Frankreich (Sozialversicherung), mittel bei Skandinavien, Großbritannien, Kanada und Australien (steuerfinanziert), gering bei den USA.</div>
       <div class="studies-sub">Datenbank: <b>PubMed</b>, nach Datum sortiert · jede Studie mit deutscher Zusammenfassung · Zuletzt aktualisiert: <b id="snapDate">Momentaufnahme</b></div>
       <div class="dl-row">
         <span class="dl-label">Download:</span>
@@ -2373,7 +2373,7 @@ a.mvf-dach-karte:hover{border-color:var(--brand);transform:translateY(-2px);
          Double-Opt-in und Einwilligung verwaltet werden. -->
     <div class="nl">
       <div class="nl-title">Studien-Newsletter</div>
-      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail — mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
+      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail, mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
       <a class="nl-btn" id="nlLink" href="newsletter.html">Newsletter abonnieren</a>
       <span class="nl-host">Kostenfrei, mit Bestätigung per E-Mail, jederzeit kündbar.</span>
     </div>
@@ -2440,7 +2440,7 @@ const DB = [
   {c:"biblio", n:"APA PsycInfo", d:"Psychologie, psychische Gesundheit & Verhaltenswissenschaften.", t:"lic", u:"https://www.apa.org/pubs/databases/psycinfo"},
 
   // 2 — Evidenzsynthesen
-  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien — Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
+  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien, Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
   {c:"evidenz", n:"Epistemonikos", d:"Datenbank systematischer Reviews und ihrer eingeschlossenen Studien.", t:"live", u:"https://www.epistemonikos.org/en/search?q=%s"},
   {c:"evidenz", n:"Trip Database", d:"Klinische Suchmaschine für evidenzbasierte Antworten & Leitlinien.", t:"live", u:"https://www.tripdatabase.com/search?criteria=%s"},
   {c:"evidenz", n:"Health Systems Evidence", d:"McMaster-Datenbank zu Governance, Finanzierung & Organisation von Gesundheitssystemen.", t:"portal", u:"https://www.healthsystemsevidence.org/"},
@@ -2452,72 +2452,72 @@ const DB = [
   {c:"openaccess", n:"Google Scholar", d:"Breite Suchmaschine für wissenschaftliche Literatur inkl. grauer Literatur & Zitationen.", t:"live", u:"https://scholar.google.com/scholar?q=%s", b:1},
   {c:"openaccess", n:"Semantic Scholar", d:"KI-gestützte Discovery mit Zitationskontext (Allen Institute).", t:"live", u:"https://www.semanticscholar.org/search?q=%s&sort=relevance"},
   {c:"openaccess", n:"OpenAlex", d:"Offener Katalog von >250 Mio. Werken, Autoren & Institutionen.", t:"live", u:"https://openalex.org/works?filter=default.search%3A%s", b:1},
-  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine — >400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
+  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine, mehr als 400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
   {c:"openaccess", n:"CORE", d:"Weltweit größte Sammlung offener Volltexte aus Repositorien.", t:"live", u:"https://core.ac.uk/search?q=%s"},
-  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals — qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
+  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals, qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
   {c:"openaccess", n:"The Lens", d:"Verknüpfte Suche über Publikationen und Patente.", t:"live", u:"https://www.lens.org/lens/search/scholar/list?q=%s"},
   {c:"openaccess", n:"Dimensions", d:"Publikationen, Förderung, Patente & klinische Studien vernetzt (Digital Science).", t:"live", u:"https://app.dimensions.ai/discover/publication?search_text=%s"},
   {c:"openaccess", n:"Zenodo", d:"Offenes Repositorium (CERN) für Artikel, Daten & Preprints.", t:"live", u:"https://zenodo.org/search?q=%s", b:1},
 
   // 4 — Deutschsprachig
-  {c:"deutsch", n:"Monitor Versorgungsforschung", d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung — durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=knowledge-hub&utm_medium=referral&utm_campaign=wissen-portal", b:0},
-  {c:"deutsch", n:"DNVF", d:"Deutsches Netzwerk Versorgungsforschung — Fachgesellschaft, Kongresse & Memoranden.", t:"live", u:"https://www.dnvf.de/suche.html?keywords=%s", b:0},
-  {c:"deutsch", n:"LIVIVO (ZB MED)", d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften — Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
+  {c:"deutsch", n:"Monitor Versorgungsforschung", d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung, durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=knowledge-hub&utm_medium=referral&utm_campaign=wissen-portal", b:0},
+  {c:"deutsch", n:"DNVF", d:"Deutsches Netzwerk Versorgungsforschung, Fachgesellschaft, Kongresse & Memoranden.", t:"live", u:"https://www.dnvf.de/suche.html?keywords=%s", b:0},
+  {c:"deutsch", n:"LIVIVO (ZB MED)", d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
   {c:"deutsch", n:"German Medical Science (GMS)", d:"Open-Access-Portal deutscher medizinischer Fachgesellschaften (AWMF/ZB MED/DIMDI).", t:"portal", u:"https://www.egms.de/"},
-  {c:"deutsch", n:"IQWiG", d:"Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen — Berichte & Nutzenbewertung.", t:"portal", u:"https://www.iqwig.de/"},
+  {c:"deutsch", n:"IQWiG", d:"Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen, Berichte & Nutzenbewertung.", t:"portal", u:"https://www.iqwig.de/"},
   {c:"deutsch", n:"Gemeinsamer Bundesausschuss (G-BA)", d:"Beschlüsse, Richtlinien & Nutzenbewertungen der Selbstverwaltung.", t:"live", u:"https://www.g-ba.de/sys/suche/?suchbegriff=%s", b:0},
   {c:"deutsch", n:"Innovationsfonds (G-BA)", d:"Geförderte Projekte neuer Versorgungsformen & Versorgungsforschung.", t:"live", u:"https://innovationsfonds.g-ba.de/suche/?suchbegriff=%s"},
-  {c:"deutsch", n:"GBE-Bund", d:"Gesundheitsberichterstattung des Bundes — Statistiken & Indikatoren (RKI/Destatis).", t:"portal", u:"https://www.gbe-bund.de/"},
-  {c:"deutsch", n:"Robert Koch-Institut (RKI)", d:"Public-Health-Institut des Bundes — Studien, Surveillance & Berichte.", t:"portal", u:"https://www.rki.de/"},
+  {c:"deutsch", n:"GBE-Bund", d:"Gesundheitsberichterstattung des Bundes, Statistiken & Indikatoren (RKI/Destatis).", t:"portal", u:"https://www.gbe-bund.de/"},
+  {c:"deutsch", n:"Robert Koch-Institut (RKI)", d:"Public-Health-Institut des Bundes, Studien, Surveillance & Berichte.", t:"portal", u:"https://www.rki.de/"},
   {c:"deutsch", n:"Versorgungsatlas (Zi)", d:"Regionale Analysen zur ambulanten Versorgung (Zentralinstitut für die KV).", t:"portal", u:"https://www.versorgungsatlas.de/"},
-  {c:"deutsch", n:"WIdO", d:"Wissenschaftliches Institut der AOK — Versorgungsdaten & Reporte (Arzneimittel, Pflege).", t:"portal", u:"https://www.wido.de/"},
-  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland – Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
+  {c:"deutsch", n:"WIdO", d:"Wissenschaftliches Institut der AOK, Versorgungsdaten & Reporte (Arzneimittel, Pflege).", t:"portal", u:"https://www.wido.de/"},
+  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland. Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
 
   // 5 — Volltext beschaffen (legale Wege zum Volltext hinter der Bezahlschranke)
   {c:"volltext", n:"Nationallizenzen (DFG)", de:1, d:"DFG-finanzierte Lizenzen für Zeitschriftenarchive und E-Books. Privatpersonen mit Wohnsitz in Deutschland können sich kostenlos registrieren.", t:"live", u:"https://www.nationallizenzen.de/@@search?SearchableText=%s", b:0},
-  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI — über 50 Mio. Volltexte aus Repositorien und Verlagen. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
+  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI, über 50 Mio. Volltexte aus Repositorien und Verlagen. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
   {c:"volltext", n:"Open Access Button", d:"Sucht frei zugängliche Fassungen und fordert sie bei Bedarf direkt beim Autor an. DOI oder Titel nach dem Öffnen eingeben.", t:"portal", u:"https://openaccessbutton.org/"},
-  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken — Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
-  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt — Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
+  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken. Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
+  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt. Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
 
   // 6 — Register
   {c:"register", n:"ClinicalTrials.gov", d:"Weltweit größtes Register klinischer Studien (NLM).", t:"live", u:"https://clinicaltrials.gov/search?term=%s", b:1},
-  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien — Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
+  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien. Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
   {c:"register", n:"Health Study Hub (NFDI4Health)", de:1, d:"Verzeichnis deutscher Studien der klinischen, epidemiologischen und Public-Health-Forschung, getragen vom DFG-Konsortium NFDI4Health. Führt auch laufende und unveröffentlichte Studien sowie deren Material: Fragebögen, Datenwörterbücher, Codebücher und Verfahrensanweisungen. Deutsche Titel sind enthalten. Achtung: Ein Leerzeichen wirkt dort als OR, nicht als AND.", t:"live", u:"https://health-study-hub.de/search?q=%s", b:1},
-  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform — Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
+  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform, Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
   {c:"register", n:"EU Clinical Trials Register", d:"Klinische Arzneimittelstudien in der EU/EWR.", t:"live", u:"https://www.clinicaltrialsregister.eu/ctr-search/search?query=%s", b:1},
 
   // 7 — HSR & Policy
-  {c:"policy", n:"AHRQ", d:"US Agency for Healthcare Research and Quality — Leitinstitution der HSR.", t:"portal", u:"https://www.ahrq.gov/"},
+  {c:"policy", n:"AHRQ", d:"US Agency for Healthcare Research and Quality, Leitinstitution der HSR.", t:"portal", u:"https://www.ahrq.gov/"},
   {c:"policy", n:"HSRProj (NLM)", d:"Register laufender Health-Services-Research-Projekte.", t:"portal", u:"https://hsrproject.nlm.nih.gov/"},
   {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der Weltgesundheitsorganisation.", t:"live", u:"https://iris.who.int/discover?query=%s"},
   {c:"policy", n:"WHO Global Health Observatory", d:"Daten & Indikatoren zu Gesundheitssystemen weltweit.", t:"portal", u:"https://www.who.int/data/gho"},
   {c:"policy", n:"OECD Health", d:"Vergleichende Statistiken & Analysen zu Gesundheitssystemen.", t:"portal", u:"https://www.oecd.org/en/topics/health.html"},
   {c:"policy", n:"Commonwealth Fund", d:"US-Stiftung mit internationalem Vergleich der Gesundheitsversorgung.", t:"portal", u:"https://www.commonwealthfund.org/"},
-  {c:"policy", n:"NICE", d:"UK-Institut für klinische Exzellenz — Leitlinien & Bewertungen.", t:"live", u:"https://www.nice.org.uk/search?q=%s", b:1},
+  {c:"policy", n:"NICE", d:"UK-Institut für klinische Exzellenz, Leitlinien & Bewertungen.", t:"live", u:"https://www.nice.org.uk/search?q=%s", b:1},
   {c:"policy", n:"Health Affairs", d:"Führende Fachzeitschrift für Gesundheitspolitik & -versorgung.", t:"portal", u:"https://www.healthaffairs.org/"},
 
   // 8 — Preprints & Grau
   {c:"preprint", n:"medRxiv", d:"Preprint-Server für die medizinischen & Gesundheitswissenschaften.", t:"live", u:"https://www.medrxiv.org/search/%s", b:1},
-  {c:"preprint", n:"OSF", d:"Open Science Framework — Preprints, Daten & Projektmaterialien.", t:"live", u:"https://osf.io/search/?q=%s"},
+  {c:"preprint", n:"OSF", d:"Open Science Framework, Preprints, Daten & Projektmaterialien.", t:"live", u:"https://osf.io/search/?q=%s"},
   {c:"preprint", n:"SSRN", d:"Social Science Research Network mit Health-Economics/Policy-Reihen.", t:"portal", u:"https://www.ssrn.com/index.cfm/en/"},
-  {c:"preprint", n:"OpenGrey / Graue Literatur", d:"Berichte, Dissertationen & Konferenzbeiträge — via BASE & Google Scholar erschließbar.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s&type=all&filter[]=f_dctypenorm%3A%224%22"},
+  {c:"preprint", n:"OpenGrey / Graue Literatur", d:"Berichte, Dissertationen & Konferenzbeiträge, via BASE & Google Scholar erschließbar.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s&type=all&filter[]=f_dctypenorm%3A%224%22"},
   // Primärversorgung & Hausarztmedizin
   {c:"primaer", n:"DEGAM", de:1, d:"Deutsche Gesellschaft für Allgemeinmedizin und Familienmedizin: S3-Leitlinien, Positionen zur hausärztlichen Versorgung, Nachwuchsfragen.", t:"live", u:"https://www.degam.de/?s=%s"},
   {c:"primaer", n:"Hausärztinnen- und Hausärzteverband", de:1, d:"Berufsverband: Hausarztzentrierte Versorgung nach § 73b SGB V, Verträge, Zahlen zur Niederlassung und zum Nachwuchs.", t:"portal", u:"https://www.hausaerzteverband.de/"},
   {c:"primaer", n:"Kassenärztliche Bundesvereinigung (KBV)", de:1, d:"Vertragsärztliche Versorgung: Bedarfsplanung, Arztzahlen, Honorar, Daten zur ambulanten Versorgung in den Regionen.", t:"live", u:"https://www.kbv.de/suche?q=%s"},
   {c:"primaer", n:"Zentralinstitut für die kassenärztliche Versorgung (Zi)", de:1, d:"Versorgungsatlanten und Abrechnungsanalysen: Praxisdichte, Erreichbarkeit, regionale Unterschiede in der Primärversorgung.", t:"portal", u:"https://www.zi.de/"},
   {c:"primaer", n:"Sachverständigenrat Gesundheit und Pflege", de:1, d:"Die Gutachten, die Primärversorgung, Steuerung und Sektorengrenzen in Deutschland immer wieder neu vermessen haben.", t:"portal", u:"https://www.svr-gesundheit.de/gutachten/"},
-  {c:"primaer", n:"Robert Bosch Stiftung – Gesundheit", de:1, d:"Trägerin der PORT-Gesundheitszentren: Modelle lokaler Primärversorgung mit Team, Evaluationen und Praxisberichte.", t:"live", u:"https://www.bosch-stiftung.de/de/suche?search=%s"},
+  {c:"primaer", n:"Robert Bosch Stiftung, Gesundheit", de:1, d:"Trägerin der PORT-Gesundheitszentren: Modelle lokaler Primärversorgung mit Team, Evaluationen und Praxisberichte.", t:"live", u:"https://www.bosch-stiftung.de/de/suche?search=%s"},
   {c:"primaer", n:"WONCA Europe", d:"Europäischer Dachverband der Allgemeinmedizin: die europäische Definition der Allgemeinmedizin, Positionen, Kongress.", t:"portal", u:"https://www.woncaeurope.org/"},
-  {c:"primaer", n:"WHO – Primary health care", d:"Die Erklärung von Astana, Messrahmen und Länderdaten zur Primärversorgung weltweit.", t:"live", u:"https://www.who.int/home/search?indexCatalogue=genericsearchindex1&searchQuery=%s"},
+  {c:"primaer", n:"WHO, Primary health care", d:"Die Erklärung von Astana, Messrahmen und Länderdaten zur Primärversorgung weltweit.", t:"live", u:"https://www.who.int/home/search?indexCatalogue=genericsearchindex1&searchQuery=%s"},
   // Krisenfestigkeit der Versorgung
   {c:"resilienz", n:"European Observatory on Health Systems and Policies", d:"Die Länderberichte und die Arbeiten zur Krisenfestigkeit von Gesundheitssystemen, einschließlich der Lehren aus der Pandemie.", t:"portal", u:"https://eurohealthobservatory.who.int/publications"},
-  {c:"resilienz", n:"WHO – Health systems resilience", d:"Rahmenwerke und Länderarbeiten dazu, wie ein Gesundheitssystem einer Krise standhält und danach weiterarbeitet.", t:"live", u:"https://www.who.int/home/search?indexCatalogue=genericsearchindex1&searchQuery=%s"},
+  {c:"resilienz", n:"WHO, Health systems resilience", d:"Rahmenwerke und Länderarbeiten dazu, wie ein Gesundheitssystem einer Krise standhält und danach weiterarbeitet.", t:"live", u:"https://www.who.int/home/search?indexCatalogue=genericsearchindex1&searchQuery=%s"},
   {c:"resilienz", n:"ECDC", d:"Europäisches Zentrum für Prävention und Kontrolle von Krankheiten: Lagebilder, Vorsorgeplanung, Bewertungen der Reaktionsfähigkeit.", t:"live", u:"https://www.ecdc.europa.eu/en/search?s=%s"},
   {c:"resilienz", n:"Robert Koch-Institut", de:1, d:"Pandemievorsorge, Lageberichte, Surveillance und die Auswertungen zur Belastbarkeit der Versorgung in Krisenlagen.", t:"live", u:"https://www.rki.de/SiteGlobals/Forms/Suche/Expertensuche/Servicesuche_Formular.html?templateQueryString=%s"},
   {c:"resilienz", n:"Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK)", de:1, d:"Krankenhausalarmplanung, Katastrophenmedizin, kritische Infrastrukturen im Gesundheitswesen.", t:"live", u:"https://www.bbk.bund.de/SiteGlobals/Forms/Suche/Servicesuche_Formular.html?templateQueryString=%s"},
-  {c:"resilienz", n:"OECD – Health at a Glance", d:"Der Vergleichsband mit dem Kapitel zur Krisenfestigkeit: Personalreserven, Bettenkapazität, Vorsorge im Ländervergleich.", t:"portal", u:"https://www.oecd.org/en/publications/health-at-a-glance-europe_1f276171-en.html"},
+  {c:"resilienz", n:"OECD, Health at a Glance", d:"Der Vergleichsband mit dem Kapitel zur Krisenfestigkeit: Personalreserven, Bettenkapazität, Vorsorge im Ländervergleich.", t:"portal", u:"https://www.oecd.org/en/publications/health-at-a-glance-europe_1f276171-en.html"},
   // Methoden & Berichtsstandards
   {c:"methoden", n:"DNVF-Memoranden", de:1, d:"Die Methodenschriften des Deutschen Netzwerks Versorgungsforschung. Memorandum III behandelt epidemiologische Methoden, organisationsbezogene Versorgungsforschung, Lebensqualität, Register und gesundheitsökonomische Evaluation.", t:"portal", u:"https://www.dnvf.de/publications-318/memoranda.html"},
   {c:"methoden", n:"IQWiG Methodenpapier", de:1, d:"Die Allgemeinen Methoden des Instituts für Qualität und Wirtschaftlichkeit im Gesundheitswesen. Maßstab jeder Nutzenbewertung in Deutschland.", t:"portal", u:"https://www.iqwig.de/methoden/methodenpapier/"},
@@ -2788,7 +2788,7 @@ CATS.forEach(cat=>{
     a.innerHTML =
       '<div class="card-top"><span class="card-name">'+x.n+'</span><span class="card-kennz">'+badge+
     (x.b===1 ? '<span class="boolmark ja" title="Geprüft: wertet AND, OR und NOT aus">AND/OR ✓</span>'
-     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus – sie werden als Wörter mitgesucht">AND/OR ✗</span>'
+     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus, sie werden als Wörter mitgesucht">AND/OR ✗</span>'
      : '')+'</span></div>'+
       '<div class="card-desc">'+x.d+'</div>'+
       '<div class="card-foot">'+foot+'</div>';
@@ -2842,7 +2842,7 @@ document.getElementById('snapDate').textContent = SNAP_DATE;
   if(stunden !== null && stunden > 30){
     const tage = Math.floor(stunden / 24);
     el.dataset.art = 'ausfall';
-    el.textContent = 'Die automatische Aktualisierung ist ausgefallen — die Liste '
+    el.textContent = 'Die automatische Aktualisierung ist ausgefallen, die Liste '
       + 'stammt vom ' + SNAP_DATE.replace(/,.*/, '') + (tage >= 1 ? ' (vor ' + tage + ' Tag' + (tage>1?'en':'') + ')' : '')
       + '. Ursache ist eine technische Störung, nicht fehlende Studien.';
     el.hidden = false;
@@ -3320,7 +3320,7 @@ function ladeArchiv(){
       const aktuell = new Set(STUDIES.map(s=>s.pmid));
       const aeltere = alle.filter(e=>!aktuell.has(e.pmid));
       if(!aeltere.length){
-        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse — '
+        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse. '
           + 'das Archiv füllt sich mit jeder Aktualisierung.</p>';
         return;
       }
@@ -4498,7 +4498,7 @@ function mtZeichnen(){
     metaListeEl.innerHTML = fertig
       ? '<p class="meta-leer">Keine der abgefragten Datenbanken hat zu <b>'
         + htmlEsc(mtBegriff) + '</b> einen Treffer geliefert. Die Kacheln unten '
-        + 'führen zu den übrigen Datenbanken — dort kann es anders aussehen.</p>'
+        + 'führen zu den übrigen Datenbanken, dort kann es anders aussehen.</p>'
       : '<p class="meta-leer">Die Datenbanken werden abgefragt …</p>';
   } else {
     metaListeEl.innerHTML = liste.map(function(t){
@@ -4540,13 +4540,13 @@ function mtZeichnen(){
   const dubletten = MT_QUELLEN.reduce(function(n, q){
     const s = mtStand[q.id]; return n + ((s && s.anzahl) || 0); }, 0) - mtListe.length;
   metaSubEl.innerHTML = '<b>&bdquo;' + htmlEsc(mtRoh) + '&ldquo;</b> in '
-    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht — <b>' + mtListe.length
+    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht, <b>' + mtListe.length
     + '</b> Fundstellen' + (dubletten > 0 ? ', ' + dubletten + ' Dublette'
         + (dubletten === 1 ? '' : 'n') + ' zusammengelegt' : '') + '.'
     + (mtArt !== 'alle' ? ' Angezeigt werden <b>' + alle.length + '</b> davon '
         + 'mit der Art <b>' + htmlEsc(mtArt) + '</b>.' : '')
     + (mtBegriff !== mtRoh ? ' Gesucht wurde als <b>' + htmlEsc(mtBegriff)
-        + '</b> — internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
+        + '</b>: internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
 
   mtZeichneBlaetter(blaetter, alle.length);
 
@@ -4784,7 +4784,7 @@ function mtDateiname(endung){
 
 function mtKopfzeile(){
   return 'Suchbegriff: ' + mtRoh + (mtBegriff !== mtRoh ? ' (gesucht als: ' + mtBegriff + ')' : '')
-    + ' — Abfrage vom ' + new Date().toLocaleDateString('de-DE')
+    + ', Abfrage vom ' + new Date().toLocaleDateString('de-DE')
     + ', ' + mtListe.length + ' Fundstellen';
 }
 
@@ -4993,7 +4993,7 @@ metaBlaetterEl.addEventListener('click', function(e){
 input.addEventListener('input', function(){ goMetaBtn.disabled = !input.value.trim(); });
 
 metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
-  + 'Zugriff auf ihre Inhalte erlauben — derzeit <b>' + MT_QUELLEN.length
+  + 'Zugriff auf ihre Inhalte erlauben, derzeit <b>' + MT_QUELLEN.length
   + '</b> der <b>' + DB.length + '</b> eingebundenen. Die übrigen, darunter '
   + 'Cochrane, LIVIVO und das DRKS, halten ihre Inhalte für eine solche Abfrage '
   + 'verschlossen; sie sind über die Kacheln unter dieser Liste zu öffnen, der '
@@ -5004,11 +5004,11 @@ metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
   + 'weiter vorn eine Arbeit in mehreren Listen steht, desto weiter oben steht '
   + 'sie hier. Studienregister, Preprints und Repositorien beantworten eine '
   + 'andere Frage als eine Literaturdatenbank und stehen deshalb etwas weiter '
-  + 'unten — der Filter <b>Art</b> holt sie nach vorn.'
+  + 'unten. Der Filter <b>Art</b> holt sie nach vorn.'
   + '<br>Wo ein Verweis <b>Volltext</b> steht, gibt es eine legale frei '
   + 'zugängliche Fassung; nachgeschlagen wird sie über Unpaywall.'
   + '<br>Titel und Zusammenfassungen stehen in der Sprache, in der die Arbeit '
-  + 'erschienen ist — meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
+  + 'erschienen ist, meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
   + 'Dort lässt sich die gesamte Seite mit einem Rechtsklick → <b>„Auf Deutsch '
   + 'übersetzen“</b> ins Deutsche bringen, auch die Zusammenfassungen.';
 
