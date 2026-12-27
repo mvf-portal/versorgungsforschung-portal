@@ -2178,7 +2178,7 @@ a.mvf-dach-karte:hover{border-color:var(--brand);transform:translateY(-2px);
 
     <div class="mvf-dach-karten">
     <a class="mvf-dach-karte" href="https://studien.m-vf.de/rekrutierend.html"><h3>Was gerade läuft</h3><p class="mvf-dach-was">Vorhaben, die noch nicht zu Ende sind.</p><ul><li><b>265</b><span>Studien suchen Teilnehmende</span></li><li><b>710</b><span>registrierte Studien</span></li><li><b>861</b><span>Innovationsfonds-Projekte</span></li></ul></a>
-    <a class="mvf-dach-karte" href="neue-studien.html"><h3>Was veröffentlicht ist</h3><p class="mvf-dach-was">Von der Arbeit von heute Morgen bis zum Jahrgang 2008.</p><ul><li><b>801</b><span>neue Arbeiten, täglich</span></li><li><b>936</b><span>Beiträge in MVF</span></li><li><b>11.801</b><span>Studien der 20 Hubs</span></li><li><b>600</b><span>Abstracts des DKVF</span></li></ul></a>
+    <a class="mvf-dach-karte" href="neue-studien.html"><h3>Was veröffentlicht ist</h3><p class="mvf-dach-was">Von der Arbeit von heute Morgen bis zum Jahrgang 2008.</p><ul><li><b>808</b><span>neue Arbeiten, täglich</span></li><li><b>936</b><span>Beiträge in MVF</span></li><li><b>11.801</b><span>Studien der 20 Hubs</span></li><li><b>600</b><span>Abstracts des DKVF</span></li></ul></a>
     <a class="mvf-dach-karte" href="https://studien.m-vf.de/forschende.html"><h3>Wer es macht</h3><p class="mvf-dach-was">Menschen, Häuser und Geldgeber, und wie sie zusammenhängen.</p><ul><li><b>5.355</b><span>Forschende</span></li><li><b>2.430</b><span>Institutionen</span></li><li><b>484</b><span>Förderer</span></li></ul></a>
     <a class="mvf-dach-karte" href="ausschreibungen.html"><h3>Was als Nächstes kommt</h3><p class="mvf-dach-was">Geld, Zulassungen und der Nachwuchs.</p><ul><li><b>34</b><span>offene Ausschreibungen</span></li><li><b>166</b><span>Zulassungsverfahren</span></li><li><b>13</b><span>Abschlussarbeiten</span></li></ul></a>
     </div>
@@ -2187,7 +2187,7 @@ a.mvf-dach-karte:hover{border-color:var(--brand);transform:translateY(-2px);
       Zulassungsverfahren führt der tägliche Lauf dieses Hubs selbst nach.
       Die übrigen 10 Zahlen stehen fest, Stand 25. Dezember 2026, damit keine
       davon still veraltet. Zusammen
-      <b class="mvf-dach-summe">24.456</b> Einträge aus 13
+      <b class="mvf-dach-summe">24.463</b> Einträge aus 13
       Beständen.</p>
   </div>
 </section>
@@ -2542,68 +2542,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "26. Dez. 2026, 05:00 Uhr";
+const SNAP_DATE = "27. Dez. 2026, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"BMJ Open", year:"2026", pmid:"43240982",
-    author:"Bünning F et al.", pubdate:"24.12.2026",
-    added:"24.12.2026", doi:"10.1136/bmjopen-2026-124999",
+    journal:"J Am Med Dir Assoc", year:"2026", pmid:"43241651",
+    author:"Jung H et al.", pubdate:"25.12.2026",
+    added:"25.12.2026", doi:"10.1016/j.jamda.2026.106618",
     pubtype:["Journal Article"], errata:[],
-    title:"Organisationsentwicklung in Notaufnahmen: Studie zu Diversität und Chancengleichheit",
-    sum:"Partizipative Studie in fünf deutschen Notaufnahmen zur Erhebung von intersektionalen Disparitäten bei Patienten mit nicht-traumatischen Bauchschmerzen und zur Entwicklung von Organisationsansätzen zur Verbesserung der Versorgung.",
-    result:"Studienprotokoll: geplant sind Experteninterviews (n=20), Patientenbefragung (n=576), ethnografische Beobachtungen (n=40), Mitarbeitendenbefragungen (n=25) und Patienteninterviews (n=20), ergänzt durch partizipative Workshops (n=6) zur Co-Entwicklung von Verbesserungsansätzen; Laufzeit Januar 2026 bis Dezember 2028.",
-    transfer:"Deutsche Studie mit deutschem Versorgungssystem, fünf Notaufnahmen"
+    title:"Gabapentinoid-Verordnungen beim Übergang ins Pflegeheim",
+    sum:"Retrospektive Kohortenstudie zu Gabapentinoid-Gebrauch bei Medicare-Versicherten ≥65 Jahren beim Übergang aus Gemeinde in Pflegeheim (2017–2021).",
+    result:"Von 110.898 Bewohnern: 12.958 (11,7%) mit Gabapentinoid-Gebrauch bei Aufnahme. Neuropathischer Schmerz assoziiert mit Verwendung bei Aufnahme (aPR 3,43, 95% KI 3,32–3,55). 90-Tage kumulative Inzidenz Neuinitiierung bei Nicht-Nutzern: 5,0%. Neuropathischer Schmerz stärkste Assoziation mit Initiierung (adjustiertes cRR 3,46, 95% KI 3,25–3,68).",
+    transfer:"USA, Medicare – Versorgungsperspektive zu Medikations-Transition bei älteren Menschen relevant."
   },
   {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43235390",
-    author:"Neziraj M et al.", pubdate:"18.12.2026",
-    added:"23.12.2026", doi:"10.1186/s12913-026-16379-w",
+    journal:"RMD Open", year:"2026", pmid:"43241124",
+    author:"Kremer P et al.", pubdate:"24.12.2026",
+    added:"24.12.2026", doi:"10.1136/rmdopen-2026-007591",
+    pubtype:["Journal Article", "Randomized Controlled Trial", "Multicenter Study"], errata:[],
+    title:"LLM-gestützte Diagnose-Assistenz in Rheumatologie",
+    sum:"Randomisierte kontrollierte Studie zur Wirksamkeit eines zertifizierten Large-Language-Model als Diagnose-Assistenzsystem in der Rheumatologie mit 82 Fachleuten aus sieben Krankenhäusern in zwei Ländern.",
+    result:"Top-1-Diagnose-Genauigkeit stieg in Intervention von 22,2% auf 33,3%, in Kontrolle von 23,3% auf 35,0% (aOR 0,99, 95% KI 0,45–2,19; p=0,979 – kein signifikanter Unterschied). LLM-Support reduzierte Case-Processing-Zeit deutlich (94 vs. 206 Sekunden, Differenz –112 s, 95% KI –141 bis –83; p&lt;0,001) und erhöhte wahrgenommene Support-Qualität; aber: persistent overconfidence und AI over-reliance.",
+    transfer:"Deutschland und Österreich, klinischer Workflow – Methode systemunabhängig."
+  },
+  {
+    journal:"Transplantation", year:"2026", pmid:"43239798",
+    author:"Chen W et al.", pubdate:"24.12.2026",
+    added:"24.12.2026", doi:"10.1097/TP.0000000000005948",
     pubtype:["Journal Article"], errata:[],
-    title:"Machbarkeitsstudie eines Schulungsinterventions in schwedischen Altenheimen",
-    sum:"Konvergente Mixed-Methods-Studie zur Bewertung von Fidelität und Akzeptanz einer Schulungsintervention (STAIR OF KNOWLEDGE) zur Prävention von Dekubiti, Mangelernährung, schlechter Mundgesundheit und Stürzen bei älteren Menschen in vier schwedischen Altenheimen.",
-    result:"Fragebogenrücklauf n=84 Mitarbeitende mit hoher selbstberichteter Interventionstreue; qualitative Interviews (n=11, bestehend aus 7 Einzelinterviews und 4 Fokusgruppen mit 19 Teilnehmenden) zeigten Akzeptanz, identifizierten aber organisatorische/umweltbedingte Barrieren und technische Herausforderungen; Pflegefachpersonen waren unterrepräsentiert.",
-    transfer:"Schweden - Hausarzt-System mit starkem Public-Health-Fokus, Altenheim-Versorgung teilweise übertragbar"
+    title:"Kosteneffektivität balancierter Kristalloide in Nierentransplantation",
+    sum:"Gesundheitsökonomische Auswertung der BEST-Fluids-Studie zum Vergleich von balancierter Kristalloid-Lösung versus Normalserum perioperativ in Donor-Nieren-Transplantation.",
+    result:"Bei 807 Patienten: Gesamtkosten 12 Monate ähnlich (94.890 AUD Normalserum vs. 92.772 AUD balanciert, p=0,80). Balanciert: niedrigere Quote verzögerter Transplantatfunktion (30% vs. 40%, p&lt;0,01), ähnliche QALY-Outcomes (0,92 vs. 0,93, p=0,83). Balancierte Kristalloide reduzierten verzögerte Funktion ohne Kostenerhöhung.",
+    transfer:"Australien – Frage zur klinischen Effektivität und ökonomischen Bewertung systemunabhängig."
   },
   {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43235398",
-    author:"Riihimies R et al.", pubdate:"03.10.2026",
-    added:"23.12.2026", doi:"10.1186/s12913-026-15684-8",
-    pubtype:["Journal Article", "Validation Study"], errata:[],
-    title:"Validität eines Patienten-Segmentierungsinstruments in der Diabetesversorgung",
-    sum:"Validierungsstudie eines finnischen Patient-Segmentierungsinstruments (Navigator) bei 304 Diabetikern in der Primärversorgung mit Messungen zu Funktionsfähigkeit, Gesundheitszustand und gesundheitsbezogener Lebensqualität.",
-    result:"Explorative Faktorenanalyse identifizierte vier Faktoren (Patientenstimmung, Patientenbefähigung, erfüllende Versorgung, Gesundheitszustand); signifikante Korrelationen zwischen Navigator-Dimensionen und Validierungsinstrumenten (WHODAS 2.0, Selbstbewertete Gesundheit, EQ-VAS, WBQ-12; alle p &lt; 0,001) und chronischen Erkrankungen, Medikation, HbA1c, UACR, Rauchen und BMI (alle p &lt; 0,05).",
-    transfer:"Finnland - vergleichbar steuerfinanziertes Hausarzt-System, Validierung übertragbar"
-  },
-  {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43235162",
-    author:"Jha MK et al.", pubdate:"03.10.2026",
-    added:"23.12.2026", doi:"10.1186/s12913-026-15782-7",
-    pubtype:["Journal Article", "Comparative Study"], errata:[],
-    title:"Psychische Gesundheit in der Primärversorgung: Effekt von mhGAP-Training auf Datenqualität",
-    sum:"Vergleichende Mixed-Methods-Studie in 28 nepalesischen Primärversorgungseinrichtungen (14 mhGAP-geschult, 14 ungeschult) zur Bewertung der Routine-Berichterstattung psychischer Gesundheitsindizes über 12 Monate.",
-    result:"Vollständigkeit der psychischen Gesundheitsberichte betrug 0% in beiden Gruppen; Aktualität war hoch in mhGAP-geschulten (100%) und ungeschulten (96,4%) Einrichtungen; Genauigkeit nicht nachgewiesen in allen Einrichtungen; strukturelle Vorbereitung war in mhGAP-geschulten höher, aber Gesamtperformanz in Berichtserstattung war in beiden Gruppen schlecht – Training allein reicht ohne Supervision, Systemkoordination und Integration nicht aus.",
-    transfer:"Niedriges Einkommenland - demonstriert Systemproblem; Erkenntnisse zu Implementierungsbarrieren relevant für Deutschland"
-  },
-  {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43235177",
-    author:"Kim H et al.", pubdate:"01.10.2026",
-    added:"23.12.2026", doi:"10.1186/s12913-026-15699-1",
-    pubtype:["Journal Article", "Systematic Review"], errata:[],
-    title:"Patient- und familienorientierte Versorgung: Umbrella Review über alle Versorgungssettings",
-    sum:"Aktualisierte Umbrella Review systematischer Reviews über Patient- und Family-Centered Care (PFCC) in akuter, ambulanter und Langzeitversorgung mit Synthese von Versorgungselementen, Liefermodalitäten und Outcomes.",
-    result:"63 systematische Reviews eingeschlossen (21 akut, 35 ambulant, 7 Langzeit); akute Versorgung betont Familieninvolvement und Edukation, ambulante Versorgung zeigt breiteste Palette von PFCC-Elementen und Outcomes (Selbstwirksamkeit, Autonomie, Lebensqualität, Angehörigen-Outcomes); Langzeitversorgung weniger auf Familienoutcomes fokussiert; persönliche Treffen überwiegen, hybrid/digital konzentriert in ambulanter Versorgung.",
-    transfer:"Internationale Evidenz mit hohem Abstraktionsniveau, Erkenntnisse für deutsches System generalisierbar"
-  },
-  {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43235140",
-    author:"Achame MS et al.", pubdate:"01.10.2026",
-    added:"23.12.2026", doi:"10.1186/s12913-026-15749-8",
+    journal:"BMJ Oncol", year:"2026", pmid:"43236069",
+    author:"Wiering B et al.", pubdate:"17.12.2026",
+    added:"24.12.2026", doi:"10.1136/bmjonc-2026-001297",
     pubtype:["Journal Article"], errata:[],
-    title:"Erlebte Erfahrungen von Patienten mit Hypertonie in Äthiopien",
-    sum:"Deskriptive phänomenologische Studie zu gelebten Erfahrungen von Hypertoniekranken (n=11) in einem äthiopischen Krankenhaus mit Fokus auf emotionale Reaktionen, Bewältigungsstrategien und psychosoziale Aspekte.",
-    result:"Aus 11 Interviews (Datensättigung nach 11 statt geplanter 15) sechs Hauptthemen extrahiert: Diagnose und erste Reaktionen, Managementstrategien und Gesundheitspraktiken, Unterstützungssysteme und Beziehungen, emotionale Gesundheit und Wohlbefinden, Barrieren und zukünftige Sorgen; komplex Zusammenspiel zwischen emotionalen Reaktionen, Bewältigungsstrategien, sozialer Unterstützung und zukünftigen Sorgen identifiziert.",
-    transfer:"Äthiopien - anderes Gesundheitssystem; patientenorientierte Perspektive aber systemunabhängig relevant"
+    title:"Krebsdiagnose bei Patienten mit psychiatrischen Erkrankungen",
+    sum:"Retrospektive Kohortenstudie zu Unterschieden in Krebsdiagnose-Pfaden und Outcomes bei Patienten mit versus ohne Angststörung/Depression oder Schizophrenie/Bipolarer Störung in England.",
+    result:"Patienten mit Angststörung/Depression: weniger Dringend-Überweisungen (aOR 0,92, 95% KI 0,89–0,94), mehr Notfall-Präsentationen (aOR 1,15, 95% KI 1,12–1,19), höhere 30-Tage-Mortalität (aOR 1,18, 95% KI 1,13–1,23). Mit Schizophrenie/Bipolar: noch stärkere Effekte – weniger Dringend-Überweisungen (aOR 0,74), mehr fortgeschrittene Stadien (aOR 1,19), deutlich höhere 30-Tage-Mortalität (aOR 1,87, 95% KI 1,67–2,08).",
+    transfer:"England, NHS-Daten – Strukturen jedoch vergleichbar zur Versorgung in Deutschland."
+  },
+  {
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43235403",
+    author:"Jin H et al.", pubdate:"03.10.2026",
+    added:"23.12.2026", doi:"10.1186/s12913-026-15714-5",
+    pubtype:["Journal Article", "Scoping Review", "Systematic Review"], errata:[],
+    title:"Implementierung von Koreanischer Medizin im dualen Gesundheitssystem",
+    sum:"Scoping Review zu Implementierungs-Zielen und Problem-Framing in Koreanischer Medizin in Südkorea, ein institutionell anerkanntes paralleles System mit separaten Strukturen.",
+    result:"22 Studien inkludiert: alle 22 waren auf Arrangements fokussiert, keine auf diskrete Interventionen. Klinische Pfade häufigster Target (8/22), dann Programme und kollaborative Arrangements (je 4/22). Operationalisierung primärer Implementierungs-Focus (11 Studien); Diffusion/Adoption, Koordination, formale Eingliederung je 3; Legitimation 2. Keine Studie fokussierte primär auf Sustainment.",
+    transfer:"Südkorea – für Deutschland relevant als Fallbeispiel institutionell differenzierter Systeme."
+  },
+  {
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43235385",
+    author:"Faro EZ et al.", pubdate:"01.10.2026",
+    added:"23.12.2026", doi:"10.1186/s12913-026-15768-5",
+    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
+    title:"Implementierung pränataler Psychogesundheit in Home-Visiting-Programmen",
+    sum:"Formative Evaluierung zur Anpassung von Implementierungs-Strategien für Mothers and Babies-Intervention in US-Hausbesuchs-Programmen mit partizipativer Einbindung von Patienten und Stakeholdern.",
+    result:"Identifiziert wurden vier Barriere-Domänen: kulturelle/religiöse Normen, begrenzte Actionability und procedurale Unsicherheit, Angst/Stigma, strukturelle Constraints. Co-entwickelte Strategien: kulturelles Storytelling, Faith-Leader-Engagement, Peer-LED WhatsApp-Education, anonyme digitale Support-Mechanismen, dezentralisierte Community-basierte Service-Delivery.",
+    transfer:"USA – Fragestellung zu Implementierungs-Determinanten systemunabhängig relevant."
+  },
+  {
+    journal:"BMC Health Serv Res", year:"2026", pmid:"43229201",
+    author:"K C S et al.", pubdate:"01.10.2026",
+    added:"22.12.2026", doi:"10.1186/s12913-026-15760-z",
+    pubtype:["Journal Article"], errata:[],
+    title:"Operationale Umsetzung Nepals Arzneimittel-Politik",
+    sum:"Mixed-Methods-Assessment zur operationalen Umsetzung der National Medicines Policy 1995 in Nepal mittels Dokumentenanalyse und 25 Key-Informant-Interviews.",
+    result:"Von 44 Policy-Aktionen: 10 (22,7%) voll operativ (FO), 18 (40,9%) teilweise operativ (PO), 16 (36,4%) nicht operativ (NO); Operativer Status Index 0,43. Access (OSI 0,50): moderate Fortschritte; Quality &amp; Safety (OSI 0,53): höchster Status durch Produktstandards; Rational Use (OSI 0,27): schwächste Domäne, keine Aktion voll operativ. Enabling Functions (OSI 0,30): begrenzt mit Governance- und M&amp;E-Defiziten.",
+    transfer:"Nepal – Policy-Implementierungs-Assessment-Methodik systemunabhängig relevant."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2618,7 +2628,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "26.12.2026";
+const ZUL_STAND = "27.12.2026";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
@@ -2628,7 +2638,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "26.12.2026";
+const NEWS_STAND = "27.12.2026";
 const NEWS = [
   {titel:"FinanzKommission Gesundheit: SVDGV begrüßt digitale Primärversorgung", datum:"2026-12-17", url:"https://www.monitor-versorgungsforschung.de/news/finanzkommission-gesundheit-svdgv-begruesst-digitale-primaerversorgung/"},
   {titel:"FinanzKommission Gesundheit: DNVF unterstützt Reformkurs und Transfer von Innovationsfondsprojekten", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/finanzkommission-gesundheit-dnvf-unterstuetzt-reformkurs-und-transfer-von-innovationsfondsprojekten/"},

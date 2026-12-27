@@ -1,5 +1,136 @@
 [
  {
+  "pmid": "43241651",
+  "journal": "J Am Med Dir Assoc",
+  "year": "2026",
+  "author": "Jung H et al.",
+  "pubdate": "25.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1016/j.jamda.2026.106618",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, Medicare – Versorgungsperspektive zu Medikations-Transition bei älteren Menschen relevant.",
+  "title": "Gabapentinoid-Verordnungen beim Übergang ins Pflegeheim",
+  "sum": "Retrospektive Kohortenstudie zu Gabapentinoid-Gebrauch bei Medicare-Versicherten ≥65 Jahren beim Übergang aus Gemeinde in Pflegeheim (2017–2021).",
+  "result": "Von 110.898 Bewohnern: 12.958 (11,7%) mit Gabapentinoid-Gebrauch bei Aufnahme. Neuropathischer Schmerz assoziiert mit Verwendung bei Aufnahme (aPR 3,43, 95% KI 3,32–3,55). 90-Tage kumulative Inzidenz Neuinitiierung bei Nicht-Nutzern: 5,0%. Neuropathischer Schmerz stärkste Assoziation mit Initiierung (adjustiertes cRR 3,46, 95% KI 3,25–3,68).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241124",
+  "journal": "RMD Open",
+  "year": "2026",
+  "author": "Kremer P et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/rmdopen-2026-007591",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Deutschland und Österreich, klinischer Workflow – Methode systemunabhängig.",
+  "title": "LLM-gestützte Diagnose-Assistenz in Rheumatologie",
+  "sum": "Randomisierte kontrollierte Studie zur Wirksamkeit eines zertifizierten Large-Language-Model als Diagnose-Assistenzsystem in der Rheumatologie mit 82 Fachleuten aus sieben Krankenhäusern in zwei Ländern.",
+  "result": "Top-1-Diagnose-Genauigkeit stieg in Intervention von 22,2% auf 33,3%, in Kontrolle von 23,3% auf 35,0% (aOR 0,99, 95% KI 0,45–2,19; p=0,979 – kein signifikanter Unterschied). LLM-Support reduzierte Case-Processing-Zeit deutlich (94 vs. 206 Sekunden, Differenz –112 s, 95% KI –141 bis –83; p<0,001) und erhöhte wahrgenommene Support-Qualität; aber: persistent overconfidence und AI over-reliance.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43239798",
+  "journal": "Transplantation",
+  "year": "2026",
+  "author": "Chen W et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1097/TP.0000000000005948",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien – Frage zur klinischen Effektivität und ökonomischen Bewertung systemunabhängig.",
+  "title": "Kosteneffektivität balancierter Kristalloide in Nierentransplantation",
+  "sum": "Gesundheitsökonomische Auswertung der BEST-Fluids-Studie zum Vergleich von balancierter Kristalloid-Lösung versus Normalserum perioperativ in Donor-Nieren-Transplantation.",
+  "result": "Bei 807 Patienten: Gesamtkosten 12 Monate ähnlich (94.890 AUD Normalserum vs. 92.772 AUD balanciert, p=0,80). Balanciert: niedrigere Quote verzögerter Transplantatfunktion (30% vs. 40%, p<0,01), ähnliche QALY-Outcomes (0,92 vs. 0,93, p=0,83). Balancierte Kristalloide reduzierten verzögerte Funktion ohne Kostenerhöhung.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43236069",
+  "journal": "BMJ Oncol",
+  "year": "2026",
+  "author": "Wiering B et al.",
+  "pubdate": "17.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/bmjonc-2026-001297",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England, NHS-Daten – Strukturen jedoch vergleichbar zur Versorgung in Deutschland.",
+  "title": "Krebsdiagnose bei Patienten mit psychiatrischen Erkrankungen",
+  "sum": "Retrospektive Kohortenstudie zu Unterschieden in Krebsdiagnose-Pfaden und Outcomes bei Patienten mit versus ohne Angststörung/Depression oder Schizophrenie/Bipolarer Störung in England.",
+  "result": "Patienten mit Angststörung/Depression: weniger Dringend-Überweisungen (aOR 0,92, 95% KI 0,89–0,94), mehr Notfall-Präsentationen (aOR 1,15, 95% KI 1,12–1,19), höhere 30-Tage-Mortalität (aOR 1,18, 95% KI 1,13–1,23). Mit Schizophrenie/Bipolar: noch stärkere Effekte – weniger Dringend-Überweisungen (aOR 0,74), mehr fortgeschrittene Stadien (aOR 1,19), deutlich höhere 30-Tage-Mortalität (aOR 1,87, 95% KI 1,67–2,08).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43235403",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Jin H et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15714-5",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Südkorea – für Deutschland relevant als Fallbeispiel institutionell differenzierter Systeme.",
+  "title": "Implementierung von Koreanischer Medizin im dualen Gesundheitssystem",
+  "sum": "Scoping Review zu Implementierungs-Zielen und Problem-Framing in Koreanischer Medizin in Südkorea, ein institutionell anerkanntes paralleles System mit separaten Strukturen.",
+  "result": "22 Studien inkludiert: alle 22 waren auf Arrangements fokussiert, keine auf diskrete Interventionen. Klinische Pfade häufigster Target (8/22), dann Programme und kollaborative Arrangements (je 4/22). Operationalisierung primärer Implementierungs-Focus (11 Studien); Diffusion/Adoption, Koordination, formale Eingliederung je 3; Legitimation 2. Keine Studie fokussierte primär auf Sustainment.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43235385",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Faro EZ et al.",
+  "pubdate": "01.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15768-5",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "USA – Fragestellung zu Implementierungs-Determinanten systemunabhängig relevant.",
+  "title": "Implementierung pränataler Psychogesundheit in Home-Visiting-Programmen",
+  "sum": "Formative Evaluierung zur Anpassung von Implementierungs-Strategien für Mothers and Babies-Intervention in US-Hausbesuchs-Programmen mit partizipativer Einbindung von Patienten und Stakeholdern.",
+  "result": "Identifiziert wurden vier Barriere-Domänen: kulturelle/religiöse Normen, begrenzte Actionability und procedurale Unsicherheit, Angst/Stigma, strukturelle Constraints. Co-entwickelte Strategien: kulturelles Storytelling, Faith-Leader-Engagement, Peer-LED WhatsApp-Education, anonyme digitale Support-Mechanismen, dezentralisierte Community-basierte Service-Delivery.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43229201",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "K C S et al.",
+  "pubdate": "01.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12913-026-15760-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nepal – Policy-Implementierungs-Assessment-Methodik systemunabhängig relevant.",
+  "title": "Operationale Umsetzung Nepals Arzneimittel-Politik",
+  "sum": "Mixed-Methods-Assessment zur operationalen Umsetzung der National Medicines Policy 1995 in Nepal mittels Dokumentenanalyse und 25 Key-Informant-Interviews.",
+  "result": "Von 44 Policy-Aktionen: 10 (22,7%) voll operativ (FO), 18 (40,9%) teilweise operativ (PO), 16 (36,4%) nicht operativ (NO); Operativer Status Index 0,43. Access (OSI 0,50): moderate Fortschritte; Quality & Safety (OSI 0,53): höchster Status durch Produktstandards; Rational Use (OSI 0,27): schwächste Domäne, keine Aktion voll operativ. Enabling Functions (OSI 0,30): begrenzt mit Governance- und M&E-Defiziten.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43240982",
   "journal": "BMJ Open",
   "year": "2026",
