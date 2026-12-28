@@ -2420,11 +2420,13 @@ const CATS = [
    hinweis:"Wie hält ein Gesundheitssystem einer Krise stand und arbeitet danach weiter? Gemessen am 13.11.2026 bringt das Thema 5,5 Arbeiten am Tag hervor und überschneidet sich zu 30 Prozent mit den laufenden Hubs - zu wenig und zu verflochten für einen eigenen Hub. Diese Quellen führen zu den Rahmenwerken, den Länderberichten und der Vorsorgeplanung."},
   {id:"gm", h:285, num:"07", name:"Gesundheitsmanagement & Versorgungssteuerung",
    hinweis:"Wie Versorgung gesteuert wird, wenn sie über einen einzelnen Behandlungsfall hinausgeht: Managed Care und integrierte Versorgung, die Disease-Management-Programme, das Case Management, das Selbstmanagement der Patientinnen und Patienten und das betriebliche Gesundheitsmanagement. Gemessen am 27.12.2026 bringt das Feld 15,2 Arbeiten am Tag hervor und überschneidet sich zu 62,3 Prozent mit den laufenden Hubs, davon 18,4 Prozent mit dem Reha-Hub und 16,8 Prozent mit dem Pflege-Hub. Übrig bleiben 4,7 Arbeiten am Tag, die in keinem Hub liegen, zu wenige für einen eigenen Hub. Das größte Unterfeld ist mit 6,8 Arbeiten am Tag das betriebliche Gesundheitsmanagement, das kleinste mit neun Arbeiten im Jahr das Populationsmanagement. Diese Quellen führen zu den Verbänden, den Programmzulassungen, den Qualitätsindikatoren und den Evaluationen."},
-  {id:"openaccess", h:150, num:"08", name:"Open Access & Discovery"},
-  {id:"volltext", h:100, num:"09", name:"Volltext-Datenbanken"},
-  {id:"register", h:212, num:"10", name:"Studien- & Reviewregister"},
-  {id:"policy", h:338, num:"11", name:"Health Services Research & Gesundheitspolitik"},
-  {id:"preprint", h:46, num:"12", name:"Preprints & Graue Literatur"},
+  {id:"amb", h:170, num:"08", name:"Ambulantisierung & Sektorengrenze",
+   hinweis:"Was bisher stationär erbracht wurde und künftig ambulant erbracht werden soll: ambulantes Operieren nach Paragraf 115b SGB V mit dem AOP-Katalog, die sektorengleiche Vergütung über die Hybrid-DRG, die ambulante spezialfachärztliche Versorgung nach Paragraf 116b und die Krankenhausbehandlung zu Hause. Gemessen am 28.12.2026 bringt das Feld 3,8 Arbeiten am Tag hervor, überschneidet sich zu 59,9 Prozent mit den laufenden Hubs und lässt 1,2 Arbeiten am Tag übrig, die in keinem Hub liegen. Hier entscheidet die Menge: Die deutsche Debatte um AOP-Katalog und Hybrid-DRG steht in Fachzeitschriften und grauer Literatur, nicht in PubMed, und die internationale Literatur zählt die Tageschirurgie je Eingriff in den Fachgebieten. Diese Quellen führen deshalb zu den Katalogen, den Vergütungsregeln, der Krankenhausstatistik und den Zielquoten der Tageschirurgie."},
+  {id:"openaccess", h:150, num:"09", name:"Open Access & Discovery"},
+  {id:"volltext", h:100, num:"10", name:"Volltext-Datenbanken"},
+  {id:"register", h:212, num:"11", name:"Studien- & Reviewregister"},
+  {id:"policy", h:338, num:"12", name:"Health Services Research & Gesundheitspolitik"},
+  {id:"preprint", h:46, num:"13", name:"Preprints & Graue Literatur"},
 ];
 // === CATS-BLOCK-ENDE ===
 
@@ -2566,6 +2568,24 @@ const DB = [
   {c:"gm", n:"Bundesanstalt für Arbeitsschutz und Arbeitsmedizin", de:1, d:"Ressortforschungseinrichtung zu Arbeitsschutz und Arbeitsmedizin, mit der Gefährdungsbeurteilung psychischer Belastung und dem Stressreport.", t:"portal", u:"https://www.baua.de/DE/Home/Home_node.html"},
   {c:"gm", n:"GKV-Spitzenverband, Prävention", de:1, d:"Herausgeber des Leitfadens Prävention nach Paragraf 20 SGB V und des Präventionsberichts mit den Ausgaben je Handlungsfeld.", t:"portal", u:"https://www.gkv-spitzenverband.de/"},
   {c:"gm", n:"Nationale Präventionskonferenz", de:1, d:"Gremium der Sozialversicherungsträger nach dem Präventionsgesetz, mit der Bundesrahmenempfehlung und dem Präventionsbericht.", t:"portal", u:"https://www.npk-info.de/"},
+  // Ambulantisierung & Sektorengrenze
+  {c:"amb", n:"PubMed mit Ambulantisierungs-Filter", d:"Die Suche wird um die MeSH-Begriffe für ambulantes Operieren, ambulante Versorgung, Tageskliniken und Krankenhausbehandlung zu Hause erweitert.", t:"live", u:"https://pubmed.ncbi.nlm.nih.gov/?term=%s+AND+(%22Ambulatory+Surgical+Procedures%22%5BMeSH%5D+OR+%22Ambulatory+Care%22%5BMeSH%5D+OR+%22Surgicenters%22%5BMeSH%5D+OR+%22Day+Care%2C+Medical%22%5BMeSH%5D+OR+%22Home+Care+Services%2C+Hospital-Based%22%5BMeSH%5D)"},
+  {c:"amb", n:"Bundesverband Medizinische Versorgungszentren", de:1, d:"Verband der Medizinischen Versorgungszentren, mit Zahlen zur Trägerschaft und zur ambulanten Strukturentwicklung.", t:"live", u:"https://www.bmvz.de/?s=%s"},
+  {c:"amb", n:"Spitzenverband Fachärzte Deutschlands", de:1, d:"Verband der fachärztlichen Berufsverbände, mit Positionen zur Sektorengrenze, zur Hybrid-DRG und zur ambulanten Weiterbildung.", t:"live", u:"https://www.spifa.de/?s=%s"},
+  {c:"amb", n:"Statistisches Bundesamt, Krankenhausstatistik", de:1, d:"Fallzahlen, Verweildauer und Bettenauslastung der Krankenhäuser, dazu die Statistik der ambulanten Operationen.", t:"live", u:"https://www.destatis.de/SiteGlobals/Forms/Suche/Servicesuche_Formular.html?nn=206104&templateQueryString=%s"},
+  {c:"amb", n:"Bundesärztekammer", de:1, d:"Stellungnahmen zur Sektorengrenze, zur Weiterbildung im ambulanten Bereich und zur Qualitätssicherung.", t:"live", u:"https://www.bundesaerztekammer.de/suche?tx_solr%5Bq%5D=%s"},
+  {c:"amb", n:"International Association for Ambulatory Surgery", d:"Weltverband der Tageschirurgie, mit der internationalen Statistik ambulant erbringbarer Eingriffe und der Zeitschrift Ambulatory Surgery.", t:"live", u:"https://www.iaas-med.com/?s=%s"},
+  {c:"amb", n:"NHS England", d:"Die englischen Programme zu virtuellen Stationen und Tageschirurgie, mit Leitfäden und Monatszahlen.", t:"live", u:"https://www.england.nhs.uk/?s=%s"},
+  {c:"amb", n:"Getting It Right First Time", d:"Programm des NHS England zur Prozessverbesserung, mit Zielquoten für Tageschirurgie je Fachgebiet.", t:"live", u:"https://gettingitrightfirsttime.co.uk/?s=%s"},
+  {c:"amb", n:"KBV, Ambulantes Operieren", de:1, d:"Der Vertrag nach Paragraf 115b SGB V mit dem AOP-Katalog, den Abrechnungsregeln und den jährlichen Änderungen.", t:"portal", u:"https://www.kbv.de/html/ambulantes_operieren.php"},
+  {c:"amb", n:"Bundesverband Ambulantes Operieren", de:1, d:"Berufsverband der ambulant operierenden Ärztinnen und Ärzte, mit Stellungnahmen zum AOP-Katalog und zur Vergütung.", t:"portal", u:"https://www.operieren.de/"},
+  {c:"amb", n:"Deutsche Krankenhausgesellschaft", de:1, d:"Spitzenverband der Krankenhausträger, Vertragspartner des AOP-Vertrags, mit Positionen zur Krankenhausreform.", t:"portal", u:"https://www.dkgev.de/"},
+  {c:"amb", n:"InEK", de:1, d:"Institut für das Entgeltsystem im Krankenhaus, Rechenstelle der Hybrid-DRG und des Fallpauschalenkatalogs.", t:"portal", u:"https://www.g-drg.de/"},
+  {c:"amb", n:"IGES Institut", de:1, d:"Forschungs- und Beratungsinstitut mit Gutachten zum Ambulantisierungspotenzial und zur sektorengleichen Vergütung.", t:"portal", u:"https://www.iges.com/"},
+  {c:"amb", n:"ASV-Servicestelle", de:1, d:"Informationsstelle zur ambulanten spezialfachärztlichen Versorgung nach Paragraf 116b SGB V, mit dem Verzeichnis der ASV-Teams.", t:"portal", u:"https://www.asv-servicestelle.de/"},
+  {c:"amb", n:"IQTIG", de:1, d:"Institut für Qualitätssicherung und Transparenz im Gesundheitswesen, zuständig auch für die Qualitätssicherung ambulanter Operationen.", t:"portal", u:"https://iqtig.org/"},
+  {c:"amb", n:"British Association of Day Surgery", d:"Britischer Fachverband der Tageschirurgie, Herausgeber der Directory of Procedures mit Zielquoten je Eingriff.", t:"portal", u:"https://bads.co.uk/"},
+  {c:"amb", n:"Ambulatory Surgery Center Association", d:"US-Verband der ambulanten Operationszentren, mit Qualitätsdaten und Vergütungsfragen.", t:"portal", u:"https://www.ascassociation.org/"},
 ];
 // === DB-BLOCK-ENDE ===
 
@@ -2689,6 +2709,7 @@ const CHIPS = [
   "integrierte Versorgung",
   "betriebliche Gesundheitsförderung",
   "sektorenübergreifende Versorgung",
+  "Ambulantisierung",
   "Resilienz",
   "Methodik",
 ];
