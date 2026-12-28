@@ -1,9 +1,9 @@
 {
- "stand": "27.12.2026",
+ "stand": "28.12.2026",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
-  "zulassung": 37,
+  "zulassung": 36,
   "gutachten": 26,
   "ohne_hub": 8,
   "bekanntmachungen_gelesen": 3,
@@ -22,7 +22,7 @@
   "verfahren_zugeordnet": 0,
   "mvf_bekannt": 40,
   "mvf_neu": 40,
-  "mvf_offen": 125,
+  "mvf_offen": 124,
   "mvf_mit_bezug": 14,
   "mvf_vorher": 0,
   "antrag_schon_usa": 13
@@ -3515,26 +3515,6 @@
     "ncd"
    ],
    "satz": "Die FDA hat Atacicept-VYMJ (Trutakna) zur Verringerung der Proteinurie bei primärer Immunglobulin-A-Nephropathie zugelassen."
-  },
-  {
-   "stufe": "zulassung",
-   "datum": "2026-06-30",
-   "name": "Itvisma",
-   "wirkstoff": "onasemnogene abeparvovec",
-   "gebiet_mesh": "Muscular Atrophy, Spinal",
-   "atc": "M09AX09",
-   "inhaber": "Novartis Europharm Limited",
-   "kennzeichen": [],
-   "gutachten": "",
-   "nummer": "EMEA/H/C/006498",
-   "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/itvisma",
-   "indikation_en": "Itvisma is indicated for the treatment of 5q spinal muscular atrophy (SMA) with a bi-allelic mutation in the SMN1 gene in patients 2 years of age and older.",
-   "hubs": [
-    "muskel",
-    "neuro",
-    "genom"
-   ],
-   "satz": "Itvisma (Onasemnogene abeparvovec) ist zur Behandlung der spinalen Muskelatrophie Typ 5q mit bi-allelischer SMN1-Gen-Mutation bei Patienten ab 2 Jahren zugelassen."
   },
   {
    "stufe": "gutachten",

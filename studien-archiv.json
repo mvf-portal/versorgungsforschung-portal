@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43235406",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Mallick LM et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15629-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Lernpotential für Länder mit Ressourcenbegrenzungen; Methodik auf deutsches Setting begrenzt übertragbar.",
+  "title": "Qualitätsmessung in Primärversorgung: Rahmenwerk für Äthiopien",
+  "sum": "Eine Service-Provision-Assessment bewertete Qualitätsstandards in 1.158 äthiopischen Gesundheitseinrichtungen anhand der High-Quality Health Systems Dimension.",
+  "result": "Einrichtungen erfüllten landesweit 46% der Qualitätsstandards. Evidence-based Care zeigte niedrigste Ergebnisse (32%), Competent Systems (51%) und Positive User Experience (50%) höher. Erhebliche regionale Disparitäten: Addis Ababa am höchsten, Somali und Gambella konsistent am niedrigsten.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43235178",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Yihunie EB et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15719-0",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Äthiopien mit Ressourcenknappheit; begrenzt übertragbar auf deutsches System mit stabiler Infrastruktur.",
+  "title": "Medizintechnik-Management in äthiopischen Lehrkrankenhäusern",
+  "sum": "Querschnittsstudie in sieben äthiopischen Universitätskrankenhäusern identifizierte Managementlücken und Ausfallgründe der Medizintechnik.",
+  "result": "Verzögerte Ersatzteilbeschaffung bei 100% der Häuser (7/7), Budget-Engpässe und Ersatzteilmangel bei 85,7% (6/7), Personalschulungsdefizite 71,4%, Stromfluktuationen und Wartungsmittelknappheit bei 71,4% assoziiert mit häufigen Ausfällen.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43235160",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Šeblová J et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15715-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Tschechien, ähnliche Systemstruktur; Erkenntnisse zu Stressmanagement im deutschsprachigen Raum anwendbar.",
+  "title": "Psychische Gesundheit von Gesundheitspersonal: Machbarkeitsstudie zu Interventionen",
+  "sum": "Machbarkeitsstudie pilotierte individual- und teambasierte Interventionen für 268 Beschäftigte in fünf tschechischen Krankenhäusern zur Verbesserung von Wohlbefinden.",
+  "result": "Beide Interventionsformate bewerteten Teilnehmer als akzeptabel. Im Team-Programm berichteten 63% verbesserte Kommunikation mit Vorgesetzten, 61% neue Information, 51% praktische Fertigkeiten. Pooled: 19% psychologische Belastung, 25% reduziertes Wohlbefinden, 14,6% erwogen Berufsausstieg.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43229678",
+  "journal": "J Dtsch Dermatol Ges",
+  "year": "2026",
+  "author": "Preis S et al.",
+  "pubdate": "22.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1111/ddg.70609",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, TREATgermany-Registrierung; direkt auf deutsches Gesundheitssystem anwendbar.",
+  "title": "Geschlechtsspezifische Behandlungserwartungen bei Neurodermitis",
+  "sum": "Querschnittsstudie analysierte Behandlungserwartungen von 1.661 Patienten (756 Frauen, 905 Männer) mit mittelschwerer bis schwerer Neurodermitis aus der TREATgermany-Registrierung.",
+  "result": "Juckreizlinderung höchstes Ziel bei ~90% beider Geschlechter. Frauen berichteten signifikant höhere Erwartungen in 14 von 25 Items; größte Unterschiede bei Selbstvertrauen, Krankheitsprogression-Angst, Behandlungskosten. Frauen priorisierten häufiger Reduktion Arztbesuche und weniger Nebenwirkungen.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43229221",
+  "journal": "Health Res Policy Syst",
+  "year": "2026",
+  "author": "Zemek R et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12961-026-01570-6",
+  "pubtype": [
+   "Journal Article",
+   "Letter"
+  ],
+  "errata": [],
+  "transfer": "Kanada, Learning Health Systems-Konzept; Prinzipien systemunabhängig, für deutsches Versorgungssystem adaptierbar.",
+  "title": "Learning Health Systems in ambulanter Spezialversorgung: kanadische Fallstudie",
+  "sum": "Qualitative Fallstudie beschrieb praktische Gestaltung eines Learning Health Systems im ambulanten Concussion-Netzwerk basierend auf LHS Action Framework.",
+  "result": "Kernerkenntnisse: Proaktive Integration von Datenerfassungselementen in elektronische Krankenakten essentiell; Einbindung Patient Advisory Committees zentral. Barrieren: institutionenübergreifende Koordination, Datensicherheit, finanzielle Ressourcen; Chancen: Verbesserung klinischer Prozesse durch systematische Evidenzintegration.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43229190",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Yan T et al.",
+  "pubdate": "01.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12913-026-15762-x",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China-Daten, andere Gesundheitssystembedingungen; Methodologie relevant, Ergebnisse nicht direkt übertragbar.",
+  "title": "Kosteneffektivität von PHI im Prostatakrebsscreening: China",
+  "sum": "Markov-Simulation verglich Kosteneffektivität der Prostate Health Index (PHI) versus PSA-Strategie beim Screening in China mit unterschiedlichen Screeningaltern und Intervallen.",
+  "result": "PHI-Strategie (Alter 50, alle 4 Jahre, Cutoff 35) reduzierte Diagnostikkosten um 30,1%, Gesamtkosten um 6,4%, vermied 1.815 unnötige Biopsien (62,9%). ICER: 34.852$/QALY, bei China GDP-Schwelle kosteneffektiv (3x).",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43241651",
   "journal": "J Am Med Dir Assoc",
   "year": "2026",
