@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43250227",
+  "journal": "Neurol Clin Pract",
+  "year": "2026",
+  "author": "Slenders JPL et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1212/CPJ.0000000000200695",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Sozialversicherungssystem, direkter Transfer auf deutsches System möglich",
+  "title": "Kosteneffektivität von Screening emotionaler und kognitiver Probleme nach Schlaganfall",
+  "sum": "Cluster-randomisierte Studie zur ökonomischen Bewertung eines Screening- und Versorgungsinterventions-Programmes für emotionale und kognitive Probleme nach Schlaganfall in niederländischen Krankenhäusern.",
+  "result": "Nach einem Jahr zeigte die ECO-Stroke-Intervention eine höhere QALY-Differenz (0,046; 95%-KI 0,017–0,074) bei ähnlichen Kosten (−634 €; 95%-KI −5.547–4.009). Bei einer Zahlungsbereitschaft von 50.000 € betrug die Wahrscheinlichkeit der Kosteneffektivität 87%. Die Intervention könnte kosteneffektiv sein.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43250104",
+  "journal": "PLOS Glob Public Health",
+  "year": "2026",
+  "author": "Berner-Rodoreda A et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1371/journal.pgph.0007698",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, deutsche Daten, direkt übertragbar auf deutsche Public-Health-Strukturen",
+  "title": "Evidenz und Politikberatung in Unsicherheit: Rolle des RKI in der COVID-19-Pandemie",
+  "sum": "Qualitative Studie mit Fokusgruppen und Interviews, die die Schnittstelle zwischen Wissenschaft und Politikberatung beim Robert-Koch-Institut während COVID-19 in Deutschlands föderaler Struktur untersucht.",
+  "result": "Vier übergeordnete Themen identifiziert: RKI wurde für Expertise und Synthesen geschätzt, aber seine Rolle wurde in strategischen Unsicherheiten unscharf; Mangel an Transparenz bei politischen Entscheidungen; Interdisziplinarität der RKI-Arbeit wurde hervorgehoben; Zusammenarbeit über Ebenen und Öffentlichkommunikation als entscheidend wahrgenommen.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43249973",
+  "journal": "EClinicalMedicine",
+  "year": "2026",
+  "author": "Livingston EH et al.",
+  "pubdate": "01.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.eclinm.2026.104355",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nur bedingt: US-Daten, fragmentierte Versicherung; Fragestellung aber systemunabhängig",
+  "title": "Tirzepatide in der Routineversorgung: Gewichtsverlust und Therapieabbruch",
+  "sum": "Retrospektive Kohortenstudie zu Wirksamkeit, Persistenz und Dosiseskalation von Tirzepatide unter Routinebedingungen in US-Universitätskliniken mit Daten von über 70.000 Patienten mit Baseline-Gewicht.",
+  "result": "Mittlerer Gewichtsverlust 8,0–9,8% nach 52–104 Wochen; Therapiepersistenz 56,0% nach 6 Monaten, 10,4% nach 104 Wochen. Typ-2-Diabetes war mit weniger Gewichtsverlust assoziiert (6,3% vs. 9,4%). Prior GLP-1-Exposition war protektiv (adjustierte OR 0,78; 95%-KI 0,758–0,802).",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43249436",
+  "journal": "J Hepatocell Carcinoma",
+  "year": "2026",
+  "author": "Sim YK et al.",
+  "pubdate": "22.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.2147/JHC.S635799",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Asien-Pazifik, andere Systeme; aber Versorgungszugang und -kontinuität als Outcome systemübergreifend relevant",
+  "title": "Hepatozelluläres Karzinom: klinische und sozioökonomische Prognosefaktoren in Asien-Pazifik",
+  "sum": "Analyse von 2.505 HCC-Patienten aus der INSIGHT-Registry über neun Asien-Pazifik-Regionen zur Identifikation klinischer und sozioökonomischer Faktoren assoziiert mit Überleben, stratifiziert nach BCLC-Stadium.",
+  "result": "Alter, logarithmiertes AFP und ALBI unabhängig mit schlechterem Überleben assoziiert. Netzwerkanalyse zeigte Trennung in klinische Gruppe (BCLC, ALBI, Behandlung) und Versorgungsgruppe (Beschäftigung, Bildung, Distanz zum Krankenhaus). Weniger als 1/2 Tag bis zum Krankenhaus assoziiert mit längerem Überleben.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43249388",
+  "journal": "Cureus",
+  "year": "2026",
+  "author": "Rizzuti GM",
+  "pubdate": "27.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.7759/cureus.121783",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland und Italien, deutsche Routinedaten, direkt zu Qualitätsindikatoren im deutschen System anwendbar",
+  "title": "Hüftfraktur-OP-Timing: Unterschiede deutscher und italienischer Qualitätsindikatoren",
+  "sum": "Vergleichende Analyse deutscher und venezianischer Routinedaten zu verschiedenen Schwellenwertdefinitionen für die Zeit zur Hüftfraktur-Operation (OP) und deren Auswirkung auf gemessene Zielquoten.",
+  "result": "In Deutschland erreichten 88,11% eine 24-Stunden-Grenze, 92,13% unter Berücksichtigung oraler Antikoagulanzien, 97,04% eine 48-Stunden-Grenze. Verbesserung 2023–2025: 2,33, 1,58, 0,38 Prozentpunkte. In Venetien führten unterschiedliche Indikatoren in 11 von 102 Krankenhausjahren zu abweichenden Benchmarkbewertungen.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
+  "pmid": "43243936",
+  "journal": "J Epidemiol",
+  "year": "2026",
+  "author": "Taniguchi Y et al.",
+  "pubdate": "26.12.2026",
+  "added": "27.12.2026",
+  "doi": "10.2188/jea.JE20260311",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "GUS-Länder mit anderen Ressourcenlagen; Fragestellung aber zu sozialen Determinanten systemunabhängig",
+  "title": "Krebsfrüherkennung: Disparitäten zwischen Migranten und japanischen Bewohnern",
+  "sum": "Registerstudie zu Unterschieden in der Krebsfrüherkennungsbeteiligung zwischen ausländischen und japanischen Bewohnern einer Stadt mit Daten von 15.564 Erwachsenen aus neun GUS-Ländern zur Assoziation zwischen Ernährungssicherheit und psychischer Belastung.",
+  "result": "Moderate (OR 1,30; 95%-KI 1,13–1,51) und schwere Ernährungsunsicherheit (OR 1,63; 95%-KI 1,29–2,06) waren signifikant mit höherer psychischer Belastung assoziiert. Unterschied nicht nach Geschlecht, aber variabel nach Alter und Land.",
+  "aufgenommen": "2026-12-29"
+ },
+ {
   "pmid": "43235406",
   "journal": "BMC Health Serv Res",
   "year": "2026",
