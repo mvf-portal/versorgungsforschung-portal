@@ -1,5 +1,133 @@
 [
  {
+  "pmid": "43252507",
+  "journal": "Health Serv Res",
+  "year": "2027",
+  "author": "Huang K",
+  "pubdate": "Feb. 2027",
+  "added": "29.12.2026",
+  "doi": "10.1111/1475-6773.70193",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Kontext; Frage nach Kompetenzausweitung aber systemübergreifend relevant, begrenzte Übertragbarkeit auf deutsches Vergütungsmodell.",
+  "title": "Erweiterung der Kompetenzen von Pflegefachpersonen und Zugang zur Primärversorgung",
+  "sum": "Studie untersuchte mittels Differenzen-von-Differenzen-Analyse, wie staatliche Reformen zur Ausweitung der Handlungsautonomie von Nurse Practitioners den Zugang zur Primärversorgung in den USA beeinflussen.",
+  "result": "Ausweitung der NP-Praxis war assoziiert mit einem Anstieg von 0,7 Prozentpunkten bei der Wahrscheinlichkeit, einen Hausarzt zu haben (p < 0,01), aber nur für weiße Befragte statistisch signifikant (0,8 Prozentpunkte, p < 0,01). Für schwarze und hispanische Befragte zeigten sich keine signifikanten Verbesserungen nach wild cluster bootstrap inference.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43252391",
+  "journal": "Health Serv Res",
+  "year": "2027",
+  "author": "Soltoff AE et al.",
+  "pubdate": "Feb. 2027",
+  "added": "29.12.2026",
+  "doi": "10.1111/1475-6773.70203",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten; Frage nach Kapitalstruktur und Ressourcenallokation systemübergreifend relevant.",
+  "title": "Private-Equity-Übernahmen und Verschiebung von Pflegeausgaben in Hospizen",
+  "sum": "Differenzen-von-Differenzen-Analyse untersuchte Auswirkungen von Private-Equity-Akquisitionen auf Betriebsausgaben in US-amerikanischen Hospizen (2015–2022).",
+  "result": "PE-Übernahmen führten zu Reduktion direkter Pflegekosten um 5,5 US$ oder 6,6% pro Patiententag (95%-CI: -8,5 bis -2,6), bei drei großen PE-Firmen sogar um 14,5 US$ (-15,9%), parallel zu Steigerung administrativer Kosten um 13,6 US$ pro Patiententag (+17,0%). Gesamtausgaben blieben unverändert.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43248883",
+  "journal": "Prev Med Rep",
+  "year": "2026",
+  "author": "Munas M et al.",
+  "pubdate": "13.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.pmedr.2026.103791",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Daten; Fragen zu Screening-Akzeptanz und Kommunikation systemübergreifend relevant, aber UK-Screening-Kontext anders als Deutschland.",
+  "title": "Lungenkrebsscreening jenseits von 75 Jahren im UK (qualitativ)",
+  "sum": "Qualitative Interviewstudie mit 24 Teilnehmern im Alter von 75–80 Jahren explorierte Wahrnehmungen, Entscheidungsfaktoren und Erfahrungen beim Lung Health Check Plus-Programm im UK.",
+  "result": "Lungenkrebsscreening wurde als ernst und oft tödlich wahrgenommen, geprägt von persönlicher Erfahrung und Trauer. Angst und Fatalismus koexistierten mit Erkenntnis, dass Screening Sicherheit, Früherkennung und Wahlfreiheit bietet. Wahrnehmtes Risiko, Rauchgeschichte, Familienermutigung und Überzeugungen beeinflussten Teilnahmeentscheidung. Programmerfahrungen waren überwiegend positiv; Patienten schätzten mobile Services, supportives Personal und Erklärungen. Kognitive Assessments führten zu gemischten Reaktionen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43235367",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Aidoo-Frimpong G et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15750-1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Ghana-Kontext; partizipative Methoden und Implementierungsdesign aber auf deutsche Versorgungsstrukturen übertragbar.",
+  "title": "Partizipative Entwicklung von HIV-Prävention für junge Frauen in Ghana",
+  "sum": "Qualitative Co-Creation-Studie mit Fokusgruppen und Nominalgruppentechnik identifizierte Barrieren und co-entwickelte implementierungsfähige Strategien zur Verbesserung von HIV-Selbsttest und PrEP-Nutzung.",
+  "result": "Vier übergeordnete Barrieren wurden identifiziert: kulturelle/religiöse Normen, begrenzte Handlungskompetenz, Angst/Stigma und strukturelle Hürden (Servicequalität, Finanzierung, Geografie). Teilnehmende co-designten multilevel-Strategien: kulturgestützte Storytelling, Einbindung von Religionsführern, Peer-LED WhatsApp-Bildung, anonyme digitale Unterstützung, dezentralisierte Community-basierte Services.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43235163",
+  "journal": "BMC Health Serv Res",
+  "year": "2026",
+  "author": "Zembe J et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12913-026-15712-7",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Südafrika/Sierra Leone; Erkenntnisse zu Governance und Systemresilienz aber auf deutsche Pandemie-Vorbereitung übertragbar.",
+  "title": "Pandemie-Führung und Resilienzkapazitäten in Südafrika und Sierra Leone",
+  "sum": "Qualitative Vergleichsfallstudie analysierte strategische Führungsantworten und Resilienzkapazitäten während COVID-19 in zwei Ländern mit unterschiedlichen Krisen-Erfahrungen.",
+  "result": "Sierra Leone setzte auf adaptive und absorptive Kapazitäten, Südafrika zeigte starke adaptive Kapazität, aber Absorptions-Schwächen. Neun Themen entstanden; vier Hauptthemen waren Koordination, Ressourcenmobilisierung, Krisenkommunikation und multisektorale Partnerschaften. Effektive Pandemie-Führung erfordert Integration aller drei komplementären Kapazitäten (adaptiv, absorptiv, transformativ), nicht isolierte Präsenz einzelner.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43226738",
+  "journal": "JMIR Res Protoc",
+  "year": "2026",
+  "author": "Halbig C et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.2196/101526",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland (Studie an deutschem Standort – Universitätsmedizin Halle); direkt auf deutsche Langzeitpflegeeinrichtungen übertragbar.",
+  "title": "Augmented Reality für klinische Dashboards in Langzeitpflege (Entwicklungsprotokoll)",
+  "sum": "Qualitatives Studienprotokoll beschreibt partizipative Entwicklung eines AR-gestützten klinischen Dashboards für Pflegefachpersonen in stationärer Langzeitpflege mittels Fokusgruppen und Gioia-Methodologie.",
+  "result": "Studie wurde im April 2025 finanziert und läuft bis März 2027. Etwa 10–12 Pflegefachpersonen partizipieren. Erste Entwicklungsphase aktiv; Datenerhebung und Prototypentwicklung im Gange. Erkenntnisse sollen ab Ende 2026/Anfang 2027 disseminiert werden. Vorab-Befunde zeigen, dass benutzer-zentrierte Entwicklung kontextsensitive digitale Technologien für die Versorgungspraxis ermöglicht.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43223697",
+  "journal": "Obes Rev",
+  "year": "2026",
+  "author": "Vandevijvere S et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1111/obr.70267",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Daten und Erkenntnisse aus Österreich, Schweiz, Deutschland und anderen Ländern; Governance- und Politikbewertungs-Framework auf deutsches System direkt übertragbar.",
+  "title": "Food-EPI: 10 Jahre Politikbewertung zur Lebensmittelumgebung in 40+ Ländern",
+  "sum": "Narrative Übersichtsarbeit wertet Erfahrungen aus über 40 Ländern bei Implementierung des Healthy Food Environment Policy Index (Food-EPI) aus und beschreibt ein Roadmap für Food-EPI 2.0 als Teil von INFORMAS DECADE2.",
+  "result": "Food-EPI wurde in über 40 Ländern implementiert und zeigte konsistent Lücken: Fiskalmaßnahmen, Regulierung ungesunder Lebensmittelmarketing, Front-of-Pack-Kennzeichnung und Schulernährungspolitiken schwach; persistente Herausforderungen sind schwaches Monitoring, fragmentierte Governance, limitierte Ressourcen und Industrieeinfluss. Food-EPI 2.0 soll Nachhaltigkeitsaspekte integrieren, Indikatoren erweitern, regionale/lokale Bewertungen ermöglichen und interaktive Dashboards entwickeln.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43250227",
   "journal": "Neurol Clin Pract",
   "year": "2026",
