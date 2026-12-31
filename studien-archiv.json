@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43255915",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Jingjing G et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fpubh.2026.2048832",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "USA und UK, international, Frage zur Chancengleichheit systemübergreifend relevant",
+  "title": "Chancengleichheit beim Zugang zu Digital-Health: Rolle von Kapazität und Ermessen",
+  "sum": "Narrative Review zur Produktion von Chancengleichheit beim Zugang zu Digital-Health-Diensten, integrierend Health Services Research, Implementation Science und Public Administration.",
+  "result": "Drei zentrale Erkenntnisse: (1) Digitale Kapazität ist in USA niedrig dort, wo Bedarf hoch ist; (2) Angebote digital gestützter Services sind sozial ungleich verteilt; (3) Street-Level-Discretion kann Zugang rationing oder reparieren. Framework entwickelt mit vier Organisationstypen. Politische Prioritäten identifiziert: Finanzierung von Inklusion, universale Angebote, geschützte Nichtrechnungsrouten, strukturiertes Ermessen.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255631",
+  "journal": "GMS Hyg Infect Control",
+  "year": "2026",
+  "author": "Diel R et al.",
+  "pubdate": "18.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3205/dgkh000696",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Routinedaten, GKV-Perspektive, aktuelle Vergütungsparameter 2025–2026",
+  "title": "Kosten von Hepatitis A in Deutschland aktualisiert",
+  "sum": "Kostenanalyse-Modell der Hepatitis-A-Erkrankung in Deutschland mit aktuellen Daten zu direkten medizinischen Ausgaben und Produktivitätsverlusten.",
+  "result": "Stationäre Vergütung 3.880–4.148 €, direkte medizinische Ausgaben 2.522–2.693 € pro Patient. Produktivitätsverlust 5.610 €, Gesamtkosten ≥16 Jahre 5.553 € pro Patient. Gesellschaftliche Kosten für 1.467 Fälle (2025): 8,15 Millionen €. Hospitalisierungswahrscheinlichkeit 64 %, mittlere Arbeitsunfähigkeit 35,08 Tage.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255267",
+  "journal": "J Patient Saf",
+  "year": "2026",
+  "author": "van Beekum KE et al.",
+  "pubdate": "25.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1097/PTS.0000000000001620",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbare Healthcarestruktur, systemische Perspektive",
+  "title": "Risiken medizinischer Geräte im Krankenhaus und ambulanter Versorgung",
+  "sum": "Qualitative Studie zu Sicherheitsrisiken medizinischer Geräte in Krankenhäusern und Homecare-Settings basierend auf 14 Experteninterviews.",
+  "result": "Fünf Hazards im Krankenhaus identifiziert: Geräteknappheit, Personalengpässe und Schulungsdefizite, steigende Interoperabilität/Integration, Alarmüberflutung, KI-Risiken. Im Hospital-Care-at-Home: Settingwechsel und Nutzerwechsel, unterentwickelte Richtlinien, Datenübergabe- und Qualitätsprobleme. Qualitätssicherung notwendig.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254580",
+  "journal": "Emerg Med J",
+  "year": "2026",
+  "author": "Smith BG et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1136/emermed-2026-215953",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK, aber klinische Prozesse und Implementierungsfragen systemübergreifend relevant",
+  "title": "Point-of-Care-Biomarker und KI für leichte Kopfverletzungen: klinische Perspektiven",
+  "sum": "Qualitative Studie zu Perspektiven von UK-Notfallärzten auf Blutbiomarker und KI-gestützte Entscheidungshilfen bei milder TBI mittels reflexiver thematischer Analyse (13 Interviews).",
+  "result": "Vier Kernthemen: CT als zentrales, aber imperfektes Entscheidungsinstrument (Unterschwelligkeit); diagnostische Unsicherheit und fragmentierte Nachsorge; Ressourcendruck und nationale Richtlinien; vorsichtige Offenheit gegenüber Biomarkern/KI unter Bedingungen (Leitlinienbestätigung, Workflow-Integration). Barrieren: begrenzte Nachsorgestrukturen, Kosten, Schulung, Zuverlässigkeitsbedenken.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254392",
+  "journal": "Health Serv Res",
+  "year": "2027",
+  "author": "Koukounas KG et al.",
+  "pubdate": "Feb. 2027",
+  "added": "29.12.2026",
+  "doi": "10.1111/1475-6773.70200",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nur bedingt übertragbar: US-Versicherungssystem, andere Vergütungsstrukturen als Deutschland",
+  "title": "Auswirkungen von Zahlungsrichtlinien auf Dialysepatienten mit Dual-Eligibility",
+  "sum": "Differenzen-in-Differenzen-Analyse der Auswirkungen von Zahlungsrichtlinienwechseln auf Versorgungsergebnisse bei dual-berechtigten Dialysepatienten in US-Bundesstaaten.",
+  "result": "Unbezahlte Zuzahlungen erhöht um 36,82 $ pro Patient-Monat (95%-KI: 32,09–41,55). Reisestrecke für dual-berechtigte Patienten um 7,37 % erhöht (95%-KI: 4,63–10,10 %). Mortalität, Hospitalisierung und Einrichtungsqualität unverändert. Studie zeigt Zugangsbarrieren durch Zahlung.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43251165",
+  "journal": "BMJ Qual Saf",
+  "year": "2026",
+  "author": "Opio-Te G et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1136/bmjqs-2026-020162",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK, aber Thema (Homecare, Chancengleichheit) in deutschem Kontext relevant",
+  "title": "Chancengleichheit und Sicherheit in der pädiatrischen Homecare-Versorgung",
+  "sum": "Realistische Review zur Entstehung von Chancengleichheit (Safety Equity) bei klinischer Verschlechterung in pädiatrischer Hospital-at-Home-Versorgung.",
+  "result": "43 Studien analysiert. Familien erkannten Verschlechterungen besser und eskalieren Bedenken zuverlässiger, wenn Kommunikation, Vorbereitung und Unterstützung Sinnherstellung, Versicherung, Vertrauen und geteilte Wachsamkeit fördern. Mechanismen wirken zuverlässiger, wenn Services sich an Familienfähigkeiten und Umstände anpassen. Tailoring ist zentral.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43252507",
   "journal": "Health Serv Res",
   "year": "2027",
