@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43261409",
+  "journal": "Int J Nurs Stud Adv",
+  "year": "2026",
+  "author": "Olvers MAJ et al.",
+  "pubdate": "06.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.ijnsa.2026.100782",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande, vergleichbares Sozialversicherungssystem mit dezentraler Pflegeorganisation.",
+  "title": "Shared Governance und Pflegenbeteiligung in niederländischen Krankenhäusern",
+  "sum": "Qualitative Studie zu Erfahrungen von Pflegekräften mit Shared-Governance-Rollen (Unit Practice Councils, Nurse Coordinators) für Pflegebeteiligung in einem niederländischen akademischen Krankenhaus.",
+  "result": "39 Pflegekräfte in 5 Fokusgruppen: Shared Governance förderte Autonomie, Accountability und Collaboration. Schlüsselbedingungen waren Führungsstil, dedizierte Zeit, Bewältigung von Teamwiderstand und Entwicklung von Fachkompetenz. Frühe Implementierung zeigte positive Effekte auf Engagement und Verbesserungspotenziale.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43256008",
+  "journal": "Br Paramed J",
+  "year": "2026",
+  "author": "Wolfe J et al.",
+  "pubdate": "01.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.29045/14784726.2026.12.11.3.77",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-System, aber Fragestellung zu Forschungsinfrastruktur und Workforce-Entwicklung systemübergreifend relevant.",
+  "title": "Forschungskapazität in britischen Rettungsdiensten: Benchmarking-Ergebnisse",
+  "sum": "Mixed-Methods-Benchmarking aller 13 unabhängigen UK-Rettungsdienste zur Forschungskapazität mittels Survey und Workshop.",
+  "result": "11 Services antworteten; 81,8% berichteten interprofessionelle Forschung, 72,7% nahmen an extern finanzierten Studien teil. Hauptthemen: Forschungslaufbahnen (inkl. Jobrollendefinition), Finanzierung und protected time, Training und Supervision. Schlüsselbarrieren: Personalknappheit (bes. Nurse Specialists), fragmentierte digitale Systeme, unzureichende Übergangsstrukturen.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43248946",
+  "journal": "Epilepsy Behav Rep",
+  "year": "2026",
+  "author": "Hadj-Allal Z et al.",
+  "pubdate": "04.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1016/j.ebr.2026.100907",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland, steuerfinanziertes System, aber Pfadimplementierung, interprofessionelle Koordination und Übergangsstrukturen relevant.",
+  "title": "Implementierung des finnischen Epilepsie-Versorgungspfads: Neurologen-Perspektiven",
+  "sum": "Mixed-Methods-Evaluierung der Implementierung eines nationalen Epilepsie-Versorgungspfads in Finnland durch Survey (n=61) und Interviews (n=14) mit Neuro- und Kinderneurolagen.",
+  "result": "89% betrachteten Pfad als effektiv, aber 52% waren mit Inter-Level-Kommunikation zufrieden, 37% mit Erkennung komplexer Epilepsie. 56% hatten digitalen Pfad, 72% hielten ihn für nützlich. Qualitativ: Collaboration positiv bewertet; Herausforderungen waren Personalknappheit, fragmentierte EHR-Systeme, problematische Pädiatrie-zu-Erwachsenen-Übergänge, regionale Variation.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43248341",
+  "journal": "Front Health Serv",
+  "year": "2026",
+  "author": "Nilsen P et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/frhs.2026.2052903",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Systemunabhängig; Rahmen für Governance und Qualitätskontrolle von AI-Werkzeugen in Wissensproduktion universell anwendbar.",
+  "title": "KI-Einsatz in akademischem Schreiben: Implementation-Science-Rahmen",
+  "sum": "Konzeptionelle Studie: Entwicklung eines funktionalen Taxonomie-Rahmens für Generative-AI-Nutzung in akademischem Schreiben mit Blick auf Implementierungswissenschaft.",
+  "result": "Rahmen mit zwei Dimensionen: Cognitive Delegation (Delegationsgrad intellektueller Aufgaben) und Epistemic Influence (AI-Einfluss auf Wissensinhalte). Sechs funktionale Modi identifiziert: sprachliche/redaktionelle Unterstützung, Strukturhilfe, Textzusammenfassung, Ideenentwicklung, kritische Analyse, Textgenerierung. Differenzierte Transparenzanforderungen proportional zu Funktion, delegierter Arbeit und epistemischem Einfluss gefordert.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43223622",
+  "journal": "Gesundheitswesen",
+  "year": "2026",
+  "author": "Kleinke F et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1055/a-3036-3956",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Gesetzliche Versicherung; direkt auf deutsches Planungssystem anwendbar.",
+  "title": "Regionale Gesundheitsplanung in Deutschland: Rolle der Versorgungsforschung",
+  "sum": "Deutscher Expertentext: Bewertung und Weiterentwicklung regionaler Gesundheitsplanung mit Fokus auf Rolle der Versorgungsforschung in Planung, Monitoring und Steuerung.",
+  "result": "Text betont zentrale Rolle der Versorgungsforschung bei: (1) Bedarfsidentifikation, (2) Monitoring von Versorgungsqualität und Ergebnissen, (3) Evaluierung von Planungsmaßnahmen, (4) Unterstützung bei Steuerungsentscheidungen. Kernaussage: Systematische Versorgungsforschung essentiell für evidenzbasierte, nachhaltige Regionalplanung.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43222538",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Notsu H et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.2196/94750",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Systemunabhängig; Fragestellung zu Mental-Health-Technologie und Skill-Building-Design.",
+  "title": "KI-gestütztes Skill-Training für kogn. Verhaltenstherapie: Machbarkeitsstudie",
+  "sum": "Design- und Machbarkeitsstudie: Dual-Persona-Chatbot (Gemini) als Trainingstool für Patienten zum Üben von kognitiver Umstrukturierung, nicht als Therapieersatz.",
+  "result": "Drei iterativ entwickelte Versionen bewertet durch 18 Transkripte mit 4 Ratern (ICC 0,83). Version 3 beste Ratings: Character Fidelity moderat-hoch (1,94–3,27 auf 0–4-Skala), größte Verbesserungen V2→V3 in Instruktionsklarheit (+2,13 Punkte), angemessenes Support-Niveau (+1,47), klinische Risikodetektion (+1,47), Praxis-Nutzen (+1,32).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43255915",
   "journal": "Front Public Health",
   "year": "2026",
