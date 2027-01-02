@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027",
+ "stand": "02.01.2027",
  "quelle": "European Medicines Agency",
  "fenster_tage": 180,
  "zahlen": {
@@ -10,9 +10,9 @@
   "diga_roh": 37,
   "diga_gezeigt": 5,
   "fda_roh": 38,
-  "fda_mit_label": 36,
-  "fda_ohne_label": 2,
-  "fda_mit_hub": 29,
+  "fda_mit_label": 37,
+  "fda_ohne_label": 1,
+  "fda_mit_hub": 30,
   "antrag_roh": 100,
   "antrag_generisch": 31,
   "antrag_gezeigt": 69,
@@ -34,7 +34,7 @@
  ],
  "eintraege": [
   {
-   "stufe": "fda-wartet",
+   "stufe": "fda",
    "datum": "2026-12-18",
    "name": "LOHYPTO",
    "wirkstoff": "LORUNDROSTAT",
@@ -42,16 +42,17 @@
    "atc": "",
    "inhaber": "MINERALYS THERAPEUTICS INC",
    "kennzeichen": [
-    "NDA"
+    "NDA",
+    "Label Jan 01, 2027"
    ],
    "gutachten": "",
    "nummer": "FDA-NDA221027",
-   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221027",
-   "indikation_en": "",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=422ca7c1-05b7-4895-88cb-f6f4caa1d8db",
+   "indikation_en": "LOHYPTO, in combination with other antihypertensive drugs, is indicated for the treatment of hypertension to lower blood pressure in adults who are not adequately controlled on other drugs. Lowering blood pressure reduces the risk of fatal and nonfatal cardiovascular events, primarily strokes and myocardial infarctions. These benefits have been seen in controlled trials of antihypertensive drugs from a wide variety of pharmacologic classes. There are no controlled trials demonstrating risk reduction of these events with LOHYPTO. Control of high blood pressure should be part of comprehensive cardiovascular risk management, including, as appropriate, lipid control, diabetes management, antithrombotic therapy, smoking cessation, exercise, and limited sodium intake. Many patients will require more than one drug to achieve their blood pressure goals. For specific advice on goals and management, see published guidelines, such as those of the American College of Cardiology/American Heart Association (ACC/AHA). Numerous antihypertensive drugs, from a variety of pharmacologic classes and with different mechanisms of action, have been shown in randomized controlled trials to reduce cardiovascular morbidity and mortality, and it can be concluded that it is blood pressure reduction, and not some other pharmacologic property of the drugs, that is largely responsible for those benefits. The largest and most consistent cardiovascular outcome benefit has been a reduction in the risk of stroke, but reductions in myocardial infarction and cardiovascular mortality also have been seen regularly. Elevated systolic or diastolic pressure causes increased cardiovascular risk, and the absolute risk increase per mmHg is greater at higher blood pressure, so that even modest reductions of severe hypertension can provide substantial benefit. Relative risk reduction from blood pressure reduction is similar across populations with varying absolute risk, so the absolute benefit is greater in patients who are at higher risk independent of their hypertension (for example, patients with diabetes or hyperlipidemia), and such patients would be expected to benefit from more aggressive treatment to a lower blood pressure goal. LOHYPTO is an aldosterone synthase inhibitor indicated for the treatment of hypertension in combination with other antihypertensive drugs, to lower blood pressure in adults who are not adequately controlled on other drugs. Lowering blood pressure reduces the risk of fatal",
    "hubs": [
-    "ohne-hub"
+    "kardio"
    ],
-   "satz": ""
+   "satz": "Die FDA hat Lorundrostat (Lohypto) zur Kombinationsbehandlung der Hypertonie bei unzureichend kontrollierten Erwachsenen zugelassen."
   },
   {
    "stufe": "fda",

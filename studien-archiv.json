@@ -1,5 +1,115 @@
 [
  {
+  "pmid": "43262819",
+  "journal": "Eur J Cancer",
+  "year": "2026",
+  "author": "Kron A et al.",
+  "pubdate": "26.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.ejca.2026.118272",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Routinedaten, gesetzlich Versicherte (AOK), strukturiertes Versorgungsnetzwerk",
+  "title": "Netzwerk-basierte Präzisionsonkologie verbessert Überlebenschancen bei Lungenkrebs",
+  "sum": "Retrospektive Kohortenstudie zur Auswirkung der strukturierten Genomischen Medizin auf die Gesamtüberlebensrate von Patienten mit fortgeschrittenem nicht-kleinzelligem Lungenkarzinom in der Routineversorgung in Deutschland.",
+  "result": "NGM-Teilnehmer (n=666) hatten längeres Gesamtüberleben als Kontrollen außerhalb des Netzwerks (n=3330): Median OS 1,02 vs. 0,65 Jahre, HR 0,74 (95% KI 0,68–0,81), p<0,001. Ein-Jahres-Überlebensrate 50,6% vs. 35,9%, Fünf-Jahres-Rate 11,4% vs. 7,1%. NGM-Patienten erhielten häufiger Tyrosinkinasehemmer (5,9% vs. 3,5%) und Immuntherapie (9,9% vs. 6,4%).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43260683",
+  "journal": "Lancet Reg Health West Pac",
+  "year": "2026",
+  "author": "Birrell JM et al.",
+  "pubdate": "17.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.lanwpc.2026.102048",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Neuseeland, aber Methode systemunabhängig auf deutsche Gesundheitsinfrastruktur übertragbar",
+  "title": "Dialysezentren-Planung mit geospatialer Modellierung verbessert Zugang und reduziert Emissionen",
+  "sum": "Bevölkerungsbasierte Studie zur Modellierung von Patientenreiserouten zu Dialysezentren mit Geospatial-Methoden, um Reisedistanzen, -zeiten und verkehrsbedingte Emissionen zu quantifizieren sowie optimale Standorte zu identifizieren.",
+  "result": "Bei projiziertem Dialysepatienten-Anstieg um 53% bis 2028 würde Neuplatzierung von zehn Dialysezentren an optimierten Standorten jährliche Fahrtzeit um 21% (42.057 h) und verkehrsbedingte Emissionen um 27% (453 tCO2e) reduzieren. Routinedaten ermöglichen praktische Infrastrukturplanung.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43259499",
+  "journal": "Health Serv Res",
+  "year": "2027",
+  "author": "Haeder S",
+  "pubdate": "Feb. 2027",
+  "added": "31.12.2026",
+  "doi": "10.1111/1475-6773.70201",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten, fragmentiertes System; Fragestellung zu Zugangsbarrieren aber systematisch relevant",
+  "title": "Secret-Shopper-Studie dokumentiert erhebliche Zugangsbarrieren in US-Krankenversicherungsnetzen",
+  "sum": "Cross-sectional Secret-Shopper-Erhebung zur Messung von Zugangshindernissen (Termin-Verfügbarkeit, Wartezeiten, Fahrtdauer, Verzeichnisfehler) im ACA-Marktplatz-Netzwerk in Pennsylvania.",
+  "result": "Von 7.251 auswertbaren Anrufen erhielten Anrufer nur in 30,9% Terminangebote (Spanne 20,3–39,5% nach Fachbereich). Durchschnittliche Wartezeit 64,5 Tage, mittlere Fahrtzeit 27,4 min. Verzeichnisfehler betroffen 54,7% der Anrufe, Kapazitätslimitierungen verhinderten Termine in 15,6%.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43254394",
+  "journal": "BMJ Paediatr Open",
+  "year": "2026",
+  "author": "Meenai Z et al.",
+  "pubdate": "28.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1136/bmjpo-2026-005056",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Indien und Bangladesch (LMICs); Fragestellung zu Screening in Primärversorgung bei Ressourcenengpässen",
+  "title": "CASIT – validiertes Screening-Tool für Frühidentifikation von Autismus in Südostasien",
+  "sum": "Prospektive Multiphase Mixed-Methods-Studie zur Entwicklung und Validierung eines kurzen Eltern-gestützten Autism-Surveillance-Tools für Früherkennung in ressourcenlimitierten Südindien und Bangladesch.",
+  "result": "Pilotkohort (n=215): Sensitivität 95,3% (95% KI 89,6–98,4), Spezifität 81,6% (95% KI 73,2–88,1). Validierungskohort (n=550): Sensitivität 90,2% (95% KI 86,5–93,1), Spezifität 84,0% (95% KI 79,0–88,2). Test-Retest-Reliabilität κ=0,78, Inter-Rater-Reliabilität κ=0,72.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43254323",
+  "journal": "Gastroenterology",
+  "year": "2026",
+  "author": "Nigam GB et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1053/j.gastro.2026.12.012",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Daten, aber Versorgungsprozesse und Qualitätsindikatoren systemübergreifend relevant",
+  "title": "Zeitgerechte Endoskopie bei Gastrointestinalblutung – UK-Audit zur Versorgungsqualität",
+  "sum": "Prospektives nationales Audit zur Einhaltung von Leitlinienempfehlungen bei endoskopischer Behandlung von akuten oberen Gastrointestinalblutungen an 147 britischen Krankenhäusern.",
+  "result": "Von 3.867 Fällen mit gültigen Zeitangaben: 44% erhielten Endoskopie innerhalb 24 h (Median 26 h), am Wochenende niedriger als unter der Woche (39% vs. 45%). Bei Ösophagusvarizen nur 39% innerhalb 12 h. Kombiniert dokumentierte leitliniengerechte Therapie: 83%. Standardisierte Reblutungsrate 10,2% (2022) vs. 13,4% (2007).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43253503",
+  "journal": "JMIR Med Educ",
+  "year": "2026",
+  "author": "Shahrooz K et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.2196/95937",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich; Methode und Fragestellung zur Implementierung ethischer Standards systemunabhängig",
+  "title": "Ethik-Training für KI in der Medizin verbessert Wissenserwerb und Organisationskultur",
+  "sum": "Zweizyklische Action-Research-Studie zur Entwicklung und Bewertung eines partizipativen Schulungsinterventions zu ethischer KI-Anwendung in einer Gesundheitsorganisation.",
+  "result": "Durchschnittlicher Anteil korrekter Antworten zu ethischer KI stieg von 66% (SD 18%) auf 88% (SD 12%), p<0,001. Verständnis von Bias-Auditing von 41% auf 76%, Stakeholder-Einschluss von 53% auf 89%, Anwendungsvertrauen von 48% auf 84%. Qualitative Analysen zeigten frühe Adoption von Fairness-Checklisten.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43261409",
   "journal": "Int J Nurs Stud Adv",
   "year": "2026",
